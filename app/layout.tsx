@@ -132,6 +132,7 @@ export default function RootLayout({
           <div className="max-w-5xl mx-auto px-6 sm:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[var(--muted)] text-xs tracking-wide">
             <span>© {new Date().getFullYear()} Seconds Alive. Your birthdate is calculated in your browser and never sent to us. Ads use cookies; see Privacy.</span>
             <div className="flex items-center gap-5">
+              <Link href="/tools" className="hover:text-[var(--text)] transition-colors">All tools</Link>
               <Link href="/blog" className="hover:text-[var(--text)] transition-colors">Blog</Link>
               <Link href="/about" className="hover:text-[var(--text)] transition-colors">About</Link>
               <Link href="/contact" className="hover:text-[var(--text)] transition-colors">Contact</Link>
