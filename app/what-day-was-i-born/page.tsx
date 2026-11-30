@@ -16,13 +16,13 @@ export const metadata: Metadata = {
 };
 
 const dayData = [
-  { day: 'Monday', nursery: 'Fair of face', share: '14.01%', note: 'Slightly below average' },
-  { day: 'Tuesday', nursery: 'Full of grace', share: '14.39%', note: 'Just above average' },
-  { day: 'Wednesday', nursery: 'Full of woe', share: '14.03%', note: 'Near average' },
-  { day: 'Thursday', nursery: 'Has far to go', share: '14.33%', note: 'Slightly above average' },
-  { day: 'Friday', nursery: 'Loving and giving', share: '14.53%', note: 'Most common birth day' },
-  { day: 'Saturday', nursery: 'Works hard for a living', share: '12.78%', note: 'Fewest births (elective)' },
-  { day: 'Sunday', nursery: 'Bonny and blithe', share: '11.93%', note: 'Fewest (elective procedures)' },
+  { day: 'Monday', nursery: 'Fair of face', share: 'Weekday', note: 'Busy weekday' },
+  { day: 'Tuesday', nursery: 'Full of grace', share: 'Highest', note: 'Usually the busiest day' },
+  { day: 'Wednesday', nursery: 'Full of woe', share: 'Weekday', note: 'Busy weekday' },
+  { day: 'Thursday', nursery: 'Has far to go', share: 'Weekday', note: 'Busy weekday' },
+  { day: 'Friday', nursery: 'Loving and giving', share: 'Weekday', note: 'Busy weekday' },
+  { day: 'Saturday', nursery: 'Works hard for a living', share: 'Low', note: 'Fewer scheduled births' },
+  { day: 'Sunday', nursery: 'Bonny and blithe', share: 'Lowest', note: 'Fewest births' },
 ];
 
 export default function WhatDayWasIBorn() {
@@ -40,7 +40,7 @@ export default function WhatDayWasIBorn() {
                 name: 'What day of the week am I most likely to have been born on?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'Statistically, Friday is the most common birth day, accounting for roughly 14.5% of births. Saturday and Sunday are the least common because fewer elective inductions and caesarean sections are scheduled on weekends.',
+                  text: 'In U.S. birth data, Tuesday is typically the busiest day for births and Sunday the quietest, with Saturday also low. Weekends are quieter largely because fewer inductions and planned caesarean sections are scheduled then.',
                 },
               },
               {
@@ -102,7 +102,7 @@ export default function WhatDayWasIBorn() {
           <div className="grid grid-cols-4 px-5 py-3 bg-[var(--surface)]">
             <span className="text-[var(--muted)] text-xs tracking-widest uppercase">Day</span>
             <span className="text-[var(--muted)] text-xs tracking-widest uppercase">Nursery rhyme</span>
-            <span className="text-[var(--muted)] text-xs tracking-widest uppercase text-center">Share of births</span>
+            <span className="text-[var(--muted)] text-xs tracking-widest uppercase text-center">Pattern</span>
             <span className="text-[var(--muted)] text-xs tracking-widest uppercase text-right">Note</span>
           </div>
           {dayData.map((row) => (
@@ -114,7 +114,7 @@ export default function WhatDayWasIBorn() {
             </div>
           ))}
         </div>
-        <p className="text-[var(--dim)] text-xs mt-3">Data: US National Center for Health Statistics, aggregated birth records.</p>
+        <p className="text-[var(--dim)] text-xs mt-3">Pattern described in U.S. National Center for Health Statistics birth data. Exact shares change from year to year.</p>
       </section>
 
       {/* Content: Why weekends have fewer births */}
@@ -124,32 +124,29 @@ export default function WhatDayWasIBorn() {
         </p>
         <div className="space-y-5 text-sm text-[var(--muted)] leading-relaxed">
           <p>
-            A glance at birth-day statistics reveals a clear weekday bias. In the United States,
-            roughly 14–14.5% of births occur on each weekday, but that figure drops to around 13%
-            on Saturday and below 12% on Sunday. The pattern is not random — it is the direct
-            result of medical scheduling.
+            Birth-day statistics show a clear weekday bias. In the United States, births are
+            spread fairly evenly across weekdays, with Tuesday usually the busiest, and drop on
+            Saturday and especially Sunday. The pattern is mostly the result of medical scheduling.
           </p>
           <p>
             Elective inductions and planned caesarean sections are overwhelmingly scheduled Monday
             through Friday. Hospitals maintain fuller obstetrics staffing on weekdays, and many
-            obstetricians prefer to schedule procedures when their full team is available. This
-            means that a significant portion of modern births — roughly one-third in many countries —
-            happen at a medically chosen time rather than spontaneously, pulling births away from
-            weekends.
+            obstetricians prefer to schedule procedures when their full team is available. In the
+            United States, roughly three in ten births now follow an induction or a caesarean
+            delivery, so a large share of births happen at a medically chosen time rather than
+            spontaneously, which pulls births away from weekends.
           </p>
           <p>
-            The effect has grown over decades. In data from the 1970s, birth rates were more evenly
-            distributed across all seven days. As caesarean and induction rates have climbed in
-            most high-income countries, the weekday surplus has grown proportionally. If you were
-            born on a Saturday or Sunday, you are statistically more likely to have arrived
-            spontaneously rather than through a scheduled procedure.
+            The effect has grown over decades. U.S. data shows births became more concentrated on
+            weekdays from 1989 onward as inductions and caesarean deliveries became more common.
+            If you were born on a Saturday or Sunday, you were somewhat more likely to have
+            arrived spontaneously rather than through a scheduled procedure.
           </p>
           <p>
-            There is also a seasonal pattern layered on top. September is consistently the most
-            common birth month in the United States and United Kingdom, a fact that demographers
-            attribute to conceptions around the Christmas and New Year holiday period, when people
-            spend more time at home. If you were born in September on a weekday, you are among the
-            statistically most common type of birthday.
+            There is also a seasonal pattern layered on top. In recent U.S. records,
+            births peak in late summer and September, and September 9 has been the most common
+            single birthday. Researchers debate the causes, which may include conceptions around
+            the winter holidays. Patterns differ by country.
           </p>
         </div>
       </section>
@@ -163,7 +160,7 @@ export default function WhatDayWasIBorn() {
           <p>
             How does a computer — or a sufficiently determined human — convert a date like
             April 6, 1990 into &quot;Friday&quot;? The answer is a formula called
-            <span className="text-[var(--text)]"> Zeller&apos;s Congruence</span>, published in 1887 by
+            <span className="text-[var(--text)]"> Zeller&apos;s Congruence</span>, published in the 1880s by
             German mathematician Christian Zeller. The formula reduces a date to a number from 0 to 6
             corresponding to each day of the week, correctly accounting for the irregular lengths of
             months, leap years, and century adjustments.
@@ -178,8 +175,7 @@ export default function WhatDayWasIBorn() {
           <p>
             An interesting consequence of this regularity: the 13th of any month falls on a Friday
             more often than on any other day. Over a complete 400-year Gregorian cycle, the 13th
-            lands on Friday 688 times versus 685 for Thursday — making Friday the 13th the most
-            statistically common day-date combination in the calendar. The least common is Sunday the 13th.
+            lands on Friday 688 times, versus 687 for Sunday and Wednesday, 685 for Monday and Tuesday, and 684 for Thursday and Saturday. The difference is small, but Friday the 13th is the most common combination.
           </p>
           <p>
             For personal mental arithmetic, a useful anchor point: January 1, 2000 was a Saturday.
@@ -197,7 +193,7 @@ export default function WhatDayWasIBorn() {
           {[
             {
               q: 'What day of the week am I most likely to have been born on?',
-              a: 'Statistically, Friday is the most common birth day at roughly 14.5% of all births. Saturday and Sunday are the least common because fewer elective inductions and caesarean sections are scheduled on weekends.',
+              a: 'In U.S. birth data, Tuesday is typically the busiest day for births and Sunday the quietest, with Saturday also low. Weekends are quieter largely because fewer inductions and planned caesarean sections are scheduled then.',
             },
             {
               q: 'How does the calculator determine the day of the week?',

@@ -23,7 +23,7 @@ const faqSchema = {
       name: 'How many days old am I if I was born in 1990?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Someone born on January 1, 1990 would be approximately 12,871 days old as of January 1, 2025. The exact number depends on your precise birthdate and includes all leap years between your birth and today. Use the calculator above for your exact count.',
+        text: 'Someone born on January 1, 1990 would be exactly 12,784 days old as of January 1, 2025. The exact number depends on your precise birthdate and includes all leap years between your birth and today. Use the calculator above for your exact count.',
       },
     },
     {
@@ -54,7 +54,7 @@ const faqSchema = {
 };
 
 const milestones = [
-  { days: '1,000', years: '2 yrs 8 mo', note: 'First major day milestone' },
+  { days: '1,000', years: '2 yrs 9 mo', note: 'First major day milestone' },
   { days: '3,650', years: '10 years', note: 'A decade of life' },
   { days: '5,000', years: '13 yrs 8 mo', note: 'Start of teenage years for most' },
   { days: '7,300', years: '20 years', note: 'Two decades' },
