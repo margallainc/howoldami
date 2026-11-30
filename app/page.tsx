@@ -121,6 +121,7 @@ export default function Home() {
             { href: '/what-day-was-i-born', label: 'What Day Was I Born?' },
             { href: '/age-difference-calculator', label: 'Age Difference' },
             { href: '/days-between-dates', label: 'Days Between Dates' },
+            { href: '/age-milestone-calculator', label: 'Age Milestones' },
           ].map((item) => (
             <Link
               key={item.href}
