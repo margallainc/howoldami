@@ -14,6 +14,7 @@ export const TOOLS = [
   { href: '/age-on-date-calculator', label: 'Age on a Date', note: 'Your exact age on any past or future date' },
   { href: '/days-until-i-turn', label: 'Days Until I Turn', note: 'Countdown to any birthday age, like 18 or 65' },
   { href: '/business-days-calculator', label: 'Business Days', note: 'Working days between dates, skipping US, CA or UK holidays' },
+  { href: '/retirement-countdown-calculator', label: 'Retirement Countdown', note: 'Days, working days and pay periods until you retire' },
   { href: '/age-difference-calculator', label: 'Age Difference', note: 'The gap between two birth dates' },
   { href: '/days-between-dates', label: 'Days Between Dates', note: 'Count days and weekdays between two dates' },
 ];
