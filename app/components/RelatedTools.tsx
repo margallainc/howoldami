@@ -1,6 +1,6 @@
 import Link from 'next/link';
 
-const TOOLS = [
+export const TOOLS = [
   { href: '/', label: 'Exact Age Calculator', note: 'Years, months, days and seconds, live' },
   { href: '/days-old-calculator', label: 'Days Old', note: 'Your day count and day milestones' },
   { href: '/weeks-old-calculator', label: 'Weeks Old', note: 'Your life in weeks, and the 4,000-week view' },

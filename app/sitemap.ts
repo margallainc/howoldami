@@ -5,7 +5,7 @@ const BASE = 'https://secondsalive.com';
 // Indexable pages only. /sleep is noindex and /age-in-days redirects, so both are excluded.
 const calculators = ['days-old-calculator', 'hours-old-calculator', 'seconds-old-calculator', 'weeks-old-calculator', 'heartbeats-since-birth', 'what-day-was-i-born', 'next-birthday-countdown', 'life-expectancy-calculator', 'age-difference-calculator', 'days-between-dates', 'age-milestone-calculator'];
 const blogPosts = ['birth-month-personality', 'birthday-facts-and-statistics', 'dog-years-to-human-years', 'heartbeats-in-a-lifetime', 'how-many-weeks-pregnant-am-i', 'how-to-calculate-your-exact-age', 'life-expectancy-by-country', 'milestone-birthdays', 'what-generation-am-i', 'zodiac-sign-by-birthday'];
-const info = ['about', 'contact', 'privacy-policy', 'terms-of-service'];
+const info = ['tools', 'about', 'contact', 'privacy-policy', 'terms-of-service'];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
