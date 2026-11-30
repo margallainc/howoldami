@@ -1,8 +1,6 @@
 import type { Metadata } from 'next';
 import AgeCalculator from '../components/AgeCalculator';
-import AdUnit from '../components/AdUnit';
 import RelatedTools from '../components/RelatedTools';
-import { SITE } from '../../lib/site';
 
 export const metadata: Metadata = {
   title: 'How Many Days Until My Birthday? — Birthday Countdown',
@@ -100,7 +98,6 @@ export default function NextBirthdayCountdown() {
       {/* Calculator */}
       <AgeCalculator />
 
-      <AdUnit slot={SITE.adSlots.results} />
 
       {/* Milestone ages table */}
       <section className="mt-24 sm:mt-28">
@@ -199,7 +196,6 @@ export default function NextBirthdayCountdown() {
       </section>
 
       {/* FAQ */}
-      <AdUnit slot={SITE.adSlots.inContent} />
 
       <section className="mt-24 sm:mt-28">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-8">Questions</p>

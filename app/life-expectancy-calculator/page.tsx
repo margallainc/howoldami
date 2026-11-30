@@ -1,8 +1,6 @@
 import type { Metadata } from 'next';
 import AgeCalculator from '../components/AgeCalculator';
-import AdUnit from '../components/AdUnit';
 import RelatedTools from '../components/RelatedTools';
-import { SITE } from '../../lib/site';
 
 export const metadata: Metadata = {
   title: 'Life Expectancy Calculator — See Your Life Progress by Country',
@@ -99,7 +97,6 @@ export default function LifeExpectancyCalculator() {
       {/* Calculator */}
       <AgeCalculator focusCountry />
 
-      <AdUnit slot={SITE.adSlots.results} />
 
       {/* Life Expectancy by Country Table */}
       <section className="mt-24 sm:mt-28">
@@ -212,7 +209,6 @@ export default function LifeExpectancyCalculator() {
       </section>
 
       {/* FAQ */}
-      <AdUnit slot={SITE.adSlots.inContent} />
 
       <section className="mt-24 sm:mt-28">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-8">Questions</p>

@@ -1,7 +1,5 @@
 import type { Metadata } from 'next';
-import AdUnit from '../components/AdUnit';
 import RelatedTools from '../components/RelatedTools';
-import { SITE } from '../../lib/site';
 import AgeCalculator from '../components/AgeCalculator';
 
 export const metadata: Metadata = {
@@ -92,7 +90,6 @@ export default function HoursOldCalculator() {
 
       <AgeCalculator highlightStat="totalHours" />
 
-      <AdUnit slot={SITE.adSlots.results} />
 
       <section className="mt-20">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Hour milestones across a lifetime</p>
@@ -147,7 +144,6 @@ export default function HoursOldCalculator() {
         <p>A useful reading: 100,000 hours after 14 March 1995 was 9 August 2006, and 50,000 hours after was 25 November 2000. The hour counts below 100,000 happen in childhood, and the next 170,000 take decades. That is why a single year feels short when counted in hours, and long when you try to fill it.</p>
       </section>
 
-      <AdUnit slot={SITE.adSlots.inContent} />
 
       <section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>

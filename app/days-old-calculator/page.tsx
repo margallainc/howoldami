@@ -1,7 +1,5 @@
 import type { Metadata } from 'next';
-import AdUnit from '../components/AdUnit';
 import RelatedTools from '../components/RelatedTools';
-import { SITE } from '../../lib/site';
 import AgeCalculator from '../components/AgeCalculator';
 
 export const metadata: Metadata = {
@@ -96,7 +94,6 @@ export default function DaysOldCalculator() {
 
       <AgeCalculator highlightStat="totalDays" />
 
-      <AdUnit slot={SITE.adSlots.results} />
 
       {/* Milestone table */}
       <section className="mt-20">
@@ -155,7 +152,6 @@ export default function DaysOldCalculator() {
         <p>The common errors are forgetting leap days (the answer drifts by about a day every four years), counting both the start and end date (off by one), and using 30 days for every month. The page calculator uses the actual calendar, so none of these apply. Because it measures from local midnight, a daylight-saving change can move the hour count by an hour but never changes the day count.</p>
       </section>
 
-      <AdUnit slot={SITE.adSlots.inContent} />
 
       <section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>

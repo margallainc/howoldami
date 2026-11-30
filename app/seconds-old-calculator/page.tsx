@@ -1,7 +1,5 @@
 import type { Metadata } from 'next';
-import AdUnit from '../components/AdUnit';
 import RelatedTools from '../components/RelatedTools';
-import { SITE } from '../../lib/site';
 import AgeCalculator from '../components/AgeCalculator';
 
 export const metadata: Metadata = {
@@ -91,7 +89,6 @@ export default function SecondsOldCalculator() {
 
       <AgeCalculator highlightStat="totalSeconds" />
 
-      <AdUnit slot={SITE.adSlots.results} />
 
       <section className="mt-20">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Second milestones across a lifetime</p>
@@ -148,7 +145,6 @@ export default function SecondsOldCalculator() {
         <p>One caveat on precision: official UTC time has occasionally added a leap second to keep clocks aligned with Earth&apos;s rotation (27 so far, the most recent at the end of 2016). That adds under half a minute to a lifetime, so it does not affect these counts in any visible way.</p>
       </section>
 
-      <AdUnit slot={SITE.adSlots.inContent} />
 
       <section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>

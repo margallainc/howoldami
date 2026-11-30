@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { SITE } from '../../lib/site';
 
 export const metadata: Metadata = {
   title: 'About — How Our Age Calculator Works',

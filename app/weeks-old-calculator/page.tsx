@@ -1,7 +1,5 @@
 import type { Metadata } from 'next';
-import AdUnit from '../components/AdUnit';
 import RelatedTools from '../components/RelatedTools';
-import { SITE } from '../../lib/site';
 import AgeCalculator from '../components/AgeCalculator';
 
 export const metadata: Metadata = {
@@ -93,7 +91,6 @@ export default function WeeksOldCalculator() {
 
       <AgeCalculator />
 
-      <AdUnit slot={SITE.adSlots.results} />
 
       <section className="mt-20">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Week milestones across a lifetime</p>
@@ -150,7 +147,6 @@ export default function WeeksOldCalculator() {
         <p>Weeks of life are not the same as calendar week numbers. ISO calendar weeks start on Monday and some years have 53 of them, so your week-of-life count and the week number printed in a diary will rarely match.</p>
       </section>
 
-      <AdUnit slot={SITE.adSlots.inContent} />
 
       <section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>

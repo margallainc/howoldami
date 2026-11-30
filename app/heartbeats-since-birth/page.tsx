@@ -1,8 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import AdUnit from '../components/AdUnit';
 import RelatedTools from '../components/RelatedTools';
-import { SITE } from '../../lib/site';
 import AgeCalculator from '../components/AgeCalculator';
 
 export const metadata: Metadata = {
@@ -92,7 +90,6 @@ export default function HeartbeatsSinceBirth() {
 
       <AgeCalculator highlightStat="heartbeats" />
 
-      <AdUnit slot={SITE.adSlots.results} />
 
       <section className="mt-20">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Normal resting heart rate by age</p>
@@ -136,7 +133,6 @@ export default function HeartbeatsSinceBirth() {
         </p>
       </section>
 
-      <AdUnit slot={SITE.adSlots.inContent} />
 
       <section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>
