@@ -185,6 +185,32 @@ export default function WhatDayWasIBorn() {
         </div>
       </section>
 
+      <section className="mt-24 sm:mt-28">
+        <h2 className="font-display text-[var(--text)] text-2xl sm:text-3xl mb-6">Working Out a Birth Day by Hand: Two Examples</h2>
+        <div className="space-y-5 text-sm text-[var(--muted)] leading-relaxed">
+          <p>
+            <span className="text-[var(--text)]">Example 1: 6 April 1990.</span> Use the anchor that 1 January 2000
+            was a Saturday. Count the days from 6 April 1990 to 1 January 2000: 3,557. Divide by 7 and you get
+            508 weeks with 1 day left over. So 6 April 1990 is one weekday before Saturday, which is a Friday.
+            The calculator gives the same answer.
+          </p>
+          <p>
+            <span className="text-[var(--text)]">Example 2: 14 March 1995.</span> This was a Tuesday. Birthdays move
+            forward by one weekday each year, and by two after a 29 February, so the same date fell on a
+            Thursday in 1996 (a leap year), a Friday in 1997, a Saturday in 1998, a Sunday in 1999, and a
+            Tuesday again in 2000. Seeing a date drift across the week like this is why your birthday
+            falls on a different weekday most years.
+          </p>
+          <p>
+            The most common mistakes are forgetting a leap day, which shifts the answer by one weekday, and
+            counting the start date as well as the end date, which shifts it by one more. If your answer
+            looks off by one, check those two first. For dates before 1752 (in Britain and its colonies) or
+            1582 (in much of Catholic Europe), the Julian calendar was in use, so a modern calculator&apos;s
+            weekday can differ from the one people at the time recorded.
+          </p>
+        </div>
+      </section>
+
       {/* FAQ */}
 
       <section className="mt-24 sm:mt-28">

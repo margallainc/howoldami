@@ -134,7 +134,25 @@ export default function HeartbeatsSinceBirth() {
       </section>
 
 
-      <section className="mt-16 max-w-2xl">
+            <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">How the Estimate Works: a Worked Example</h2>
+        <p>Take someone born on 14 March 1995 and measured on 1 January 2026. That is 11,251 days alive. Multiply by 24 hours and 60 minutes and you get 16,201,440 minutes. At 70 beats per minute, that is 16,201,440 × 70 = 1,134,100,800 heartbeats, a little over 1.13 billion.</p>
+        <p>At 70 bpm the heart beats 100,800 times a day (70 × 1,440) and about 36.8 million times a year. Because the calculator uses one fixed average rate, the result is an estimate. Your real total depends on how fast your heart has actually beaten across your life.</p>
+        <div className="overflow-x-auto border border-[var(--border)]">
+          <table className="w-full text-sm">
+            <thead><tr className="border-b border-[var(--border)]" style={{ background: 'var(--surface)' }}><th className="text-left px-4 py-3 text-[var(--muted)] font-medium">Average resting rate</th><th className="text-left px-4 py-3 text-[var(--muted)] font-medium">Beats since birth (11,251 days)</th></tr></thead>
+            <tbody>
+              <tr className="border-b border-[var(--border)]"><td className="px-4 py-3 text-[var(--text)]">60 bpm</td><td className="px-4 py-3 text-[var(--muted)]">972,086,400</td></tr>
+              <tr className="border-b border-[var(--border)]"><td className="px-4 py-3 text-[var(--text)]">70 bpm (this calculator)</td><td className="px-4 py-3 text-[var(--muted)]">1,134,100,800</td></tr>
+              <tr><td className="px-4 py-3 text-[var(--text)]">80 bpm</td><td className="px-4 py-3 text-[var(--muted)]">1,296,115,200</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Each 10 bpm of difference in your average rate moves the total by about 162 million beats at this age. Resting rate is also lower during sleep and higher during exercise, illness and stress, so a single average hides a lot. Children have faster resting rates than adults, which means the 70 bpm assumption slightly undercounts the early years and slightly overcounts the later ones for many people.</p>
+        <p>None of this is medical advice. Use this page for curiosity, not to judge your health. If you are worried about your heart rate, talk to a doctor.</p>
+      </section>
+
+<section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>
         <div className="divide-y divide-[var(--border)]">
           {faqSchema.mainEntity.map((faq) => (
