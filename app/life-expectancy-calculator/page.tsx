@@ -16,17 +16,17 @@ export const metadata: Metadata = {
 };
 
 const countryData = [
-  { country: 'Japan', expectancy: 84.3, note: 'Longest-lived major nation' },
-  { country: 'Switzerland', expectancy: 83.8, note: 'Ranked #2 globally' },
-  { country: 'South Korea', expectancy: 83.5, note: 'Fastest rise in 50 years' },
-  { country: 'Australia', expectancy: 83.2, note: 'High quality healthcare' },
-  { country: 'Spain', expectancy: 83.2, note: 'Mediterranean diet effect' },
-  { country: 'Italy', expectancy: 83.1, note: 'Home of the Cilento Zone' },
-  { country: 'United Kingdom', expectancy: 81.3, note: 'NHS universal coverage' },
-  { country: 'United States', expectancy: 78.5, note: 'Below peer nations' },
-  { country: 'China', expectancy: 77.4, note: 'Rose 44 years since 1950' },
-  { country: 'Brazil', expectancy: 75.5, note: 'Regional middle ground' },
-  { country: 'India', expectancy: 70.8, note: 'Rapid improvement ongoing' },
+  { country: 'Japan', expectancy: 83.9, note: 'Among the longest-lived countries' },
+  { country: 'Switzerland', expectancy: 83.8, note: 'Among the longest-lived countries' },
+  { country: 'South Korea', expectancy: 83.6, note: 'Among the longest-lived countries' },
+  { country: 'Australia', expectancy: 83.0, note: 'High-income country' },
+  { country: 'Spain', expectancy: 83.3, note: 'High-income country' },
+  { country: 'Italy', expectancy: 82.9, note: 'High-income country' },
+  { country: 'United Kingdom', expectancy: 80.7, note: 'High-income country' },
+  { country: 'United States', expectancy: 78.5, note: 'Below most high-income peers' },
+  { country: 'China', expectancy: 77.9, note: 'Upper-middle income' },
+  { country: 'Brazil', expectancy: 75.9, note: 'Upper-middle income' },
+  { country: 'India', expectancy: 71.0, note: 'Lower-middle income' },
   { country: 'World average', expectancy: 73.3, note: 'WHO 2023 estimate' },
 ];
 
@@ -45,7 +45,7 @@ export default function LifeExpectancyCalculator() {
                 name: 'How is the life expectancy progress bar calculated?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'The bar divides your age in years by the average life expectancy for your selected country, expressed as a percentage. A 40-year-old in Japan (84.3-year expectancy) would show roughly 47%. The percentage updates live as each second passes.',
+                  text: 'The bar divides your age in years by the average life expectancy for your selected country, expressed as a percentage. A 40-year-old in Japan (83.9-year expectancy) would show roughly 48%. The percentage updates live as each second passes.',
                 },
               },
               {
@@ -53,7 +53,7 @@ export default function LifeExpectancyCalculator() {
                 name: 'Which country has the highest life expectancy?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'Japan consistently ranks #1 globally at approximately 84.3 years, driven by diet (low saturated fat, high fish and vegetables), strong social bonds, universal healthcare, and active lifestyles. Monaco, a micro-state, sometimes ranks higher in aggregated data.',
+                  text: 'Among larger countries, Japan is at or near the top at about 83.9 years in WHO 2023 estimates, with Switzerland and South Korea close behind. Researchers point to factors such as diet, universal health coverage and low smoking-related mortality, but no single cause explains the ranking. Some small states, such as Monaco, can rank higher depending on the dataset.',
                 },
               },
               {
@@ -61,7 +61,7 @@ export default function LifeExpectancyCalculator() {
                 name: 'Why does the United States rank below other wealthy nations?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'The US life expectancy of around 78.5 years lags peer nations due to higher rates of obesity, opioid mortality, homicide, lack of universal healthcare coverage, and car-dependent infrastructure that reduces daily movement. Income inequality also plays a measurable role.',
+                  text: 'The US life expectancy of around 78.5 years is lower than most high-income peer nations. Researchers cite higher rates of obesity, drug overdose deaths, firearm deaths and road deaths, and gaps in access to health care, among other factors. No single cause explains the whole gap.',
                 },
               },
               {
@@ -216,15 +216,15 @@ export default function LifeExpectancyCalculator() {
           {[
             {
               q: 'How is the life expectancy progress bar calculated?',
-              a: 'The bar divides your age in years by the average life expectancy for your selected country, shown as a percentage. A 40-year-old in Japan (84.3-year expectancy) shows roughly 47%. The percentage updates live as each second passes.',
+              a: 'The bar divides your age in years by the average life expectancy for your selected country, shown as a percentage. A 40-year-old in Japan (83.9-year expectancy) shows roughly 48%. The percentage updates live as each second passes.',
             },
             {
               q: 'Which country has the highest life expectancy?',
-              a: "Japan consistently ranks #1 globally at approximately 84.3 years, driven by diet (low saturated fat, high fish and vegetables), strong social bonds, universal healthcare, and active lifestyles.",
+              a: "Among larger countries, Japan is at or near the top at about 83.9 years in WHO 2023 estimates, with Switzerland and South Korea close behind. Researchers point to factors such as diet and universal health coverage, but no single cause explains the ranking.",
             },
             {
               q: 'Why does the United States rank below other wealthy nations?',
-              a: 'The US life expectancy of around 78.5 years lags peer nations due to higher rates of obesity, opioid mortality, and car-dependent infrastructure that reduces daily movement. Income inequality and gaps in healthcare access also play measurable roles.',
+              a: 'The US life expectancy of around 78.5 years is lower than most high-income peer nations. Researchers cite higher rates of obesity, drug overdose deaths, firearm deaths and road deaths, and gaps in access to health care, among other factors.',
             },
             {
               q: 'What are the Blue Zones?',

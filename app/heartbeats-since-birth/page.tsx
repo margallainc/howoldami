@@ -24,7 +24,7 @@ const faqSchema = {
       name: 'How many times does the heart beat in a lifetime?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'The average human heart beats approximately 2.5 billion times over a lifetime, based on 70 beats per minute over 73 years. Resting heart rate varies significantly — athletes with resting rates of 40 bpm accumulate fewer beats in the same time, while individuals with chronically elevated resting rates of 90+ bpm accumulate more. Research suggests a lower resting heart rate is generally associated with better cardiovascular health.',
+        text: 'The average human heart beats roughly 2.7 billion times over a lifetime, based on 70 beats per minute over 73 years (70 × 60 × 24 × 365.25 × 73). Resting heart rate varies significantly — athletes with resting rates of 40 bpm accumulate fewer beats in the same time, while people with higher resting rates accumulate more. Large observational studies link a lower resting heart rate with lower cardiovascular risk, but that shows association, not cause.',
       },
     },
     {
@@ -40,7 +40,7 @@ const faqSchema = {
       name: 'Does a lower resting heart rate mean a longer life?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Research published in the European Heart Journal found that a resting heart rate above 80 bpm was associated with significantly higher cardiovascular mortality, independent of other risk factors. A low resting heart rate achieved through regular aerobic exercise is strongly associated with reduced cardiovascular risk and longer lifespan. A naturally low rate without fitness (known as sick sinus syndrome) can be a medical concern.',
+        text: 'Large observational studies have found that a higher resting heart rate is associated with higher cardiovascular risk. A low resting heart rate from regular aerobic exercise is common in fit people. A low rate together with dizziness, fainting or fatigue can be a medical concern and is worth discussing with a doctor.',
       },
     },
     {
@@ -48,7 +48,7 @@ const faqSchema = {
       name: 'Which animal has the most heartbeats per minute?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'The Etruscan pygmy shrew, the world\'s smallest mammal by mass, has the highest recorded heart rate at approximately 1,200–1,500 beats per minute. Hummingbirds reach around 1,260 bpm in flight. At the other extreme, the blue whale\'s heart beats as slowly as 2 beats per minute when diving deeply, and produces a sound audible from two miles away.',
+        text: 'The Etruscan pygmy shrew, the world\'s smallest mammal by mass, has one of the highest heart rates of any mammal, up to roughly 1,500 beats per minute. Hummingbirds reach around 1,260 bpm in flight. At the other extreme, a 2019 study found a blue whale\'s heart can slow to about 2 beats per minute during deep dives.',
       },
     },
   ],
@@ -118,23 +118,41 @@ export default function HeartbeatsSinceBirth() {
       <section className="mt-16 max-w-2xl space-y-6 text-[var(--muted)] leading-relaxed">
         <h2 className="font-display text-[var(--text)] text-2xl">The Heart Rate–Longevity Connection</h2>
         <p>
-          A compelling body of research links resting heart rate to lifespan. A landmark study of over 3,000 participants published in the <em>European Heart Journal</em> found that those with resting heart rates above 70 bpm had measurably higher cardiovascular mortality over a 16-year period. Those with resting rates between 71 and 80 bpm had a 51% higher risk of death from heart disease compared to those with rates of 60–70 bpm.
+          A compelling body of research links resting heart rate to lifespan. Several large observational studies have found that people with higher resting heart rates tend to have higher cardiovascular mortality over follow-up periods of many years. These studies show association, not cause, and they cannot predict how long any one person will live.
         </p>
         <p>
-          Endurance athletes demonstrate the most striking examples of cardiac adaptation. Lance Armstrong&apos;s resting heart rate was reported at 32 bpm; marathon runners commonly measure 45–55 bpm. This lower rate reflects a larger, more efficient heart that pushes more blood with each stroke — a physiological condition called cardiac hypertrophy (the athletic variety). Each beat does more work, and the heart needs fewer of them.
+          Endurance athletes demonstrate the most striking examples of cardiac adaptation. Elite endurance athletes have been reported with resting rates in the 30s, and well-trained runners commonly measure 40–55 bpm. This lower rate reflects a larger, more efficient heart that pushes more blood with each stroke — a physiological condition called cardiac hypertrophy (the athletic variety). Each beat does more work, and the heart needs fewer of them.
         </p>
 
         <h2 className="font-display text-[var(--text)] text-2xl pt-4">The Heart Rate Budget — Animal Comparisons</h2>
         <p>
-          There is a long-standing biological observation that mammals appear to have a roughly fixed &ldquo;heartbeat budget&rdquo; — approximately 1–1.5 billion heartbeats over a lifetime, regardless of species. A mouse&apos;s heart beats 500–600 times per minute; it lives 2–3 years. An elephant&apos;s heart beats 25–30 times per minute; it lives 60–70 years. The product of heart rate × lifespan comes out to roughly the same number across species.
+          There is a long-standing biological observation that mammals appear to have a roughly fixed &ldquo;heartbeat budget&rdquo; — on the order of one billion heartbeats over a lifetime, within a factor of two or so for many species. A mouse&apos;s heart beats 500–600 times per minute; it lives 2–3 years. An elephant&apos;s heart beats about 25–30 times per minute; it lives 60–70 years. The product of heart rate × lifespan comes out in a similar range across many species, though it is a rough pattern, not a law.
         </p>
         <p>
-          Humans are one of the notable exceptions to this pattern. Our heart rate is moderate (60–100 bpm) but our lifespan vastly exceeds what the simple formula would predict — the result of medicine, diet, shelter, and the other advantages of civilisation. We get far more heartbeats than our evolutionary heritage would suggest we were built for.
+          Humans are one of the notable exceptions to this pattern. Our heart rate is moderate (60–100 bpm) but our lifespan vastly exceeds what the simple formula would predict — which scientists generally attribute to factors such as medicine, nutrition and sanitation, though the reasons are debated.
         </p>
       </section>
 
 
-      <section className="mt-16 max-w-2xl">
+            <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">How the Estimate Works: a Worked Example</h2>
+        <p>Take someone born on 14 March 1995 and measured on 1 January 2026. That is 11,251 days alive. Multiply by 24 hours and 60 minutes and you get 16,201,440 minutes. At 70 beats per minute, that is 16,201,440 × 70 = 1,134,100,800 heartbeats, a little over 1.13 billion.</p>
+        <p>At 70 bpm the heart beats 100,800 times a day (70 × 1,440) and about 36.8 million times a year. Because the calculator uses one fixed average rate, the result is an estimate. Your real total depends on how fast your heart has actually beaten across your life.</p>
+        <div className="overflow-x-auto border border-[var(--border)]">
+          <table className="w-full text-sm">
+            <thead><tr className="border-b border-[var(--border)]" style={{ background: 'var(--surface)' }}><th className="text-left px-4 py-3 text-[var(--muted)] font-medium">Average resting rate</th><th className="text-left px-4 py-3 text-[var(--muted)] font-medium">Beats since birth (11,251 days)</th></tr></thead>
+            <tbody>
+              <tr className="border-b border-[var(--border)]"><td className="px-4 py-3 text-[var(--text)]">60 bpm</td><td className="px-4 py-3 text-[var(--muted)]">972,086,400</td></tr>
+              <tr className="border-b border-[var(--border)]"><td className="px-4 py-3 text-[var(--text)]">70 bpm (this calculator)</td><td className="px-4 py-3 text-[var(--muted)]">1,134,100,800</td></tr>
+              <tr><td className="px-4 py-3 text-[var(--text)]">80 bpm</td><td className="px-4 py-3 text-[var(--muted)]">1,296,115,200</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Each 10 bpm of difference in your average rate moves the total by about 162 million beats at this age. Resting rate is also lower during sleep and higher during exercise, illness and stress, so a single average hides a lot. Children have faster resting rates than adults, which means the 70 bpm assumption slightly undercounts the early years and slightly overcounts the later ones for many people.</p>
+        <p>None of this is medical advice. Use this page for curiosity, not to judge your health. If you are worried about your heart rate, talk to a doctor.</p>
+      </section>
+
+<section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>
         <div className="divide-y divide-[var(--border)]">
           {faqSchema.mainEntity.map((faq) => (

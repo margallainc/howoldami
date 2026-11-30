@@ -23,7 +23,7 @@ const faqSchema = {
       name: 'How many seconds old am I at 30 years?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'At exactly 30 years old, you have lived approximately 946,080,000 seconds — just under one billion. The billion-second birthday falls at approximately 31 years and 251 days, making it a surprisingly precise and celebratable milestone.',
+        text: 'At exactly 30 years old, you have lived approximately 946,728,000 seconds (30 × 365.25 × 86,400) — just under one billion. The billion-second birthday falls at approximately 31 years and 251 days, making it a surprisingly precise and celebratable milestone.',
       },
     },
     {
@@ -31,7 +31,7 @@ const faqSchema = {
       name: 'When is my one billion second birthday?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'One billion seconds equals approximately 31 years, 251 days, 13 hours, 34 minutes, and 54 seconds. To find your 1-billion-second birthday, add 11,574 days (roughly 31 years and 251 days) to your birthdate. Many people celebrate this as a unique milestone.',
+        text: 'One billion seconds equals approximately 31.7 years (11,574 days, 1 hour, 46 minutes and 40 seconds). To find your 1-billion-second birthday, add 11,574 days (roughly 31 years and 251 days) to your birthdate. Many people celebrate this as a unique milestone.',
       },
     },
     {
@@ -117,15 +117,15 @@ export default function SecondsOldCalculator() {
       <section className="mt-16 max-w-2xl space-y-6 text-[var(--muted)] leading-relaxed">
         <h2 className="font-display text-[var(--text)] text-2xl">The Billion-Second Birthday</h2>
         <p>
-          The most celebrated second-based milestone is the one-billion-second birthday, which falls at approximately 31 years, 251 days, 13 hours, 34 minutes, and 54 seconds of age. It is a precise, uncommon, and oddly personal milestone — the kind that only exists because we decided to count this way, and is more interesting for it.
+          The most celebrated second-based milestone is the one-billion-second birthday, which falls at approximately 31.7 years (11,574 days, 1 hour, 46 minutes and 40 seconds) of age. It is a precise, uncommon, and oddly personal milestone — the kind that only exists because we decided to count this way, and is more interesting for it.
         </p>
         <p>
-          One billion seconds is 1,000,000,000 seconds. Written out, it is a number that looks astronomical. Yet it describes a perfectly ordinary human lifespan milestone. The number one trillion seconds, by contrast, equals approximately 31,709 years — predating the existence of writing by more than 26,000 years. A trillion seconds of human life has never been lived.
+          One billion seconds is 1,000,000,000 seconds. Written out, it is a number that looks astronomical. Yet it describes a perfectly ordinary human lifespan milestone. The number one trillion seconds, by contrast, equals approximately 31,700 years — predating the existence of writing by more than 26,000 years. A trillion seconds of human life has never been lived.
         </p>
 
         <h2 className="font-display text-[var(--text)] text-2xl pt-4">What Is a Second, Exactly?</h2>
         <p>
-          The second was originally defined as 1/86,400 of a mean solar day (one day has 24 hours × 60 minutes × 60 seconds = 86,400 seconds). Since 1967, the International System of Units has defined one second as exactly 9,192,631,770 oscillations of the radiation emitted by a caesium-133 atom. This atomic definition is stable to within one second per 300 million years — far more precise than any astronomical measurement.
+          The second was originally defined as 1/86,400 of a mean solar day (one day has 24 hours × 60 minutes × 60 seconds = 86,400 seconds). Since 1967, the International System of Units has defined one second as exactly 9,192,631,770 oscillations of the radiation emitted by a caesium-133 atom. This atomic definition is stable to within roughly one second in 100 million years — far more precise than any astronomical measurement.
         </p>
         <p>
           In everyday perception, a second is roughly the duration of a heartbeat, the time it takes to say &ldquo;one elephant,&rdquo; and the shortest interval most people can estimate with accuracy using only their sense of time. Experiments in time perception show that emotional states dramatically affect our subjective experience of the second: fear slows it, boredom stretches it, and flow states compress it to near-nothing.

@@ -23,7 +23,7 @@ const faqSchema = {
       name: 'How many hours old am I at 30 years?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'At exactly 30 years old, you have lived approximately 262,800 hours (30 × 365.25 × 24). The precise number depends on your exact birthdate and accounts for leap years. Use the calculator above for your exact count to the current hour.',
+        text: 'At exactly 30 years old, you have lived approximately 262,980 hours (30 × 365.25 × 24). The precise number depends on your exact birthdate and accounts for leap years. Use the calculator above for your exact count to the current hour.',
       },
     },
     {
@@ -31,7 +31,7 @@ const faqSchema = {
       name: 'What is the 10,000-hour rule?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Popularised by Malcolm Gladwell in his book Outliers (2008), the 10,000-hour rule suggests that world-class expertise in any field requires approximately 10,000 hours of deliberate practice. Researchers including K. Anders Ericsson, whose work inspired the concept, noted that the quality and structure of practice matters as much as the quantity. 10,000 hours at 3 hours per day takes approximately 9 years.',
+        text: 'Popularised by Malcolm Gladwell in his book Outliers (2008), the 10,000-hour rule suggests that world-class expertise in any field requires approximately 10,000 hours of deliberate practice. Researchers including K. Anders Ericsson, whose work inspired the concept, noted that the quality and structure of practice matters as much as the quantity. 10,000 hours at 3 hours per day takes about 9 years.',
       },
     },
     {
@@ -47,7 +47,7 @@ const faqSchema = {
       name: 'How many working hours does the average person log in a career?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'A typical full-time career spans approximately 40 years at around 2,000 hours per year (40 hours/week × 50 working weeks), totalling about 80,000 hours. This is roughly 30% of your waking hours over a working life, and why career satisfaction has such a large effect on overall quality of life.',
+        text: 'A typical full-time career spans approximately 40 years at around 2,000 hours per year (40 hours/week × 50 working weeks), totalling about 80,000 hours. This is roughly a third of your waking hours over a working life.',
       },
     },
   ],
@@ -55,13 +55,13 @@ const faqSchema = {
 
 const hourMilestones = [
   { hours: '10,000', note: 'Gladwell\'s mastery threshold (~417 days of non-stop practice)' },
-  { hours: '87,600', note: '10 years of life' },
-  { hours: '175,200', note: '20 years of life' },
-  { hours: '262,800', note: '30 years of life' },
-  { hours: '350,400', note: '40 years of life' },
-  { hours: '438,000', note: '50 years of life' },
-  { hours: '525,600', note: '60 years of life' },
-  { hours: '639,240', note: '73 years (global average life expectancy)' },
+  { hours: '87,660', note: '10 years of life' },
+  { hours: '175,320', note: '20 years of life' },
+  { hours: '262,980', note: '30 years of life' },
+  { hours: '350,640', note: '40 years of life' },
+  { hours: '438,300', note: '50 years of life' },
+  { hours: '525,960', note: '60 years of life' },
+  { hours: '639,918', note: '73 years (global average life expectancy)' },
 ];
 
 export default function HoursOldCalculator() {
@@ -116,7 +116,7 @@ export default function HoursOldCalculator() {
       <section className="mt-16 max-w-2xl space-y-6 text-[var(--muted)] leading-relaxed">
         <h2 className="font-display text-[var(--text)] text-2xl">The 10,000-Hour Rule</h2>
         <p>
-          Malcolm Gladwell popularised the idea in <em>Outliers</em> (2008) that expertise in any field requires approximately 10,000 hours of deliberate practice — roughly equivalent to 417 consecutive days, or 10 years at 3 hours per day. The underlying research by psychologist K. Anders Ericsson studied expert violinists at the Berlin Academy of Music and found that the best students had all accumulated roughly 10,000 hours of practice by age 20.
+          Malcolm Gladwell popularised the idea in <em>Outliers</em> (2008) that expertise in any field requires approximately 10,000 hours of deliberate practice — roughly equivalent to 417 consecutive days, or about 9 years at 3 hours per day. The underlying research by psychologist K. Anders Ericsson studied violin students at a Berlin music academy and found that the best group had accumulated an average of about 10,000 hours of practice by age 20.
         </p>
         <p>
           Subsequent research has complicated the rule — practice quality, starting age, coaching, and innate aptitude all play significant roles. But the core insight holds: genuine expertise is measured in hundreds or thousands of hours, not days or months. Knowing your total hours alive puts that investment in perspective.
@@ -124,10 +124,10 @@ export default function HoursOldCalculator() {
 
         <h2 className="font-display text-[var(--text)] text-2xl pt-4">How You Spend Your Hours</h2>
         <p>
-          The average adult in wealthy countries breaks down their waking hours roughly as follows: sleep consumes about 8 hours per day (~33% of total lifetime hours); work occupies about 8 hours on working days (~17% of total lifetime hours for full-time employees); leisure, household tasks, and social time fill the rest. By the time you retire, you will have spent more hours at work than in any other single waking activity — which is part of why career satisfaction has such an outsized effect on reported happiness.
+          The average adult in wealthy countries breaks down their waking hours roughly as follows: sleep consumes about 8 hours per day (~33% of total lifetime hours); full-time work takes about 8 hours on working days (roughly 12% of total lifetime hours over a 40-year career); leisure, household tasks, and social time fill the rest.
         </p>
         <p>
-          A 30-year-old has lived approximately 262,800 hours. Of those, roughly 87,600 were spent sleeping, around 40,000 in formal education and work, and the remainder in every other form of human experience combined.
+          A 30-year-old has lived approximately 262,980 hours. At 8 hours a night, roughly 87,600 of those were spent asleep. That is an estimate, since sleep needs are higher for children.
         </p>
       </section>
 
