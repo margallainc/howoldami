@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import RelatedTools from '../components/RelatedTools';
 import AgeCalculator from '../components/AgeCalculator';
 
 export const metadata: Metadata = {
@@ -23,7 +23,7 @@ const faqSchema = {
       name: 'How many days old am I if I was born in 1990?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Someone born on January 1, 1990 would be approximately 12,871 days old as of January 1, 2025. The exact number depends on your precise birthdate and includes all leap years between your birth and today. Use the calculator above for your exact count.',
+        text: 'Someone born on January 1, 1990 would be exactly 12,784 days old as of January 1, 2025. The exact number depends on your precise birthdate and includes all leap years between your birth and today. Use the calculator above for your exact count.',
       },
     },
     {
@@ -54,7 +54,7 @@ const faqSchema = {
 };
 
 const milestones = [
-  { days: '1,000', years: '2 yrs 8 mo', note: 'First major day milestone' },
+  { days: '1,000', years: '2 yrs 9 mo', note: 'First major day milestone' },
   { days: '3,650', years: '10 years', note: 'A decade of life' },
   { days: '5,000', years: '13 yrs 8 mo', note: 'Start of teenage years for most' },
   { days: '7,300', years: '20 years', note: 'Two decades' },
@@ -93,6 +93,7 @@ export default function DaysOldCalculator() {
       </section>
 
       <AgeCalculator highlightStat="totalDays" />
+
 
       {/* Milestone table */}
       <section className="mt-20">
@@ -142,6 +143,16 @@ export default function DaysOldCalculator() {
       </section>
 
       {/* FAQ */}
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">Counting Your Days by Hand: a Worked Example</h2>
+        <p>Say someone was born on 14 March 1995 and we want their age in days on 1 January 2026. The calculator does this in a blink, but the steps are worth knowing, because they show where the usual mistakes come from.</p>
+        <p><strong>Step 1: count whole years.</strong> From 14 March 1995 to 14 March 2025 is 30 years. That is 30 × 365 = 10,950 days, plus one extra day for each 29 February in between. Those fall in 1996, 2000, 2004, 2008, 2012, 2016, 2020 and 2024, so 8 extra days. Total: 10,958 days.</p>
+        <p><strong>Step 2: count the remaining days.</strong> From 14 March 2025 to 1 January 2026 is 293 days. Add them: 10,958 + 293 = <strong>11,251 days</strong>.</p>
+        <p><strong>Step 3: sanity check.</strong> 11,251 ÷ 365.25 = 30.8 years, which matches an age of 30 years, 9 months and 18 days.</p>
+        <p>The common errors are forgetting leap days (the answer drifts by about a day every four years), counting both the start and end date (off by one), and using 30 days for every month. The page calculator uses the actual calendar, so none of these apply. Because it measures from local midnight, a daylight-saving change can move the hour count by an hour but never changes the day count.</p>
+      </section>
+
+
       <section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>
         <div className="divide-y divide-[var(--border)]">
@@ -159,24 +170,7 @@ export default function DaysOldCalculator() {
         </div>
       </section>
 
-      {/* Related */}
-      <section className="mt-16">
-        <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Related calculators</p>
-        <div className="grid grid-cols-2 sm:grid-cols-3 gap-px border border-[var(--border)]" style={{ background: 'var(--border)' }}>
-          {[
-            { href: '/hours-old-calculator', label: 'Hours Old' },
-            { href: '/seconds-old-calculator', label: 'Seconds Old' },
-            { href: '/weeks-old-calculator', label: 'Weeks Old' },
-            { href: '/heartbeats-since-birth', label: 'Heartbeats' },
-            { href: '/next-birthday-countdown', label: 'Birthday Countdown' },
-            { href: '/life-expectancy-calculator', label: 'Life Expectancy' },
-          ].map((item) => (
-            <Link key={item.href} href={item.href} className="bg-[var(--bg)] px-4 py-4 text-sm text-[var(--muted)] hover:text-[var(--text)] hover:bg-[var(--surface)] transition-all">
-              {item.label}
-            </Link>
-          ))}
-        </div>
-      </section>
+      <RelatedTools current="/days-old-calculator" />
     </>
   );
 }
