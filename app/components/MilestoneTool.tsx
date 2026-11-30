@@ -60,20 +60,19 @@ export default function MilestoneTool() {
                 <thead>
                   <tr className="text-left text-[var(--muted)] border-b border-[var(--border)]">
                     <th className="py-2 pr-4 font-normal">Milestone</th>
-                    <th className="py-2 pr-4 font-normal">Date</th>
-                    <th className="py-2 font-normal">Status</th>
+                    <th className="py-2 font-normal">Date</th>
                   </tr>
                 </thead>
                 <tbody>
                   {rows.list.map((r) => (
                     <tr key={r.m.id} className="border-b border-[var(--border)]">
                       <td className="py-3 pr-4 text-[var(--text)]">{r.m.label}</td>
-                      <td className="py-3 pr-4 text-[var(--text)] whitespace-nowrap">
+                      <td className="py-3 text-[var(--text)]">
                         {WEEKDAYS[r.date.getUTCDay()].slice(0, 3)}, {fmt(r.date)}
                         {r.m.unit !== 'days' && r.m.unit !== 'weeks' ? <span className="text-[var(--muted)]"> (about {r.time})</span> : null}
-                      </td>
-                      <td className="py-3 text-[var(--muted)]">
-                        {r.away < 0 ? `${plural(-r.away, 'day')} ago` : r.away === 0 ? 'Today' : `in ${plural(r.away, 'day')}`}
+                        <span className="block text-xs text-[var(--muted)] mt-1">
+                          {r.away < 0 ? `${plural(-r.away, 'day')} ago` : r.away === 0 ? 'Today' : `in ${plural(r.away, 'day')}`}
+                        </span>
                       </td>
                     </tr>
                   ))}
