@@ -76,6 +76,10 @@ export default function AgeMilestonePage() {
         </div>
       </section>
 
+      <section className="mt-16 max-w-2xl text-[var(--muted)] leading-relaxed">
+        <p>Run a website? <a href="/embed" className="underline hover:text-[var(--gold)]">Add this calculator to your own page</a> for free.</p>
+      </section>
+
       <RelatedTools current="/age-milestone-calculator" />
     </>
   );

@@ -49,3 +49,11 @@ export function weekdaysBetween(start: Date, end: Date): number {
 export function plural(n: number, word: string): string {
   return `${n.toLocaleString('en-US')} ${word}${n === 1 ? '' : 's'}`;
 }
+
+/** The date of the Nth birthday. A 29 February birthday falls on 28 February in non-leap years. */
+export function birthdayAt(b: Date, age: number): Date {
+  const y = b.getUTCFullYear() + age;
+  const m = b.getUTCMonth();
+  const last = new Date(Date.UTC(y, m + 1, 0)).getUTCDate();
+  return new Date(Date.UTC(y, m, Math.min(b.getUTCDate(), last)));
+}
