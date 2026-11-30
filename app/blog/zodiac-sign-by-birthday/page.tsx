@@ -206,7 +206,7 @@ const faqSchema = {
       name: 'Which zodiac sign is the most common birthday?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Scorpio is often cited as statistically the most common birthday period in the United States (late October to November), likely because it falls approximately nine months after the winter holiday season. Virgo (August–September) ranks closely behind. The rarest birth months are typically February and early January.',
+        text: 'No sign is the most common in a way that matters. Birth counts depend on the year and the country, and in the United States they are usually highest in late summer (August and September), which is mostly Leo and Virgo season, and lowest in February. See our birthday facts page for details.',
       },
     },
     {
@@ -390,9 +390,9 @@ export default function ZodiacSignByBirthday() {
           </h2>
           <div className="prose prose-slate dark:prose-invert max-w-none text-slate-600 dark:text-slate-400 leading-relaxed space-y-4">
             <p>
-              Western astrology traces its roots to Babylon roughly 2,400 years ago. Babylonian
-              astronomers divided the sky into 12 equal sections corresponding to the 12 months of
-              their lunar calendar and named each section after a nearby constellation. This system
+              Western astrology traces its roots to Babylon, where the 12-sign zodiac took shape in
+              roughly the fifth century BCE. Babylonian astronomers divided the sun&apos;s path across
+              the sky into 12 equal sections and linked each one to a nearby constellation. This system
               was later adopted and refined by the Greeks, who gave us most of the mythological
               names we still use today.
             </p>
@@ -402,14 +402,14 @@ export default function ZodiacSignByBirthday() {
               the sky. Aries begins on the spring equinox (around March 21) regardless of where
               the constellation Aries physically appears. This is why your Western zodiac sign
               differs from your Vedic (sidereal) sign, which tracks the actual astronomical
-              positions: due to a phenomenon called precession, the equinoxes have shifted about
-              23–24 degrees since the tropical zodiac was fixed, meaning the constellations and
-              the zodiac signs are now out of sync by roughly one sign.
+              positions: due to a phenomenon called precession, the equinoxes have shifted by
+              roughly 25 degrees since the zodiac was set, so the constellations and the zodiac
+              signs are now out of sync by most of one sign.
             </p>
             <p>
               Astrology spread through the Roman Empire and survived into the medieval period
-              largely because it was intertwined with medicine — physicians used birth charts to
-              diagnose illness. It fell out of mainstream Western science after the Enlightenment
+              partly because it was intertwined with medicine, as some physicians used birth charts
+              to guide treatment. It fell out of mainstream Western science after the Enlightenment
               but has never left popular culture, and has experienced a significant resurgence
               since the 2010s driven largely by millennial and Gen Z interest.
             </p>

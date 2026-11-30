@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 };
 
 const heartRateTable = [
-  { category: 'Well-trained athlete', bpm: '40 – 60', dailyBeats: '57,600 – 86,400', lifetime: '1.8B – 2.7B' },
+  { category: 'Well-trained athlete', bpm: '40 – 60', dailyBeats: '57,600 – 86,400', lifetime: '1.6B – 2.5B' },
   { category: 'Healthy adult (average)', bpm: '60 – 100', dailyBeats: '86,400 – 144,000', lifetime: '2.5B – 4.1B' },
   { category: 'Sedentary adult', bpm: '80 – 100', dailyBeats: '115,200 – 144,000', lifetime: '3.3B – 4.1B' },
   { category: 'Newborn infant', bpm: '120 – 160', dailyBeats: '172,800 – 230,400', lifetime: 'n/a' },
@@ -136,7 +136,7 @@ export default function HeartbeatsInALifetime() {
           </div>
         </div>
         <p>
-          This calculation uses a resting heart rate throughout, which slightly underestimates the true total — during exercise, stress, fever, or excitement, your heart rate climbs significantly. A more precise estimate accounting for activity variation typically lands between 2.5 and 3.5 billion beats for a typical 75-80 year lifespan.
+          This calculation uses a resting heart rate throughout, which is a simplification: during exercise, stress, fever, or excitement your heart rate climbs, and during deep sleep it falls. The same arithmetic over a 78-year lifespan gives about 2.9 billion beats. Treat every figure here as an estimate, because your own total depends on your actual heart rate through life.
         </p>
 
         <h2 className="text-2xl font-bold text-slate-900 dark:text-white mt-10">
@@ -153,7 +153,7 @@ export default function HeartbeatsInALifetime() {
                 <th className="text-left px-4 py-3 font-semibold text-slate-900 dark:text-white rounded-tl-lg">Category</th>
                 <th className="text-right px-4 py-3 font-semibold text-slate-900 dark:text-white">Resting BPM</th>
                 <th className="text-right px-4 py-3 font-semibold text-slate-900 dark:text-white">Beats/Day</th>
-                <th className="text-right px-4 py-3 font-semibold text-slate-900 dark:text-white rounded-tr-lg">Lifetime Est.</th>
+                <th className="text-right px-4 py-3 font-semibold text-slate-900 dark:text-white rounded-tr-lg">Lifetime Est. (78 yrs)</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-200 dark:divide-slate-700">
@@ -173,10 +173,10 @@ export default function HeartbeatsInALifetime() {
           Do Animals Have a &quot;Heartbeat Budget&quot;?
         </h2>
         <p>
-          One of the most fascinating observations in biology is the consistency of lifetime heartbeats across mammalian species. A mouse lives about 2&ndash;3 years with a heart rate of 500&ndash;600 bpm. An elephant lives 60&ndash;70 years with a heart rate of 25&ndash;35 bpm. Both clock roughly 1&ndash;1.5 billion heartbeats over their lifespans.
+          One of the most fascinating observations in biology is the consistency of lifetime heartbeats across mammalian species. A mouse lives about 2&ndash;3 years with a heart rate of 500&ndash;600 bpm. An elephant lives 60&ndash;70 years with a heart rate of 25&ndash;35 bpm. Their lifetime totals land in the same broad range, roughly 0.5 to 1.3 billion heartbeats each, even though one lives about 25 times longer.
         </p>
         <p>
-          This observation led to the popular idea of a &quot;lifetime heartbeat budget&quot; &mdash; that each animal gets a fixed number of beats, and the faster you use them, the sooner you die. While this is a compelling pattern, it is an observation rather than a mechanism. Humans are actually a notable exception: we live far longer than the mammalian heartbeat pattern would predict, likely because of upright posture, cognitive complexity, social behavior, and our accumulated medical knowledge.
+          This observation led to the popular idea of a &quot;lifetime heartbeat budget&quot; &mdash; that each animal gets a fixed number of beats, and the faster you use them, the sooner you die. While this is a compelling pattern, it is an observation rather than a mechanism. Humans are a notable exception: at roughly 2.5 billion beats or more, we live far longer than the pattern would predict, and researchers do not agree on why.
         </p>
 
         <h2 className="text-2xl font-bold text-slate-900 dark:text-white mt-10">
@@ -196,11 +196,11 @@ export default function HeartbeatsInALifetime() {
           </li>
           <li className="flex gap-3">
             <span className="mt-1.5 w-2 h-2 rounded-full bg-emerald-400 flex-shrink-0"></span>
-            <div><strong className="text-slate-900 dark:text-white">Reduced cardiovascular risk.</strong> Large-scale studies have found that for every 10-beat-per-minute increase in resting heart rate, cardiovascular mortality risk increases by approximately 9–16%.</div>
+            <div><strong className="text-slate-900 dark:text-white">Reduced cardiovascular risk.</strong> Large observational studies link a higher resting heart rate with a higher risk of cardiovascular disease and early death. This shows association, not that heart rate itself is the cause.</div>
           </li>
         </ul>
         <p>
-          The American Heart Association considers a resting heart rate between 60 and 100 bpm normal for adults. Well-trained endurance athletes often have resting rates of 40–55 bpm. A consistently high resting rate (over 90 bpm) warrants discussion with a doctor.
+          The American Heart Association considers a resting heart rate between 60 and 100 bpm normal for adults. Well-trained endurance athletes often have resting rates of 40–55 bpm. A resting rate that stays above 100 bpm, or any unusual symptom such as dizziness or chest pain, is worth discussing with a doctor.
         </p>
 
         <h2 className="text-2xl font-bold text-slate-900 dark:text-white mt-10">
@@ -220,7 +220,7 @@ export default function HeartbeatsInALifetime() {
           Beyond resting heart rate, cardiologists increasingly focus on heart rate variability (HRV) — the variation in time between consecutive heartbeats. A healthy heart does not beat with mechanical regularity; it fluctuates slightly with each breath and in response to dozens of other signals. Higher HRV indicates a more adaptable, resilient cardiovascular system. Lower HRV is associated with stress, overtraining, poor recovery, and increased risk of cardiac events.
         </p>
         <p>
-          Modern smartwatches from Apple, Garmin, Fitbit, and others now track HRV during sleep. It is one of the most practically useful metrics available to individuals who want to monitor their cardiovascular health without medical intervention.
+          Many consumer smartwatches and fitness bands now report an HRV estimate, often measured during sleep. These readings are useful for tracking your own trends, but they are not clinical measurements and should not be used to diagnose anything.
         </p>
 
         <h2 className="text-2xl font-bold text-slate-900 dark:text-white mt-10">
@@ -229,7 +229,7 @@ export default function HeartbeatsInALifetime() {
 
         <div className="space-y-5 not-prose">
           {[
-            { q: 'How many times does the human heart beat in a lifetime?', a: 'Approximately 2.5 billion times over a 70-year lifespan at an average resting rate of 70 bpm. Accounting for activity, the real total is closer to 2.5–3.5 billion for most people.' },
+            { q: 'How many times does the human heart beat in a lifetime?', a: 'Approximately 2.5 billion times over a 70-year lifespan at an average resting rate of 70 bpm. Over a 78-year lifespan the same rate gives about 2.9 billion. Real totals vary from person to person.' },
             { q: 'How many heartbeats per day does a human have?', a: 'At 70 bpm average, approximately 100,800 beats per day. This rises during exercise, fever, and stress, and falls during deep sleep.' },
             { q: 'How many heartbeats per minute is normal?', a: 'The American Heart Association defines a normal resting heart rate as 60–100 bpm for adults. Well-trained athletes typically range from 40–60 bpm.' },
             { q: 'Does a slower heart rate mean you live longer?', a: 'A lower resting rate from fitness is associated with better health outcomes, but there is no simple "beat budget" that determines lifespan. Exercise-induced bradycardia is beneficial; pathological bradycardia is not.' },
