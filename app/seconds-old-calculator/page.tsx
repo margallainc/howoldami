@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import AdUnit from '../components/AdUnit';
+import RelatedTools from '../components/RelatedTools';
+import { SITE } from '../../lib/site';
 import AgeCalculator from '../components/AgeCalculator';
 
 export const metadata: Metadata = {
@@ -89,6 +91,8 @@ export default function SecondsOldCalculator() {
 
       <AgeCalculator highlightStat="totalSeconds" />
 
+      <AdUnit slot={SITE.adSlots.results} />
+
       <section className="mt-20">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Second milestones across a lifetime</p>
         <div className="overflow-x-auto border border-[var(--border)]">
@@ -131,6 +135,21 @@ export default function SecondsOldCalculator() {
         </p>
       </section>
 
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">Your Billionth Second: a Worked Example</h2>
+        <p>One billion seconds is 11,574 days, or about 31.7 years. For someone born on 14 March 1995, their billionth second arrives around 20 November 2026, and the two-billionth around 29 July 2058, at age 63.4.</p>
+        <div className="overflow-x-auto border border-[var(--border)]">
+          <table className="w-full text-sm">
+            <thead><tr className="border-b border-[var(--border)]" style={{ background: 'var(--surface)' }}><th className="text-left px-4 py-3 text-[var(--muted)] font-medium">Milestone</th><th className="text-left px-4 py-3 text-[var(--muted)] font-medium">Equals</th></tr></thead>
+            <tbody><tr className="border-b border-[var(--border)]"><td className="px-4 py-3 text-[var(--text)]">1,000,000 seconds</td><td className="px-4 py-3 text-[var(--muted)]">11 days, 13 hours, 46 minutes</td></tr><tr className="border-b border-[var(--border)]"><td className="px-4 py-3 text-[var(--text)]">100,000,000 seconds</td><td className="px-4 py-3 text-[var(--muted)]">about 3.17 years (1,157 days)</td></tr><tr className="border-b border-[var(--border)]"><td className="px-4 py-3 text-[var(--text)]">1,000,000,000 seconds</td><td className="px-4 py-3 text-[var(--muted)]">about 31.69 years (11,574 days)</td></tr><tr className="border-b border-[var(--border)]"><td className="px-4 py-3 text-[var(--text)]">2,000,000,000 seconds</td><td className="px-4 py-3 text-[var(--muted)]">about 63.4 years</td></tr><tr className="border-b border-[var(--border)]"><td className="px-4 py-3 text-[var(--text)]">Born 14 Mar 1995, on 1 Jan 2026</td><td className="px-4 py-3 text-[var(--muted)]">972,086,400 seconds (11,251 days × 86,400)</td></tr></tbody>
+          </table>
+        </div>
+        <p>To find your own billionth second, divide 1,000,000,000 by 86,400 to get 11,574.07 days, then add that many days to your birth date. The calculator does the same sum with the exact time of day if you enter one.</p>
+        <p>One caveat on precision: official UTC time has occasionally added a leap second to keep clocks aligned with Earth&apos;s rotation (27 so far, the most recent at the end of 2016). That adds under half a minute to a lifetime, so it does not affect these counts in any visible way.</p>
+      </section>
+
+      <AdUnit slot={SITE.adSlots.inContent} />
+
       <section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>
         <div className="divide-y divide-[var(--border)]">
@@ -148,23 +167,7 @@ export default function SecondsOldCalculator() {
         </div>
       </section>
 
-      <section className="mt-16">
-        <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Related calculators</p>
-        <div className="grid grid-cols-2 sm:grid-cols-3 gap-px border border-[var(--border)]" style={{ background: 'var(--border)' }}>
-          {[
-            { href: '/days-old-calculator', label: 'Days Old' },
-            { href: '/hours-old-calculator', label: 'Hours Old' },
-            { href: '/heartbeats-since-birth', label: 'Heartbeats' },
-            { href: '/weeks-old-calculator', label: 'Weeks Old' },
-            { href: '/life-expectancy-calculator', label: 'Life Expectancy' },
-            { href: '/', label: 'Full Age Calculator' },
-          ].map((item) => (
-            <Link key={item.href} href={item.href} className="bg-[var(--bg)] px-4 py-4 text-sm text-[var(--muted)] hover:text-[var(--text)] hover:bg-[var(--surface)] transition-all">
-              {item.label}
-            </Link>
-          ))}
-        </div>
-      </section>
+      <RelatedTools current="/seconds-old-calculator" />
     </>
   );
 }

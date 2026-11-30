@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import AgeCalculator from '../components/AgeCalculator';
-import Link from 'next/link';
+import AdUnit from '../components/AdUnit';
+import RelatedTools from '../components/RelatedTools';
+import { SITE } from '../../lib/site';
 
 export const metadata: Metadata = {
   title: 'Life Expectancy Calculator — See Your Life Progress by Country',
@@ -96,6 +98,8 @@ export default function LifeExpectancyCalculator() {
 
       {/* Calculator */}
       <AgeCalculator focusCountry />
+
+      <AdUnit slot={SITE.adSlots.results} />
 
       {/* Life Expectancy by Country Table */}
       <section className="mt-24 sm:mt-28">
@@ -208,6 +212,8 @@ export default function LifeExpectancyCalculator() {
       </section>
 
       {/* FAQ */}
+      <AdUnit slot={SITE.adSlots.inContent} />
+
       <section className="mt-24 sm:mt-28">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-8">Questions</p>
         <div className="divide-y divide-[var(--border)]">
@@ -242,24 +248,7 @@ export default function LifeExpectancyCalculator() {
         </div>
       </section>
 
-      {/* Related */}
-      <section className="mt-24 sm:mt-28">
-        <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-8">Related calculators</p>
-        <div className="grid grid-cols-2 sm:grid-cols-3 gap-px border border-[var(--border)]" style={{ background: 'var(--border)' }}>
-          {[
-            { href: '/', label: 'Age Calculator' },
-            { href: '/heartbeats-since-birth', label: 'Heartbeats Since Birth' },
-            { href: '/days-old-calculator', label: 'Days Old Calculator' },
-            { href: '/seconds-old-calculator', label: 'Seconds Old Calculator' },
-            { href: '/next-birthday-countdown', label: 'Birthday Countdown' },
-            { href: '/blog/life-expectancy-by-country', label: 'Life Expectancy Guide' },
-          ].map((item) => (
-            <Link key={item.href} href={item.href} className="bg-[var(--bg)] px-4 py-4 text-sm text-[var(--muted)] hover:text-[var(--text)] hover:bg-[var(--surface)] transition-all duration-150">
-              {item.label}
-            </Link>
-          ))}
-        </div>
-      </section>
+      <RelatedTools current="/life-expectancy-calculator" />
     </>
   );
 }

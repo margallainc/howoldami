@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import AdUnit from '../components/AdUnit';
+import RelatedTools from '../components/RelatedTools';
+import { SITE } from '../../lib/site';
 import AgeCalculator from '../components/AgeCalculator';
 
 export const metadata: Metadata = {
@@ -91,6 +93,8 @@ export default function WeeksOldCalculator() {
 
       <AgeCalculator />
 
+      <AdUnit slot={SITE.adSlots.results} />
+
       <section className="mt-20">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Week milestones across a lifetime</p>
         <div className="overflow-x-auto border border-[var(--border)]">
@@ -133,6 +137,21 @@ export default function WeeksOldCalculator() {
         </p>
       </section>
 
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">Counting Weeks: a Worked Example</h2>
+        <p>Take 11,251 days (born 14 March 1995, measured on 1 January 2026) and divide by 7: that is 1,607 full weeks and 2 days. In weeks, this person is in their 1,608th week of life.</p>
+        <p>A common shortcut is age × 52, which would give 30 × 52 = 1,560. That is 47 weeks short. A year is 365 days, which is 52 weeks plus one day (two in a leap year), so each year adds an extra day that the shortcut drops. Over 30 years that is about 47 weeks, almost a full year.</p>
+        <div className="overflow-x-auto border border-[var(--border)]">
+          <table className="w-full text-sm">
+            <thead><tr className="border-b border-[var(--border)]" style={{ background: 'var(--surface)' }}><th className="text-left px-4 py-3 text-[var(--muted)] font-medium">Week of life</th><th className="text-left px-4 py-3 text-[var(--muted)] font-medium">Date (born 14 Mar 1995)</th></tr></thead>
+            <tbody><tr className="border-b border-[var(--border)]"><td className="px-4 py-3 text-[var(--text)]">1,000th week</td><td className="px-4 py-3 text-[var(--muted)]">13 May 2014</td></tr><tr className="border-b border-[var(--border)]"><td className="px-4 py-3 text-[var(--text)]">1,500th week</td><td className="px-4 py-3 text-[var(--muted)]">12 December 2023</td></tr><tr className="border-b border-[var(--border)]"><td className="px-4 py-3 text-[var(--text)]">2,000th week</td><td className="px-4 py-3 text-[var(--muted)]">12 July 2033</td></tr><tr className="border-b border-[var(--border)]"><td className="px-4 py-3 text-[var(--text)]">4,000th week</td><td className="px-4 py-3 text-[var(--muted)]">at about age 76.7</td></tr></tbody>
+          </table>
+        </div>
+        <p>Weeks of life are not the same as calendar week numbers. ISO calendar weeks start on Monday and some years have 53 of them, so your week-of-life count and the week number printed in a diary will rarely match.</p>
+      </section>
+
+      <AdUnit slot={SITE.adSlots.inContent} />
+
       <section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>
         <div className="divide-y divide-[var(--border)]">
@@ -150,23 +169,7 @@ export default function WeeksOldCalculator() {
         </div>
       </section>
 
-      <section className="mt-16">
-        <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Related calculators</p>
-        <div className="grid grid-cols-2 sm:grid-cols-3 gap-px border border-[var(--border)]" style={{ background: 'var(--border)' }}>
-          {[
-            { href: '/days-old-calculator', label: 'Days Old' },
-            { href: '/hours-old-calculator', label: 'Hours Old' },
-            { href: '/seconds-old-calculator', label: 'Seconds Old' },
-            { href: '/heartbeats-since-birth', label: 'Heartbeats' },
-            { href: '/blog/how-many-weeks-pregnant-am-i', label: 'Pregnancy Weeks Guide' },
-            { href: '/', label: 'Full Age Calculator' },
-          ].map((item) => (
-            <Link key={item.href} href={item.href} className="bg-[var(--bg)] px-4 py-4 text-sm text-[var(--muted)] hover:text-[var(--text)] hover:bg-[var(--surface)] transition-all">
-              {item.label}
-            </Link>
-          ))}
-        </div>
-      </section>
+      <RelatedTools current="/weeks-old-calculator" />
     </>
   );
 }

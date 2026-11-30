@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import AdUnit from '../components/AdUnit';
+import RelatedTools from '../components/RelatedTools';
+import { SITE } from '../../lib/site';
 import AgeCalculator from '../components/AgeCalculator';
 
 export const metadata: Metadata = {
@@ -90,6 +92,8 @@ export default function HoursOldCalculator() {
 
       <AgeCalculator highlightStat="totalHours" />
 
+      <AdUnit slot={SITE.adSlots.results} />
+
       <section className="mt-20">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Hour milestones across a lifetime</p>
         <div className="overflow-x-auto border border-[var(--border)]">
@@ -130,6 +134,21 @@ export default function HoursOldCalculator() {
         </p>
       </section>
 
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">From Days to Hours: a Worked Example</h2>
+        <p>An hour count is the day count times 24, so the work is in getting the days right. Using the same example as our other calculators (born 14 March 1995, measured on 1 January 2026), that is 11,251 days.</p>
+        <div className="overflow-x-auto border border-[var(--border)]">
+          <table className="w-full text-sm">
+            <thead><tr className="border-b border-[var(--border)]" style={{ background: 'var(--surface)' }}><th className="text-left px-4 py-3 text-[var(--muted)] font-medium">Step</th><th className="text-left px-4 py-3 text-[var(--muted)] font-medium">Result</th></tr></thead>
+            <tbody><tr className="border-b border-[var(--border)]"><td className="px-4 py-3 text-[var(--text)]">Days lived</td><td className="px-4 py-3 text-[var(--muted)]">11,251</td></tr><tr className="border-b border-[var(--border)]"><td className="px-4 py-3 text-[var(--text)]">× 24 hours</td><td className="px-4 py-3 text-[var(--muted)]">270,024 hours</td></tr><tr className="border-b border-[var(--border)]"><td className="px-4 py-3 text-[var(--text)]">Of which asleep (8 h/night, estimate)</td><td className="px-4 py-3 text-[var(--muted)]">about 90,000 hours</td></tr><tr className="border-b border-[var(--border)]"><td className="px-4 py-3 text-[var(--text)]">Waking hours</td><td className="px-4 py-3 text-[var(--muted)]">about 180,000 hours</td></tr></tbody>
+          </table>
+        </div>
+        <p>Daylight saving matters at this scale. In places that change their clocks, one day each spring has 23 hours and one each autumn has 25. The calculator measures real elapsed time from midnight, so its hour count can differ by an hour or two from a plain days × 24 sum. Both are correct, they just answer slightly different questions.</p>
+        <p>A useful reading: 100,000 hours after 14 March 1995 was 9 August 2006, and 50,000 hours after was 25 November 2000. The hour counts below 100,000 happen in childhood, and the next 170,000 take decades. That is why a single year feels short when counted in hours, and long when you try to fill it.</p>
+      </section>
+
+      <AdUnit slot={SITE.adSlots.inContent} />
+
       <section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>
         <div className="divide-y divide-[var(--border)]">
@@ -147,23 +166,7 @@ export default function HoursOldCalculator() {
         </div>
       </section>
 
-      <section className="mt-16">
-        <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Related calculators</p>
-        <div className="grid grid-cols-2 sm:grid-cols-3 gap-px border border-[var(--border)]" style={{ background: 'var(--border)' }}>
-          {[
-            { href: '/days-old-calculator', label: 'Days Old' },
-            { href: '/seconds-old-calculator', label: 'Seconds Old' },
-            { href: '/weeks-old-calculator', label: 'Weeks Old' },
-            { href: '/heartbeats-since-birth', label: 'Heartbeats' },
-            { href: '/life-expectancy-calculator', label: 'Life Expectancy' },
-            { href: '/', label: 'Full Age Calculator' },
-          ].map((item) => (
-            <Link key={item.href} href={item.href} className="bg-[var(--bg)] px-4 py-4 text-sm text-[var(--muted)] hover:text-[var(--text)] hover:bg-[var(--surface)] transition-all">
-              {item.label}
-            </Link>
-          ))}
-        </div>
-      </section>
+      <RelatedTools current="/hours-old-calculator" />
     </>
   );
 }

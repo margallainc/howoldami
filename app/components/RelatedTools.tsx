@@ -1,0 +1,32 @@
+import Link from 'next/link';
+
+const TOOLS = [
+  { href: '/', label: 'Exact Age Calculator', note: 'Years, months, days and seconds, live' },
+  { href: '/days-old-calculator', label: 'Days Old', note: 'Your day count and day milestones' },
+  { href: '/weeks-old-calculator', label: 'Weeks Old', note: 'Your life in weeks, and the 4,000-week view' },
+  { href: '/hours-old-calculator', label: 'Hours Old', note: 'Hours lived and how they are spent' },
+  { href: '/seconds-old-calculator', label: 'Seconds Old', note: 'Seconds alive and your billionth second' },
+  { href: '/heartbeats-since-birth', label: 'Heartbeats', note: 'Estimated heartbeats since birth' },
+  { href: '/life-expectancy-calculator', label: 'Life Expectancy', note: 'Time lived against national averages' },
+  { href: '/next-birthday-countdown', label: 'Birthday Countdown', note: 'Days until your next birthday' },
+  { href: '/what-day-was-i-born', label: 'What Day Was I Born?', note: 'The weekday of your birth date' },
+];
+
+export default function RelatedTools({ current, limit = 6 }: { current: string; limit?: number }) {
+  const items = TOOLS.filter((t) => t.href !== current).slice(0, limit);
+  return (
+    <section className="mt-20" aria-labelledby="related-tools">
+      <p id="related-tools" className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">
+        Related tools
+      </p>
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-px border border-[var(--border)]" style={{ background: 'var(--border)' }}>
+        {items.map((t) => (
+          <Link key={t.href} href={t.href} className="bg-[var(--bg)] px-4 py-4 hover:bg-[var(--surface)] transition-colors">
+            <span className="block text-sm text-[var(--text)]">{t.label}</span>
+            <span className="block text-xs text-[var(--muted)] mt-1">{t.note}</span>
+          </Link>
+        ))}
+      </div>
+    </section>
+  );
+}
