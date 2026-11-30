@@ -231,7 +231,6 @@ export default function WhatDayWasIBorn() {
             { href: '/', label: 'Age Calculator' },
             { href: '/next-birthday-countdown', label: 'Birthday Countdown' },
             { href: '/days-old-calculator', label: 'Days Old Calculator' },
-            { href: '/age-in-days', label: 'Age in Days' },
             { href: '/weeks-old-calculator', label: 'Weeks Old Calculator' },
             { href: '/blog/birth-month-personality', label: 'Birth Month Personality' },
           ].map((item) => (

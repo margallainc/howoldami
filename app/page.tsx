@@ -114,7 +114,6 @@ export default function Home() {
             { href: '/life-expectancy-calculator', label: 'Life Expectancy' },
             { href: '/next-birthday-countdown', label: 'Birthday Countdown' },
             { href: '/what-day-was-i-born', label: 'What Day Was I Born?' },
-            { href: '/age-in-days', label: 'Age in Days' },
           ].map((item) => (
             <Link
               key={item.href}

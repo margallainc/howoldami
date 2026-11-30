@@ -7,6 +7,8 @@ export const metadata: Metadata = {
   description:
     'Find the perfect bedtime or wake-up time based on your natural 90-minute sleep cycles. Built for humans who want to stop waking up groggy.',
   alternates: { canonical: '/sleep' },
+  // Thin page: keep out of search until it has more original content.
+  robots: { index: false, follow: true },
   openGraph: {
     title: 'Sleep Cycle Calculator — Seconds Alive',
     description:

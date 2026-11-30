@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
+import { SITE } from '../../lib/site';
 
 export const metadata: Metadata = {
   title: 'About — How Our Age Calculator Works',
@@ -20,6 +22,28 @@ export default function AboutPage() {
           second, along with fascinating life statistics like heartbeats, breaths, and days alive.
           Everything is calculated instantly in your browser — no data is ever sent to a server or
           stored anywhere.
+        </p>
+
+        <h2 className="text-xl font-semibold text-slate-900 dark:text-white mt-8">
+          Who Runs This Site
+        </h2>
+        <p>
+          {SITE.name} is run by {SITE.operatorName}, based in {SITE.operatorLocation}.
+        </p>
+        <p>{SITE.operatorBio}</p>
+        <p>
+          Questions or corrections? See the <Link href="/contact" className="underline">contact page</Link>{' '}
+          or email <a href={`mailto:${SITE.contactEmail}`} className="underline">{SITE.contactEmail}</a>.
+        </p>
+
+        <h2 className="text-xl font-semibold text-slate-900 dark:text-white mt-8">
+          Our Approach
+        </h2>
+        <p>
+          Every calculator and guide is written to answer one question well. The math is shown on
+          the page, the assumptions are stated, and estimates (such as heartbeats or sleep) are
+          labelled as estimates. If you spot an error, tell us and we will check it and fix it.
+          The site is funded by advertising, which does not influence the calculations or guides.
         </p>
 
         <h2 className="text-xl font-semibold text-slate-900 dark:text-white mt-8">
@@ -88,8 +112,10 @@ export default function AboutPage() {
         </h2>
         <p>
           All calculations happen entirely in your browser using JavaScript. Your birthdate never
-          leaves your device. There are no accounts, no cookies for tracking, and no analytics that
-          record personal information. The site works completely offline once loaded.
+          leaves your device. There are no accounts. We use a browser setting to remember your theme.
+          Advertising partners such as Google AdSense may set cookies; see our{' '}
+          <Link href="/privacy-policy" className="underline">Privacy Policy</Link> for details and
+          your choices.
         </p>
 
         {/* <h2 className="text-xl font-semibold text-slate-900 dark:text-white mt-8">
