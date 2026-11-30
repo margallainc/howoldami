@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, follow">
+<title>Age milestone calculator</title>
+<link rel="canonical" href="https://secondsalive.com/age-milestone-calculator">
+<style>
+  :root { --bg:#0d0d0d; --text:#f2eee6; --muted:#9a948a; --border:#2a2a2a; --gold:#c8a96a; --surface:#161616; }
+  @media (prefers-color-scheme: light) { :root { --bg:#f9f6f1; --text:#1a1a1a; --muted:#6b665d; --border:#ddd6c9; --gold:#8a6a22; --surface:#fff; } }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:16px; background:var(--bg); color:var(--text); font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  label { display:block; color:var(--muted); font-size:13px; margin-bottom:6px; }
+  input { width:100%; padding:10px 12px; font-size:16px; background:var(--surface); color:var(--text); border:1px solid var(--border); }
+  input:focus { outline:none; border-color:var(--gold); }
+  #out { margin-top:14px; }
+  .next { margin:0 0 10px; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  td { padding:8px 0; border-bottom:1px solid var(--border); vertical-align:top; }
+  .s { color:var(--muted); font-size:12px; display:block; }
+  .err { color:#d33; font-size:14px; }
+  footer { margin-top:14px; font-size:12px; color:var(--muted); }
+  footer a { color:var(--gold); }
+</style>
+</head>
+<body>
+<label for="b">Your birth date</label>
+<input id="b" type="date" min="1800-01-01" max="2200-12-31">
+<div id="out" aria-live="polite"><p style="color:var(--muted);font-size:14px">Enter your birth date to see when you reach 10,000 days, 1 billion seconds and more. Nothing you enter leaves your device.</p></div>
+<footer>Calculator by <a href="https://secondsalive.com/age-milestone-calculator" target="_blank" rel="noopener">Seconds Alive</a></footer>
+<script>
+(function () {
+  var M = [
+    ['1,000 days old', 1000 * 86400], ['5,000 days old', 5000 * 86400], ['10,000 days old', 10000 * 86400],
+    ['15,000 days old', 15000 * 86400], ['20,000 days old', 20000 * 86400], ['25,000 days old', 25000 * 86400],
+    ['30,000 days old', 30000 * 86400], ['1,000 weeks old', 1000 * 604800], ['2,000 weeks old', 2000 * 604800],
+    ['3,000 weeks old', 3000 * 604800], ['4,000 weeks old', 4000 * 604800], ['100,000 hours old', 100000 * 3600],
+    ['250,000 hours old', 250000 * 3600], ['1 million minutes old', 1e6 * 60], ['10 million minutes old', 1e7 * 60],
+    ['500 million seconds old', 5e8], ['1 billion seconds old', 1e9], ['1.5 billion seconds old', 1.5e9], ['2 billion seconds old', 2e9]
+  ];
+  var DOW = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'], MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function plural(n, w) { return n.toLocaleString('en-US') + ' ' + w + (n === 1 ? '' : 's'); }
+  function fmt(d) { return DOW[d.getUTCDay()] + ', ' + d.getUTCDate() + ' ' + MON[d.getUTCMonth()] + ' ' + d.getUTCFullYear(); }
+  function parse(s) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s); if (!m) return null;
+    var y = +m[1], mo = +m[2], d = +m[3], dt = new Date(Date.UTC(y, mo - 1, d));
+    if (dt.getUTCFullYear() !== y || dt.getUTCMonth() !== mo - 1 || dt.getUTCDate() !== d || y < 1800 || y > 2200) return null;
+    return dt;
+  }
+  function render() {
+    var out = document.getElementById('out'), v = document.getElementById('b').value;
+    if (!v) return;
+    var b = parse(v); if (!b) { out.innerHTML = '<p class="err">Enter a valid birth date.</p>'; return; }
+    var n = new Date(), today = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate());
+    if (b.getTime() > today) { out.innerHTML = '<p class="err">The birth date is in the future.</p>'; return; }
+    var rows = M.map(function (m) {
+      var days = Math.floor(m[1] / 86400), d = new Date(b.getTime() + days * 86400000);
+      return { label: m[0], date: d, away: Math.round((d.getTime() - today) / 86400000) };
+    }).sort(function (a, c) { return a.date - c.date; });
+    var next = rows.filter(function (r) { return r.away >= 0; })[0];
+    var html = '<p class="next"><strong>' + plural(Math.round((today - b.getTime()) / 86400000), 'day') + '</strong> old today.' +
+      (next ? ' Next milestone: <strong>' + next.label + '</strong> on <strong>' + fmt(next.date) + '</strong>.' : '') + '</p><table>';
+    rows.forEach(function (r) {
+      var st = r.away < 0 ? plural(-r.away, 'day') + ' ago' : r.away === 0 ? 'Today' : 'in ' + plural(r.away, 'day');
+      html += '<tr><td>' + r.label + '<span class="s">' + fmt(r.date) + ' &middot; ' + st + '</span></td></tr>';
+    });
+    out.innerHTML = html + '</table>';
+  }
+  document.getElementById('b').addEventListener('input', render);
+})();
+</script>
+</body>
+</html>
