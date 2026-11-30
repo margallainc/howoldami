@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import RelatedTools from '../components/RelatedTools';
 import AgeCalculator from '../components/AgeCalculator';
 
 export const metadata: Metadata = {
@@ -31,7 +31,7 @@ const faqSchema = {
       name: 'How many weeks is the average human lifespan?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Based on the global average life expectancy of approximately 73 years, the average human lifespan is around 3,800 weeks. This is the concept at the heart of Oliver Burkeman\'s book Four Thousand Weeks (2021), which uses 4,000 weeks as a rounded figure for a long life. In countries like Japan with higher life expectancy (~84 years), the average reaches about 4,370 weeks.',
+        text: 'Based on the global average life expectancy of approximately 73 years, the average human lifespan is around 3,800 weeks. This is the concept at the heart of Oliver Burkeman\'s book Four Thousand Weeks (2021), which uses 4,000 weeks as a rounded figure for a long life. In countries like Japan with higher life expectancy (~84 years), the average reaches about 4,383 weeks.',
       },
     },
     {
@@ -59,10 +59,10 @@ const weekMilestones = [
   { weeks: '1,565', years: '30 years', note: 'Three decades' },
   { weeks: '2,087', years: '40 years', note: 'Four decades' },
   { weeks: '2,609', years: '50 years', note: 'Half century' },
-  { weeks: '3,000', years: '57 yrs 7 mo', note: 'Three thousand weeks' },
+  { weeks: '3,000', years: '57 yrs 6 mo', note: 'Three thousand weeks' },
   { weeks: '3,130', years: '60 years', note: 'Six decades' },
-  { weeks: '4,000', years: '76 yrs 10 mo', note: 'Burkeman\'s "Four Thousand Weeks"' },
-  { weeks: '4,370', years: '84 years', note: 'Japan average life expectancy' },
+  { weeks: '4,000', years: '76 yrs 8 mo', note: 'Burkeman\'s "Four Thousand Weeks"' },
+  { weeks: '4,383', years: '84 years', note: 'Japan average life expectancy' },
 ];
 
 export default function WeeksOldCalculator() {
@@ -90,6 +90,7 @@ export default function WeeksOldCalculator() {
       </section>
 
       <AgeCalculator />
+
 
       <section className="mt-20">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Week milestones across a lifetime</p>
@@ -126,12 +127,26 @@ export default function WeeksOldCalculator() {
 
         <h2 className="font-display text-[var(--text)] text-2xl pt-4">The Weekly Rhythm of Human Biology</h2>
         <p>
-          The seven-day week is one of the oldest human time structures, appearing independently in ancient Babylonia, India, and China. Its persistence is partly cultural and partly biological: several physiological cycles in humans roughly align with weekly patterns. Studies of circadian biology have found weekly variations in blood pressure, cortisol levels, and immune function that cannot be explained purely by the social rhythm of workweek and weekend.
+          The seven-day week is one of the oldest human time structures, with roots in ancient Babylonian and Jewish practice, and it spread widely through the Roman world. It does not match any astronomical cycle, so it is a cultural convention rather than a natural unit like the day, month or year.
         </p>
         <p>
-          The seven-day period also appears in disease progression research — many viral infections follow roughly weekly cycles of symptom severity. Whether this reflects the week&apos;s social structure or an underlying biological cycle remains an active area of research.
+          That is part of why weeks are useful for counting life: they match how we plan work, school and rest, even though nothing in nature requires them.
         </p>
       </section>
+
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">Counting Weeks: a Worked Example</h2>
+        <p>Take 11,251 days (born 14 March 1995, measured on 1 January 2026) and divide by 7: that is 1,607 full weeks and 2 days. In weeks, this person is in their 1,608th week of life.</p>
+        <p>A common shortcut is age × 52, which would give 30 × 52 = 1,560. That is 47 weeks short of 1,607, for two reasons. The person is actually 30 years and 9 months old, and a year is 52 weeks plus one day (two in a leap year), so the shortcut also drops about 5 weeks over 30 years. Using 52.18 weeks per year (365.25 ÷ 7) fixes the second error.</p>
+        <div className="overflow-x-auto border border-[var(--border)]">
+          <table className="w-full text-sm">
+            <thead><tr className="border-b border-[var(--border)]" style={{ background: 'var(--surface)' }}><th className="text-left px-4 py-3 text-[var(--muted)] font-medium">Week of life</th><th className="text-left px-4 py-3 text-[var(--muted)] font-medium">Date (born 14 Mar 1995)</th></tr></thead>
+            <tbody><tr className="border-b border-[var(--border)]"><td className="px-4 py-3 text-[var(--text)]">1,000th week</td><td className="px-4 py-3 text-[var(--muted)]">13 May 2014</td></tr><tr className="border-b border-[var(--border)]"><td className="px-4 py-3 text-[var(--text)]">1,500th week</td><td className="px-4 py-3 text-[var(--muted)]">12 December 2023</td></tr><tr className="border-b border-[var(--border)]"><td className="px-4 py-3 text-[var(--text)]">2,000th week</td><td className="px-4 py-3 text-[var(--muted)]">12 July 2033</td></tr><tr className="border-b border-[var(--border)]"><td className="px-4 py-3 text-[var(--text)]">4,000th week</td><td className="px-4 py-3 text-[var(--muted)]">at about age 76.7</td></tr></tbody>
+          </table>
+        </div>
+        <p>Weeks of life are not the same as calendar week numbers. ISO calendar weeks start on Monday and some years have 53 of them, so your week-of-life count and the week number printed in a diary will rarely match.</p>
+      </section>
+
 
       <section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>
@@ -150,23 +165,7 @@ export default function WeeksOldCalculator() {
         </div>
       </section>
 
-      <section className="mt-16">
-        <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Related calculators</p>
-        <div className="grid grid-cols-2 sm:grid-cols-3 gap-px border border-[var(--border)]" style={{ background: 'var(--border)' }}>
-          {[
-            { href: '/days-old-calculator', label: 'Days Old' },
-            { href: '/hours-old-calculator', label: 'Hours Old' },
-            { href: '/seconds-old-calculator', label: 'Seconds Old' },
-            { href: '/heartbeats-since-birth', label: 'Heartbeats' },
-            { href: '/blog/how-many-weeks-pregnant-am-i', label: 'Pregnancy Weeks Guide' },
-            { href: '/', label: 'Full Age Calculator' },
-          ].map((item) => (
-            <Link key={item.href} href={item.href} className="bg-[var(--bg)] px-4 py-4 text-sm text-[var(--muted)] hover:text-[var(--text)] hover:bg-[var(--surface)] transition-all">
-              {item.label}
-            </Link>
-          ))}
-        </div>
-      </section>
+      <RelatedTools current="/weeks-old-calculator" />
     </>
   );
 }

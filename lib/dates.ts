@@ -1,0 +1,51 @@
+// Calendar-date arithmetic on yyyy-mm-dd strings. Uses UTC so daylight saving never shifts a result.
+
+export function parseISODate(s: string): Date | null {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s);
+  if (!m) return null;
+  const [y, mo, d] = [Number(m[1]), Number(m[2]), Number(m[3])];
+  const dt = new Date(Date.UTC(y, mo - 1, d));
+  if (dt.getUTCFullYear() !== y || dt.getUTCMonth() !== mo - 1 || dt.getUTCDate() !== d) return null;
+  if (y < 1800 || y > 2200) return null;
+  return dt;
+}
+
+export function totalDays(a: Date, b: Date): number {
+  return Math.round((b.getTime() - a.getTime()) / 86_400_000);
+}
+
+function addMonthsClamped(d: Date, months: number): Date {
+  const y = d.getUTCFullYear();
+  const m = d.getUTCMonth() + months;
+  const last = new Date(Date.UTC(y, m + 1, 0)).getUTCDate();
+  return new Date(Date.UTC(y, m, Math.min(d.getUTCDate(), last)));
+}
+
+/** Whole years, months and days from earlier to later (earlier <= later). */
+export function diffYMD(earlier: Date, later: Date): { years: number; months: number; days: number; totalMonths: number } {
+  let months =
+    (later.getUTCFullYear() - earlier.getUTCFullYear()) * 12 + (later.getUTCMonth() - earlier.getUTCMonth());
+  if (later.getUTCDate() < earlier.getUTCDate()) months -= 1;
+  if (months < 0) months = 0;
+  const anchor = addMonthsClamped(earlier, months);
+  const days = totalDays(anchor, later);
+  return { years: Math.floor(months / 12), months: months % 12, days, totalMonths: months };
+}
+
+/** Monday-to-Friday days from start (inclusive) up to end (exclusive). Holidays are not removed. */
+export function weekdaysBetween(start: Date, end: Date): number {
+  const n = totalDays(start, end);
+  if (n <= 0) return 0;
+  const full = Math.floor(n / 7);
+  let count = full * 5;
+  const startDow = start.getUTCDay();
+  for (let i = 0; i < n % 7; i++) {
+    const dow = (startDow + i) % 7;
+    if (dow !== 0 && dow !== 6) count++;
+  }
+  return count;
+}
+
+export function plural(n: number, word: string): string {
+  return `${n.toLocaleString('en-US')} ${word}${n === 1 ? '' : 's'}`;
+}

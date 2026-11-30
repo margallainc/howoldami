@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import AgeCalculator from '../components/AgeCalculator';
-import Link from 'next/link';
+import RelatedTools from '../components/RelatedTools';
 
 export const metadata: Metadata = {
   title: 'How Many Days Until My Birthday? — Birthday Countdown',
@@ -97,6 +97,7 @@ export default function NextBirthdayCountdown() {
 
       {/* Calculator */}
       <AgeCalculator />
+
 
       {/* Milestone ages table */}
       <section className="mt-24 sm:mt-28">
@@ -195,6 +196,7 @@ export default function NextBirthdayCountdown() {
       </section>
 
       {/* FAQ */}
+
       <section className="mt-24 sm:mt-28">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-8">Questions</p>
         <div className="divide-y divide-[var(--border)]">
@@ -229,23 +231,7 @@ export default function NextBirthdayCountdown() {
         </div>
       </section>
 
-      {/* Related */}
-      <section className="mt-24 sm:mt-28">
-        <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-8">Related calculators</p>
-        <div className="grid grid-cols-2 sm:grid-cols-3 gap-px border border-[var(--border)]" style={{ background: 'var(--border)' }}>
-          {[
-            { href: '/', label: 'Age Calculator' },
-            { href: '/what-day-was-i-born', label: 'What Day Was I Born?' },
-            { href: '/days-old-calculator', label: 'Days Old Calculator' },
-            { href: '/life-expectancy-calculator', label: 'Life Expectancy' },
-            { href: '/blog/milestone-birthdays', label: 'Milestone Birthdays Guide' },
-          ].map((item) => (
-            <Link key={item.href} href={item.href} className="bg-[var(--bg)] px-4 py-4 text-sm text-[var(--muted)] hover:text-[var(--text)] hover:bg-[var(--surface)] transition-all duration-150">
-              {item.label}
-            </Link>
-          ))}
-        </div>
-      </section>
+      <RelatedTools current="/next-birthday-countdown" />
     </>
   );
 }
