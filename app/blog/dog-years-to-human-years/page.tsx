@@ -47,8 +47,8 @@ const largeDogChart = [
 
 const lifeExpectancy = [
   { size: 'Toy / Extra Small', weight: 'Under 10 lbs', examples: 'Chihuahua, Yorkshire Terrier', avgYears: '14–16 years' },
-  { size: 'Small', weight: '10–20 lbs', examples: 'Beagle, Shih Tzu, Dachshund', avgYears: '13–15 years' },
-  { size: 'Medium', weight: '20–50 lbs', examples: 'Cocker Spaniel, Border Collie', avgYears: '11–14 years' },
+  { size: 'Small', weight: '10–20 lbs', examples: 'Shih Tzu, Pug, Miniature Dachshund', avgYears: '13–15 years' },
+  { size: 'Medium', weight: '20–50 lbs', examples: 'Beagle, Cocker Spaniel, Border Collie', avgYears: '11–14 years' },
   { size: 'Large', weight: '50–90 lbs', examples: 'Labrador, German Shepherd', avgYears: '10–12 years' },
   { size: 'Giant', weight: '90+ lbs', examples: 'Great Dane, Saint Bernard', avgYears: '7–10 years' },
 ];
@@ -62,7 +62,7 @@ const faqSchema = {
       name: 'Is it accurate to multiply a dog\'s age by 7?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'No. The "multiply by 7" rule is a popular simplification but biologically inaccurate. Dogs reach sexual maturity by around age 1 (the equivalent of a mid-teenage human), which the ×7 rule misses entirely. A 1-year-old dog is much more developed than a 7-year-old child. A 2025 study in Cell Systems using DNA methylation analysis found that the relationship between dog and human aging is logarithmic, not linear — dogs age very rapidly in their first two years, then slow down considerably.',
+        text: 'No. The "multiply by 7" rule is a popular simplification but biologically inaccurate. Dogs reach sexual maturity by around age 1 (the equivalent of a mid-teenage human), which the ×7 rule misses entirely. A 1-year-old dog is much more developed than a 7-year-old child. A 2020 study in Cell Systems using DNA methylation analysis found that the relationship between dog and human aging is logarithmic, not linear — dogs age very rapidly in their first two years, then slow down considerably.',
       },
     },
     {
@@ -86,7 +86,7 @@ const faqSchema = {
       name: 'What is the oldest dog ever recorded?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Bobi, a purebred Rafeiro do Alentejo from Portugal, was recognised by Guinness World Records as the oldest dog ever at 31 years and 165 days (born May 11, 1992). However, the record has since been disputed on documentation grounds. Before Bobi, the verified record holder was Bluey, an Australian cattle dog who lived to 29 years and 5 months, dying in 1939. Both cases represent extreme outliers far beyond typical lifespans.',
+        text: 'Bobi, a Rafeiro do Alentejo from Portugal, was claimed to be 31 years old and was recognised by Guinness World Records in 2023 as the oldest dog ever. In February 2024, Guinness World Records revoked the title after a review found no conclusive evidence of his age. The long-standing record holder is therefore Bluey, an Australian cattle dog who lived to 29 years and 5 months, dying in 1939. Both stories are extreme outliers far beyond typical lifespans.',
       },
     },
     {
@@ -164,18 +164,22 @@ export default function DogYearsToHumanYears() {
             Systems</em>, used DNA methylation patterns (changes to how genes are expressed over
             time) to build a mathematical model of dog aging. The result was a logarithmic
             relationship: a 1-year-old dog is roughly equivalent to a 31-year-old human; a
-            4-year-old dog is roughly equivalent to a 52-year-old human; an 8-year-old dog
-            is roughly 64 — not 56 as the ×7 rule would suggest.
+            4-year-old dog is roughly equivalent to a 53-year-old human; an 8-year-old dog
+            is roughly 64 — not 56 as the ×7 rule would suggest. The researchers&apos; formula is
+            human age ≈ 16 × ln(dog age) + 31, fitted to Labrador retrievers, so it is an
+            estimate for that breed. The size-based charts below are a different, older rule of
+            thumb that is widely published by veterinary sources. The two do not match, and
+            neither is exact.
           </p>
         </section>
 
         {/* Small dog chart */}
         <section className="mb-10">
           <h2 className="text-2xl font-bold text-slate-900 dark:text-white mb-2">
-            Dog Age in Human Years — Small &amp; Medium Breeds
+            Dog Age in Human Years — Small Breeds
           </h2>
           <p className="text-sm text-slate-500 dark:text-slate-400 mb-4">
-            Applies to dogs under approximately 50 lbs (23 kg): Beagles, Spaniels, Dachshunds, Shih Tzus, Border Collies, etc.
+            Rule of thumb for small dogs up to about 20 lbs (9 kg), such as Chihuahuas, Yorkshire Terriers and Shih Tzus. Medium dogs fall between this chart and the large-breed chart.
           </p>
           <div className="overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-700">
             <table className="w-full text-sm">
@@ -202,10 +206,10 @@ export default function DogYearsToHumanYears() {
         {/* Large dog chart */}
         <section className="mb-10">
           <h2 className="text-2xl font-bold text-slate-900 dark:text-white mb-2">
-            Dog Age in Human Years — Large &amp; Giant Breeds
+            Dog Age in Human Years — Large Breeds
           </h2>
           <p className="text-sm text-slate-500 dark:text-slate-400 mb-4">
-            Applies to dogs over approximately 50 lbs: Labradors, German Shepherds, Golden Retrievers, Rottweilers, Great Danes, Saint Bernards, etc.
+            Rule of thumb for large dogs of about 51–100 lbs (23–45 kg), such as Labradors, German Shepherds and Golden Retrievers. Giant breeds tend to age faster still.
           </p>
           <div className="overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-700">
             <table className="w-full text-sm">
@@ -311,7 +315,7 @@ export default function DogYearsToHumanYears() {
                 range: '7+ years (large breeds) / 10+ years (small)',
                 emoji: '🌟',
                 color: 'border-slate-200 bg-slate-50 dark:border-slate-700 dark:bg-slate-800/30',
-                desc: 'Gradual slowing is normal — reduced exercise tolerance, greying muzzle, possible joint stiffness. Cognitive decline (canine cognitive dysfunction) affects roughly 14% of dogs over 8 years. Semi-annual vet visits, joint support, dental care, and adjusted nutrition become important.',
+                desc: 'Gradual slowing is normal — reduced exercise tolerance, greying muzzle, possible joint stiffness. Cognitive decline (canine cognitive dysfunction) was reported in about 14% of dogs over 8 years in one UK owner survey. Semi-annual vet visits, joint support, dental care, and adjusted nutrition become important.',
               },
             ].map((s) => (
               <div key={s.stage} className={`rounded-xl border p-5 ${s.color}`}>

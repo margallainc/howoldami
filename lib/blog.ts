@@ -1,0 +1,170 @@
+export type Ref = { label: string; url: string };
+
+export type PostMeta = {
+  title: string;
+  published: string; // ISO date, first commit of the post in this repo
+  updated: string; // ISO date
+  notice?: { kind: 'medical' | 'entertainment' | 'estimate'; text: string };
+  refs: Ref[];
+  related: string[]; // slugs
+  tool?: { href: string; label: string };
+};
+
+const MEDICAL =
+  'This article is general information, not medical advice. It cannot replace a conversation with your doctor, midwife or another qualified health professional about your own situation.';
+
+export const POSTS: Record<string, PostMeta> = {
+  'how-many-weeks-pregnant-am-i': {
+    title: 'How Many Weeks Pregnant Am I?',
+    published: '2026-04-16',
+    updated: '2026-11-30',
+    notice: {
+      kind: 'medical',
+      text:
+        MEDICAL +
+        ' Due dates and gestational age are confirmed by your care provider, usually with an ultrasound. Contact them or local emergency services for any urgent symptom.',
+    },
+    refs: [
+      { label: 'ACOG: How Your Fetus Grows During Pregnancy', url: 'https://www.acog.org/womens-health/faqs/how-your-fetus-grows-during-pregnancy' },
+      { label: 'NHS: Pregnancy', url: 'https://www.nhs.uk/pregnancy/' },
+    ],
+    related: ['milestone-birthdays', 'how-to-calculate-your-exact-age', 'birth-month-personality'],
+    tool: { href: '/weeks-old-calculator', label: 'Weeks Old Calculator' },
+  },
+  'dog-years-to-human-years': {
+    title: 'Dog Years to Human Years',
+    published: '2026-04-16',
+    updated: '2026-11-30',
+    notice: {
+      kind: 'medical',
+      text: 'Age conversions are estimates. For your own dog\u2019s health, diet and vet visits, ask your veterinarian.',
+    },
+    refs: [
+      { label: 'Wang et al. (2020), Cell Systems: Quantitative translation of dog-to-human aging by conserved remodeling of the DNA methylome', url: 'https://doi.org/10.1016/j.cels.2020.06.006' },
+      { label: 'National Institute on Aging: Epigenetics study updates the dog-to-human age formula', url: 'https://www.nia.nih.gov/news/epigenetics-study-updates-dog-human-age-formula-implications-cross-species-comparison-help' },
+      { label: 'AAHA: Canine Life Stage Definitions', url: 'https://www.aaha.org/resources/life-stage-canine-2019/canine-life-stage-definitions/' },
+      { label: 'UC Davis School of Veterinary Medicine: Calculating Your Dog\u2019s Age', url: 'https://healthtopics.vetmed.ucdavis.edu/health-topics/canine/calculating-your-dogs-age' },
+    ],
+    related: ['how-to-calculate-your-exact-age', 'milestone-birthdays', 'heartbeats-in-a-lifetime'],
+    tool: { href: '/', label: 'Exact Age Calculator' },
+  },
+  'life-expectancy-by-country': {
+    title: 'Life Expectancy by Country',
+    published: '2026-04-16',
+    updated: '2026-11-30',
+    notice: {
+      kind: 'estimate',
+      text: 'Life expectancy is a population average at birth. It is not a prediction for any one person, and figures differ by source, year and method.',
+    },
+    refs: [
+      { label: 'WHO: Life expectancy and healthy life expectancy', url: 'https://www.who.int/data/gho/data/themes/mortality-and-global-health-estimates/ghe-life-expectancy-and-healthy-life-expectancy' },
+      { label: 'World Bank: Life expectancy at birth, total (years)', url: 'https://data.worldbank.org/indicator/SP.DYN.LE00.IN' },
+      { label: 'United Nations: World Population Prospects', url: 'https://population.un.org/wpp/' },
+      { label: 'CDC NCHS: U.S. life expectancy fell again in 2021', url: 'https://www.cdc.gov/nchs/pressroom/releases/20221222.html' },
+      { label: 'Fadnes et al. (2022), PLOS Medicine: Estimating impact of food choices on life expectancy', url: 'https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1003889' },
+    ],
+    related: ['milestone-birthdays', 'heartbeats-in-a-lifetime', 'what-generation-am-i'],
+    tool: { href: '/life-expectancy-calculator', label: 'Life Expectancy Calculator' },
+  },
+  'heartbeats-in-a-lifetime': {
+    title: 'Heartbeats in a Lifetime',
+    published: '2026-04-16',
+    updated: '2026-11-30',
+    notice: {
+      kind: 'medical',
+      text: 'Heartbeat totals are estimates based on an average resting rate. If you are worried about your own heart rate, speak to a doctor.',
+    },
+    refs: [
+      { label: 'American Heart Association: All About Heart Rate', url: 'https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse' },
+      { label: 'Mayo Clinic: Heart rate, what\u2019s normal?', url: 'https://www.mayoclinic.org/healthy-lifestyle/fitness/expert-answers/heart-rate/faq-20057979' },
+    ],
+    related: ['life-expectancy-by-country', 'milestone-birthdays', 'how-to-calculate-your-exact-age'],
+    tool: { href: '/heartbeats-since-birth', label: 'Heartbeats Calculator' },
+  },
+  'what-generation-am-i': {
+    title: 'What Generation Am I?',
+    published: '2026-04-16',
+    updated: '2026-11-30',
+    refs: [
+      { label: 'Pew Research Center: Where Millennials end and Generation Z begins', url: 'https://www.pewresearch.org/short-reads/2019/01/17/where-millennials-end-and-generation-z-begins/' },
+    ],
+    related: ['milestone-birthdays', 'birthday-facts-and-statistics', 'life-expectancy-by-country'],
+    tool: { href: '/', label: 'Exact Age Calculator' },
+  },
+  'zodiac-sign-by-birthday': {
+    title: 'Zodiac Sign by Birthday',
+    published: '2026-04-16',
+    updated: '2026-11-30',
+    notice: {
+      kind: 'entertainment',
+      text: 'Astrology is a cultural tradition, not a science. Personality descriptions here are for entertainment and do not predict real outcomes.',
+    },
+    refs: [{ label: 'Encyclopaedia Britannica: Zodiac', url: 'https://www.britannica.com/topic/zodiac' }],
+    related: ['birth-month-personality', 'birthday-facts-and-statistics', 'milestone-birthdays'],
+    tool: { href: '/what-day-was-i-born', label: 'What Day Was I Born?' },
+  },
+  'birth-month-personality': {
+    title: 'What Your Birth Month Says About You',
+    published: '2026-04-16',
+    updated: '2026-11-30',
+    notice: {
+      kind: 'medical',
+      text:
+        'Birth-month studies describe small differences across large groups, and they show association, not cause. They say little about any individual. ' +
+        MEDICAL,
+    },
+    refs: [
+      { label: 'Boland et al. (2015), JAMIA: Birth month affects lifetime disease risk, a phenome-wide method', url: 'https://academic.oup.com/jamia/article/22/5/1042/930268' },
+      { label: 'Columbia University Irving Medical Center: Data scientists find connections between birth month and health', url: 'https://www.cuimc.columbia.edu/news/data-scientists-find-connections-between-birth-month-and-health' },
+      { label: 'CDC NCHS: Birth data (National Vital Statistics System)', url: 'https://www.cdc.gov/nchs/nvss/births.htm' },
+      { label: 'Gavrilov and Gavrilova (2011), Journal of Aging Research: Season of birth and exceptional longevity', url: 'https://pubmed.ncbi.nlm.nih.gov/22187646/' },
+      { label: 'Institute for Fiscal Studies: When should summer-born children start school?', url: 'https://ifs.org.uk/articles/when-should-summer-born-children-start-school' },
+    ],
+    related: ['zodiac-sign-by-birthday', 'birthday-facts-and-statistics', 'milestone-birthdays'],
+    tool: { href: '/what-day-was-i-born', label: 'What Day Was I Born?' },
+  },
+  'milestone-birthdays': {
+    title: 'Milestone Birthdays',
+    published: '2026-04-16',
+    updated: '2026-11-30',
+    notice: { kind: 'medical', text: MEDICAL },
+    refs: [
+      { label: 'National Institute on Aging: What Is Menopause?', url: 'https://www.nia.nih.gov/health/menopause/what-menopause' },
+      { label: 'U.S. Social Security Administration: Retirement age and benefit reduction', url: 'https://www.ssa.gov/benefits/retirement/planner/agereduction.html' },
+      { label: 'U.S. Census Bureau: Age and Sex', url: 'https://www.census.gov/topics/population/age-and-sex.html' },
+    ],
+    related: ['life-expectancy-by-country', 'what-generation-am-i', 'birthday-facts-and-statistics'],
+    tool: { href: '/next-birthday-countdown', label: 'Birthday Countdown' },
+  },
+  'birthday-facts-and-statistics': {
+    title: 'Birthday Facts and Statistics',
+    published: '2026-04-16',
+    updated: '2026-11-30',
+    refs: [
+      { label: 'CDC NCHS: Birth data (National Vital Statistics System)', url: 'https://www.cdc.gov/nchs/nvss/births.htm' },
+      { label: 'CDC NCHS FastStats: Births and natality', url: 'https://www.cdc.gov/nchs/fastats/births.htm' },
+      { label: 'Ajdacic-Gross et al. (2012): Death has a preference for birthdays', url: 'https://pubmed.ncbi.nlm.nih.gov/22658822/' },
+      { label: 'Guinness World Records: Oldest dog ever review concluded, 2024', url: 'https://www.guinnessworldrecords.com/news/2024/2/guinness-world-records-concludes-oldest-dog-ever-review-launched-after-bobis-dea-765022' },
+    ],
+    related: ['birth-month-personality', 'zodiac-sign-by-birthday', 'milestone-birthdays'],
+    tool: { href: '/next-birthday-countdown', label: 'Birthday Countdown' },
+  },
+  'how-to-calculate-your-exact-age': {
+    title: 'How to Calculate Your Exact Age',
+    published: '2026-04-16',
+    updated: '2026-11-30',
+    refs: [
+      { label: 'timeanddate.com: Leap years', url: 'https://www.timeanddate.com/date/leapyear.html' },
+      { label: 'Encyclopaedia Britannica: Gregorian calendar', url: 'https://www.britannica.com/science/Gregorian-calendar' },
+    ],
+    related: ['milestone-birthdays', 'heartbeats-in-a-lifetime', 'what-generation-am-i'],
+    tool: { href: '/', label: 'Exact Age Calculator' },
+  },
+};
+
+export function formatDate(iso: string): string {
+  const [y, m, d] = iso.split('-').map(Number);
+  return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString('en-US', {
+    year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC',
+  });
+}

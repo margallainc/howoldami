@@ -23,10 +23,10 @@ const trimesters = [
     badge: 'bg-rose-100 text-rose-700 dark:bg-rose-900/40 dark:text-rose-400',
     babyHighlights: [
       'Week 4: The embryo implants in the uterine wall; hCG hormone triggers a positive pregnancy test.',
-      'Week 6: The heart begins to beat — approximately 100–160 bpm.',
+      'Week 6: The heart begins to beat, and a heartbeat can usually be seen on ultrasound around this time.',
       'Week 8: All major organ systems have started forming. Facial features are emerging.',
-      'Week 10: Fingers and toes are distinct. The embryo is now officially called a fetus.',
-      'Week 12: The fetus is about 2.5 inches (6 cm) long. Risk of miscarriage drops sharply after this point.',
+      'Week 10: Fingers and toes are distinct. The embryo is still called an embryo until about week 11.',
+      'Week 12: The fetus is about 2 inches (5 to 6 cm) long and is now called a fetus. Risk of miscarriage drops sharply after this point.',
     ],
     momHighlights: [
       'Nausea (morning sickness) is common — though it can strike at any hour.',
@@ -62,11 +62,11 @@ const trimesters = [
     color: 'border-indigo-200 dark:border-indigo-800 bg-indigo-50 dark:bg-indigo-900/20',
     badge: 'bg-indigo-100 text-indigo-700 dark:bg-indigo-900/40 dark:text-indigo-400',
     babyHighlights: [
-      'Week 28: Brain development accelerates rapidly. The baby can dream (REM sleep begins).',
+      'Week 28: Brain development accelerates rapidly. Rapid eye movement (REM) sleep patterns can first be seen around this time.',
       'Week 32: Bones are fully formed but still soft. The baby is practising breathing.',
       'Week 36: Most babies turn head-down in preparation for birth.',
       'Week 38: Considered "early term" — lungs and brain are still maturing.',
-      'Week 40: Full term. The average first-time birth occurs at 40 weeks + 5 days.',
+      'Week 40: The estimated due date. Full term is 39 weeks through 40 weeks and 6 days.',
     ],
     momHighlights: [
       'Braxton Hicks contractions become more frequent — practice contractions preparing the uterus.',
@@ -81,7 +81,7 @@ const weekMilestones = [
   { week: 4, milestone: 'Positive pregnancy test possible; embryo implants' },
   { week: 6, milestone: 'Heartbeat detectable on ultrasound' },
   { week: 8, milestone: 'All major organs begin forming' },
-  { week: 10, milestone: 'Officially called a fetus; fingers & toes visible' },
+  { week: 10, milestone: 'Fingers and toes distinct; fetal stage begins around week 11' },
   { week: 12, milestone: 'First trimester ends; miscarriage risk drops' },
   { week: 16, milestone: 'Facial expressions appear; fingerprints develop' },
   { week: 20, milestone: 'Anatomy scan; movement felt ("quickening")' },
@@ -91,7 +91,7 @@ const weekMilestones = [
   { week: 36, milestone: 'Baby turns head-down; considered "late preterm"' },
   { week: 37, milestone: 'Early term — lungs near maturity' },
   { week: 39, milestone: 'Full term begins' },
-  { week: 40, milestone: 'Due date (average first births: 40w + 5 days)' },
+  { week: 40, milestone: 'Estimated due date' },
   { week: 42, milestone: 'Post-term; induction typically considered' },
 ];
 
@@ -112,7 +112,7 @@ const faqSchema = {
       name: 'What is a due date and how accurate is it?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'A due date is calculated as 40 weeks (280 days) from the first day of the last menstrual period. Only about 5% of babies are born on their exact due date. Around 80% of births occur within two weeks before or after the due date. The due date is best understood as the midpoint of a likely birth window rather than a precise prediction.',
+        text: 'A due date is calculated as 40 weeks (280 days) from the first day of the last menstrual period. Only about 5% of babies are born on their exact due date. Most births happen within a couple of weeks either side of the due date. The due date is best understood as the midpoint of a likely birth window rather than a precise prediction.',
       },
     },
     {
@@ -144,7 +144,7 @@ const faqSchema = {
       name: 'What is the viability threshold in pregnancy?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'The viability threshold — the point at which a fetus can potentially survive outside the womb with intensive medical support — is generally considered to be around 22–24 weeks. Survival rates improve dramatically with each additional week: around 22 weeks the survival rate with intensive care is approximately 10–35%; by 25 weeks it rises to around 50–70%; by 28 weeks it exceeds 90%. Most NICUs will initiate intensive care from 23–24 weeks onward.',
+        text: 'The viability threshold — the point at which a fetus can potentially survive outside the womb with intensive medical support — is generally considered to be around 22–24 weeks. Survival rates improve dramatically with each additional week: survival rates with intensive care rise steeply between 22 and 28 weeks, and by 28 weeks most babies survive. Exact figures vary by hospital and country, and the policy on starting intensive care also varies. Ask your care provider about the numbers where you live.',
       },
     },
   ],

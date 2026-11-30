@@ -25,9 +25,9 @@ const articles = [
   },
   {
     slug: 'birth-month-personality',
-    title: 'What Your Birth Month Says About You — Science & Personality',
+    title: 'What Your Birth Month Says About You: What the Research Shows',
     description:
-      'What does your birth month say about your personality, health, and life outcomes? The real science behind birth month effects — from the relative age effect to vitamin D and career patterns.',
+      'What does research say about birth month, health and school outcomes? The relative age effect, the Columbia disease study, and what is not supported.',
     category: 'Birthdays',
     readTime: '10 min read',
   },
@@ -57,7 +57,7 @@ const articles = [
   },
   {
     slug: 'life-expectancy-by-country',
-    title: 'Life Expectancy by Country 2025: Full Global Rankings',
+    title: 'Life Expectancy by Country: WHO Rankings (2023 Data)',
     description:
       'A comprehensive breakdown of average life expectancy across 80+ countries, the factors that drive the differences, and what the data means for how you think about your own lifespan.',
     category: 'Life Stats',
@@ -81,9 +81,9 @@ const articles = [
   },
   {
     slug: 'birthday-facts-and-statistics',
-    title: '35 Fascinating Birthday Facts & Statistics You Never Knew',
+    title: '18 Birthday Facts and Statistics, Checked Against Sources',
     description:
-      "From the world's most common birth month to the odds of sharing a birthday with someone famous — a deep dive into the surprising science and statistics of birthdays.",
+      "The most common birthday, the birthday problem, birth month and health research, and more, each with its source.",
     category: 'Birthdays',
     readTime: '8 min read',
   },

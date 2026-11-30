@@ -100,7 +100,7 @@ export default function HowToCalculateExactAge() {
       <div className="prose prose-slate dark:prose-invert max-w-none space-y-6 text-slate-600 dark:text-slate-400">
 
         <p className="text-lg leading-relaxed">
-          Most people know their age in years. Fewer know it in months. Almost no one knows it in days &mdash; and yet that number is often the most striking. A 30-year-old has lived approximately 10,950 days. A 50-year-old, around 18,250. These numbers carry a different kind of weight than &quot;30&quot; or &quot;50,&quot; and calculating them precisely is more interesting than it first appears.
+          Most people know their age in years. Fewer know it in months. Almost no one knows it in days &mdash; and yet that number is often the most striking. A 30-year-old has lived approximately 10,950 days. A 50-year-old, around 18,263. These numbers carry a different kind of weight than &quot;30&quot; or &quot;50,&quot; and calculating them precisely is more interesting than it first appears.
         </p>
 
         <div className="bg-indigo-50 dark:bg-indigo-900/20 border border-indigo-200 dark:border-indigo-800 rounded-xl p-5 my-8">
@@ -184,7 +184,7 @@ export default function HowToCalculateExactAge() {
           </div>
         </div>
         <p>
-          The millisecond approach is elegant because it sidesteps all the calendar arithmetic. Leap years, varying month lengths, and timezone considerations are handled automatically by using the actual elapsed time. This is exactly how our calculator works.
+          The millisecond approach is elegant because it sidesteps all the calendar arithmetic. Leap years and varying month lengths are handled automatically by using the actual elapsed time. Daylight saving changes and the time of day you were born can shift the result by a few hours, which is why calculators usually compare calendar dates. This is exactly how our calculator works.
         </p>
 
         <h2 className="text-2xl font-bold text-slate-900 dark:text-white mt-10">
@@ -213,17 +213,17 @@ export default function HowToCalculateExactAge() {
             </thead>
             <tbody className="divide-y divide-slate-200 dark:divide-slate-700">
               {[
-                { age: 1, days: '365', hours: '8,760', seconds: '31,536,000' },
-                { age: 5, days: '1,827', hours: '43,848', seconds: '157,852,800' },
-                { age: 10, days: '3,653', hours: '87,672', seconds: '315,619,200' },
-                { age: 18, days: '6,575', hours: '157,800', seconds: '568,080,000' },
-                { age: 21, days: '7,670', hours: '184,080', seconds: '662,688,000' },
-                { age: 25, days: '9,132', hours: '219,168', seconds: '789,004,800' },
-                { age: 30, days: '10,957', hours: '262,968', seconds: '946,684,800' },
+                { age: 1, days: '365.25', hours: '8,766', seconds: '31,557,600' },
+                { age: 5, days: '1,826.25', hours: '43,830', seconds: '157,788,000' },
+                { age: 10, days: '3,652.5', hours: '87,660', seconds: '315,576,000' },
+                { age: 18, days: '6,574.5', hours: '157,788', seconds: '568,036,800' },
+                { age: 21, days: '7,670.25', hours: '184,086', seconds: '662,709,600' },
+                { age: 25, days: '9,131.25', hours: '219,150', seconds: '788,940,000' },
+                { age: 30, days: '10,957.5', hours: '262,980', seconds: '946,728,000' },
                 { age: 40, days: '14,610', hours: '350,640', seconds: '1,262,304,000' },
-                { age: 50, days: '18,263', hours: '438,312', seconds: '1,577,923,200' },
+                { age: 50, days: '18,262.5', hours: '438,300', seconds: '1,577,880,000' },
                 { age: 60, days: '21,915', hours: '525,960', seconds: '1,893,456,000' },
-                { age: 70, days: '25,568', hours: '613,632', seconds: '2,209,075,200' },
+                { age: 70, days: '25,567.5', hours: '613,620', seconds: '2,209,032,000' },
                 { age: 80, days: '29,220', hours: '701,280', seconds: '2,524,608,000' },
                 { age: 100, days: '36,525', hours: '876,600', seconds: '3,155,760,000' },
               ].map((row, i) => (
@@ -236,7 +236,7 @@ export default function HowToCalculateExactAge() {
               ))}
             </tbody>
           </table>
-          <p className="text-xs text-slate-400 dark:text-slate-500 mt-2">Figures use average year length of 365.25 days. Exact values vary by birthdate due to leap year distribution.</p>
+          <p className="text-xs text-slate-400 dark:text-slate-500 mt-2">Figures use an average year length of 365.25 days. Exact values vary by birthdate depending on how many leap days you have lived through.</p>
         </div>
 
         <h2 className="text-2xl font-bold text-slate-900 dark:text-white mt-10">
@@ -260,7 +260,7 @@ export default function HowToCalculateExactAge() {
           </li>
           <li className="flex gap-3">
             <span className="mt-1.5 w-2 h-2 rounded-full bg-indigo-400 flex-shrink-0"></span>
-            <div><strong className="text-slate-900 dark:text-white">Seconds</strong> are the most visceral unit. Watching your second count tick upward in real time &mdash; crossing a billion seconds at around age 31 &mdash; makes time feel both fast and precious in a way that &quot;turning 31&quot; does not.</div>
+            <div><strong className="text-slate-900 dark:text-white">Seconds</strong> are the most visceral unit. Watching your second count tick upward in real time &mdash; crossing a billion seconds at about age 31 and eight months &mdash; makes time feel both fast and precious in a way that a birthday does not.</div>
           </li>
         </ul>
 
