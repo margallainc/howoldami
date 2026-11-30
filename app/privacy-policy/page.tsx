@@ -14,7 +14,7 @@ export default function PrivacyPolicyPage() {
         Privacy Policy
       </h1>
       <p className="text-sm text-slate-400 dark:text-slate-500 mb-10">
-        Last updated: March 4, 2026
+        Last updated: November 30, 2026
       </p>
 
       <div className="prose prose-slate dark:prose-invert max-w-none space-y-8 text-slate-600 dark:text-slate-400">
@@ -115,13 +115,32 @@ export default function PrivacyPolicyPage() {
           </p>
 
           <h3 className="text-lg font-semibold text-slate-900 dark:text-white">
-            Analytics Cookies
+            Analytics
           </h3>
           <p>
-            We may use third-party analytics services (such as Google Analytics) to help understand
-            Site usage. These services collect information about how visitors interact with the Site,
-            including pages viewed, time on site, and navigation paths. This data is aggregated and
-            anonymized.
+            We do not currently run a third-party analytics service on this Site. Our hosting
+            provider (Cloudflare) processes requests and may keep standard server logs, such as IP
+            address and pages requested, for security and performance. If we add an analytics tool
+            in the future, we will update this policy first.
+          </p>
+          <h3 className="text-lg font-semibold text-slate-900 dark:text-white">
+            Consent and Your Choices
+          </h3>
+          <p>
+            Visitors in the European Economic Area, the United Kingdom and Switzerland are shown a
+            consent message from Google before personalized ads or advertising cookies are used.
+            You can change your choice at any time using the privacy settings link on the Site when
+            it is shown, or by clearing your browser cookies. You can also learn how Google uses
+            information from sites that use its services at{' '}
+            <a
+              href="https://policies.google.com/technologies/partner-sites"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-indigo-500 hover:text-indigo-600 dark:text-indigo-400 dark:hover:text-indigo-300 underline"
+            >
+              policies.google.com/technologies/partner-sites
+            </a>
+            .
           </p>
         </section>
 
@@ -156,13 +175,13 @@ export default function PrivacyPolicyPage() {
           </h2>
           <p>
             Since we do not collect personal data through our calculator tool, there is no personal
-            data to retain. Server logs and analytics data may be retained for a reasonable period to
+            data to retain. Server logs may be retained for a reasonable period to
             analyze trends and improve the Site, after which they are deleted or anonymized.
           </p>
         </section>
 
         {/* Children's Privacy */}
-        {/* <section>
+        <section>
           <h2 className="text-xl font-semibold text-slate-900 dark:text-white">
             Children&apos;s Privacy
           </h2>
@@ -172,7 +191,7 @@ export default function PrivacyPolicyPage() {
             that your child has provided personal information to us, please contact us so that we
             can take appropriate action.
           </p>
-        </section> */}
+        </section>
 
         {/* Your Rights */}
         <section>
@@ -202,8 +221,7 @@ export default function PrivacyPolicyPage() {
             periodically to stay informed about how we protect your information.
           </p>
         </section>
-{/* 
-        Contact
+{/* Contact */}
         <section>
           <h2 className="text-xl font-semibold text-slate-900 dark:text-white">
             Contact Us
@@ -215,13 +233,14 @@ export default function PrivacyPolicyPage() {
           <p>
             <strong>Email:</strong>{' '}
             <a
-              href="mailto:privacy@secondsalive.com"
+              href="mailto:info@townframe.ca"
               className="text-indigo-500 hover:text-indigo-600 dark:text-indigo-400 dark:hover:text-indigo-300 underline"
             >
-              privacy@secondsalive.com
-            </a>
+              info@townframe.ca
+            </a>{' '}
+            (or use the <a href="/contact" className="underline">contact page</a>)
           </p>
-        </section> */}
+        </section>
       </div>
     </div>
   );

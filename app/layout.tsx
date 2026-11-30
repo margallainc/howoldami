@@ -98,24 +98,24 @@ export default function RootLayout({
             </Link>
 
             {/* Nav links */}
-            <nav className="flex items-center gap-6 sm:gap-8">
+            <nav className="flex items-center gap-4 sm:gap-8" aria-label="Main">
               <Link
                 href="/blog"
-                className="hidden sm:block text-xs tracking-widest uppercase text-[var(--muted)] hover:text-[var(--text)] transition-colors duration-200"
+                className="text-xs tracking-widest uppercase text-[var(--muted)] hover:text-[var(--text)] transition-colors duration-200"
               >
                 Blog
               </Link>
               <Link
                 href="/about"
-                className="hidden sm:block text-xs tracking-widest uppercase text-[var(--muted)] hover:text-[var(--text)] transition-colors duration-200"
+                className="text-xs tracking-widest uppercase text-[var(--muted)] hover:text-[var(--text)] transition-colors duration-200"
               >
                 About
               </Link>
               <Link
-                href="/sleep"
-                className="hidden sm:block text-xs tracking-widest uppercase text-[var(--muted)] hover:text-[var(--text)] transition-colors duration-200"
+                href="/contact"
+                className="text-xs tracking-widest uppercase text-[var(--muted)] hover:text-[var(--text)] transition-colors duration-200"
               >
-                Sleep
+                Contact
               </Link>
               <DarkModeToggle />
             </nav>
@@ -130,10 +130,11 @@ export default function RootLayout({
         {/* ── Footer ── */}
         <footer className="border-t border-[var(--border)] mt-24">
           <div className="max-w-5xl mx-auto px-6 sm:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[var(--muted)] text-xs tracking-wide">
-            <span>© 2025 Seconds Alive — all calculations run in your browser, nothing is stored</span>
+            <span>© {new Date().getFullYear()} Seconds Alive. Your birthdate is calculated in your browser and never sent to us. Ads use cookies; see Privacy.</span>
             <div className="flex items-center gap-5">
               <Link href="/blog" className="hover:text-[var(--text)] transition-colors">Blog</Link>
               <Link href="/about" className="hover:text-[var(--text)] transition-colors">About</Link>
+              <Link href="/contact" className="hover:text-[var(--text)] transition-colors">Contact</Link>
               <Link href="/privacy-policy" className="hover:text-[var(--text)] transition-colors">Privacy</Link>
               <Link href="/terms-of-service" className="hover:text-[var(--text)] transition-colors">Terms</Link>
             </div>

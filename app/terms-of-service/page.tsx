@@ -219,7 +219,7 @@ export default function TermsOfServicePage() {
         </section>
 
         {/* Contact */}
-        {/* <section>
+        <section>
           <h2 className="text-xl font-semibold text-slate-900 dark:text-white">
             14. Contact Us
           </h2>
@@ -229,13 +229,13 @@ export default function TermsOfServicePage() {
           <p>
             <strong>Email:</strong>{' '}
             <a
-              href="mailto:legal@secondsalive.com"
+              href="mailto:info@townframe.ca"
               className="text-indigo-500 hover:text-indigo-600 dark:text-indigo-400 dark:hover:text-indigo-300 underline"
             >
-              legal@secondsalive.com
+              info@townframe.ca
             </a>
           </p>
-        </section> */}
+        </section>
       </div>
     </div>
   );

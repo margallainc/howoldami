@@ -237,7 +237,6 @@ export default function NextBirthdayCountdown() {
             { href: '/', label: 'Age Calculator' },
             { href: '/what-day-was-i-born', label: 'What Day Was I Born?' },
             { href: '/days-old-calculator', label: 'Days Old Calculator' },
-            { href: '/age-in-days', label: 'Age in Days' },
             { href: '/life-expectancy-calculator', label: 'Life Expectancy' },
             { href: '/blog/milestone-birthdays', label: 'Milestone Birthdays Guide' },
           ].map((item) => (
