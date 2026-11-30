@@ -88,32 +88,32 @@ export default function RootLayout({
       <body className="min-h-screen transition-colors duration-300">
         {/* ── Navigation ── */}
         <header className="sticky top-0 z-50 border-b border-[var(--border)] bg-[var(--bg)]/90 backdrop-blur-md">
-          <div className="max-w-5xl mx-auto px-6 sm:px-8 h-14 flex items-center justify-between">
+          <div className="max-w-5xl mx-auto px-4 sm:px-8 h-14 flex items-center justify-between">
             {/* Wordmark */}
             <Link
               href="/"
-              className="text-[var(--text)] text-sm font-medium tracking-[0.15em] uppercase hover:text-[var(--gold)] transition-colors duration-200"
+              className="text-[var(--text)] text-xs sm:text-sm font-medium tracking-[0.1em] sm:tracking-[0.15em] whitespace-nowrap shrink-0 uppercase hover:text-[var(--gold)] transition-colors duration-200"
             >
               Seconds Alive
             </Link>
 
             {/* Nav links */}
-            <nav className="flex items-center gap-4 sm:gap-8" aria-label="Main">
+            <nav className="flex items-center gap-3 sm:gap-8" aria-label="Main">
               <Link
                 href="/blog"
-                className="text-xs tracking-widest uppercase text-[var(--muted)] hover:text-[var(--text)] transition-colors duration-200"
+                className="text-[11px] sm:text-xs tracking-wider sm:tracking-widest uppercase text-[var(--muted)] hover:text-[var(--text)] transition-colors duration-200"
               >
                 Blog
               </Link>
               <Link
                 href="/about"
-                className="text-xs tracking-widest uppercase text-[var(--muted)] hover:text-[var(--text)] transition-colors duration-200"
+                className="text-[11px] sm:text-xs tracking-wider sm:tracking-widest uppercase text-[var(--muted)] hover:text-[var(--text)] transition-colors duration-200"
               >
                 About
               </Link>
               <Link
                 href="/contact"
-                className="text-xs tracking-widest uppercase text-[var(--muted)] hover:text-[var(--text)] transition-colors duration-200"
+                className="text-[11px] sm:text-xs tracking-wider sm:tracking-widest uppercase text-[var(--muted)] hover:text-[var(--text)] transition-colors duration-200"
               >
                 Contact
               </Link>
