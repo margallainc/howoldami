@@ -11,6 +11,7 @@ export const TOOLS = [
   { href: '/next-birthday-countdown', label: 'Birthday Countdown', note: 'Days until your next birthday' },
   { href: '/what-day-was-i-born', label: 'What Day Was I Born?', note: 'The weekday of your birth date' },
   { href: '/age-milestone-calculator', label: 'Age Milestones', note: '10,000 days, 1 billion seconds and more' },
+  { href: '/age-on-date-calculator', label: 'Age on a Date', note: 'Your exact age on any past or future date' },
   { href: '/age-difference-calculator', label: 'Age Difference', note: 'The gap between two birth dates' },
   { href: '/days-between-dates', label: 'Days Between Dates', note: 'Count days and weekdays between two dates' },
 ];

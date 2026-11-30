@@ -122,6 +122,7 @@ export default function Home() {
             { href: '/age-difference-calculator', label: 'Age Difference' },
             { href: '/days-between-dates', label: 'Days Between Dates' },
             { href: '/age-milestone-calculator', label: 'Age Milestones' },
+            { href: '/age-on-date-calculator', label: 'Age on a Date' },
           ].map((item) => (
             <Link
               key={item.href}
