@@ -23,8 +23,8 @@ const milestones = [
     badgeColor: 'bg-sky-100 text-sky-700 dark:bg-sky-900/40 dark:text-sky-400',
     body: [
       'Turning 18 is the most legally consequential birthday in most of the world. In the U.S., U.K., Canada, and Australia, it marks the formal transition into adulthood — the right to vote, sign contracts, join the military, and be tried as an adult.',
-      'Neurologically, though, the prefrontal cortex — responsible for impulse control, risk assessment, and long-term planning — will not fully develop until around age 25. This is why 18 feels simultaneously like "everything changes" and "nothing actually changes." The legal leap is real; the neuroscience has its own timeline.',
-      'Culturally, 18 is celebrated with particular intensity across Latin America (the quinceañera tradition extends into an 18th-birthday equivalent in some regions), and is the centerpiece of British "18th birthday" party culture.',
+      'Neurologically, the brain keeps maturing well past 18. Brain imaging research suggests the prefrontal cortex, which supports impulse control and planning, continues developing into the mid-20s. That is one reason 18 can feel like "everything changes" and "nothing changes" at once. The legal leap is real, and the biology moves on its own timeline.',
+      'The legal age of majority is 18 in most countries, but it varies. It is 19 in some Canadian provinces and 20 in Japan until 2022, so check the local rules.',
     ],
   },
   {
@@ -36,7 +36,7 @@ const milestones = [
     body: [
       'In the United States, 21 is the true cultural arrival into adulthood — the legal drinking age creates a sharp milestone that many other countries lack. It has become one of the most heavily celebrated birthdays in American culture.',
       'Beyond the U.S., 21 carries historical weight from a time when it marked full legal majority (the age at which a person was considered capable of managing their own affairs without a guardian). That legal threshold has since moved to 18 in most countries, but 21 retains its cultural symbolism.',
-      'Physically, 21 is close to peak performance in many athletic domains — reaction time, lung capacity, and muscle recovery are all near their apex. It is also, notably, one of the last stages before the long, slow beginning of biological aging becomes measurable.',
+      'Physically, many people are near their athletic peak in their early to mid 20s, though this varies a lot by sport and by person.',
     ],
   },
   {
@@ -47,22 +47,22 @@ const milestones = [
     badgeColor: 'bg-indigo-100 text-indigo-700 dark:bg-indigo-900/40 dark:text-indigo-400',
     body: [
       'No milestone birthday generates more cultural anxiety than 30. It is the first birthday where adulthood is no longer provisional — you are, by any reasonable measure, a grown-up, and that triggers a specific kind of self-assessment. "Did I do everything I was supposed to by now?"',
-      'The reality, according to psychology researchers, is that people\'s 30s are consistently rated as among their happiest years. Identity crystallizes. The social comparisons that plagued the 20s soften. Decision-making improves as the prefrontal cortex reaches full maturity. Research by Harvard psychologist Daniel Levinson calls it the "settling down" phase — a time of increasing clarity about what actually matters.',
-      'Physically, 30 is when some changes become measurable even if they are not yet noticeable. Muscle mass begins its slow decline (about 3-5% per decade without resistance training). Metabolic rate edges down. Recovery after hard exercise takes slightly longer. None of this is dramatic at 30, but it is the beginning of a trend that rewards attention.',
+      'Surveys in many countries find that life satisfaction does not fall off at 30. For most people the 30s bring a mix of career, family and money changes, and how people feel about turning 30 varies widely. Psychologist Daniel Levinson described the early 30s as a transition in adult development, a time when many people reassess their choices.',
+      'Physically, some changes start to become measurable around 30. Muscle mass tends to decline slowly, often cited as about 3 to 5 percent per decade without resistance training, and recovery from hard exercise can take a little longer. None of this is dramatic at 30.',
       'Culturally, the 30th birthday has become one of the most commercially significant milestones — a target for travel, experiences, and gift-giving. "Dirty 30" parties, destination birthdays, and milestone gift boxes all peak at this age.',
     ],
   },
   {
     age: 40,
-    title: 'Turning 40 — The Prime of Your Life',
+    title: 'Turning 40 — Midlife',
     emoji: '🔥',
     color: 'border-amber-200 dark:border-amber-800 bg-amber-50 dark:bg-amber-900/20',
     badgeColor: 'bg-amber-100 text-amber-700 dark:bg-amber-900/40 dark:text-amber-400',
     body: [
-      'Despite its fearsome reputation, 40 is — according to a large body of research — one of the best decades of adult life. The "midlife crisis" is a media myth that affects a small minority; for most people, 40 marks the beginning of their most effective, most confident years.',
-      'Emotional intelligence peaks in the 40s and 50s. The ability to regulate emotions, navigate conflict, and read social situations improves with age in ways that raw intelligence does not. A 40-year-old professional is typically more effective at complex decision-making than their 25-year-old counterpart despite potentially slower processing speed.',
-      'Physically, the 40s require more deliberate maintenance than the 30s. Sleep quality begins to decline. Testosterone (in men) and estrogen (in women) start measurable drops. Eyesight commonly changes — many people need reading glasses for the first time around 40-45. The good news: these are all manageable with lifestyle choices, and the 40s are an excellent time to establish the habits that determine quality of life at 60 and 70.',
-      'The 40th birthday has replaced the 50th as the big commercial milestone in many cultures. Black "over the hill" decorations, luxury experiences, and major gifts have migrated from 50 to 40 over the past few decades.',
+      'Despite its reputation, 40 is not a low point for everyone. The idea of a universal "midlife crisis" is not well supported: most people do not report one, though a minority do go through a difficult time around midlife.',
+      'Many abilities hold steady or improve with age, such as vocabulary and the knowledge you have built up. Processing speed tends to decline slowly. How these balance out depends on the person and the task.',
+      'Physically, the 40s often call for more deliberate upkeep than the 30s. Sleep patterns can change, hormone levels begin to shift gradually, and presbyopia, the loss of near focus that leads many people to need reading glasses, commonly starts around 40 to 45. Regular checkups and exercise matter more from here.',
+      'Age 40 is a common milestone for parties and gifts, as is 50 and every other decade.',
     ],
   },
   {
@@ -72,9 +72,9 @@ const milestones = [
     color: 'border-orange-200 dark:border-orange-800 bg-orange-50 dark:bg-orange-900/20',
     badgeColor: 'bg-orange-100 text-orange-700 dark:bg-orange-900/40 dark:text-orange-400',
     body: [
-      'In a world where life expectancy in developed nations approaches 80-84 years, turning 50 genuinely is roughly the halfway point. But it does not feel like half-time — research consistently shows that people in their 50s report higher life satisfaction than at virtually any earlier age.',
-      'The U-curve of happiness, documented by economists Andrew Oswald and David Blanchflower across 72 countries, shows that wellbeing dips to a trough in the mid-40s before climbing steadily through the 50s, 60s, and beyond. The reason: declining expectations of what life owes you, increasing appreciation for what you already have, and the gradual liberation from caring too much about what others think.',
-      'Physically, the 50s bring menopause for women (typically 45-55) and andropause — a gradual testosterone decline — for men. Bone density loss becomes significant enough to warrant attention. Cardiovascular risk increases meaningfully. These are also exactly the years where preventive interventions (diet, exercise, sleep, regular screenings) deliver their highest return on investment.',
+      'In high-income countries, where life expectancy at birth is around 80 to 84 years, turning 50 is roughly the halfway point. It does not have to feel like half-time: in many studies, average wellbeing rises again after the late 40s.',
+      'Economists David Blanchflower and Andrew Oswald found a U-shaped pattern of wellbeing across age in data from dozens of countries: it tends to dip in the late 40s and recover afterward. The pattern is an average across large groups, and individuals vary. Explanations include shifting expectations and a growing appreciation for what you already have.',
+      'Physically, menopause usually occurs between about 45 and 55 for women (the average in the U.S. is around 51, according to the National Institute on Aging). For men, testosterone declines gradually with age. Bone density loss and cardiovascular risk both rise, which is why screenings and exercise matter in these years.',
       'The AARP defines 50 as the entry point to its membership for a reason: this is when retirement planning, estate planning, and long-term care conversations move from abstract to urgent.',
     ],
   },
@@ -85,9 +85,9 @@ const milestones = [
     color: 'border-emerald-200 dark:border-emerald-800 bg-emerald-50 dark:bg-emerald-900/20',
     badgeColor: 'bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-400',
     body: [
-      'Sixty was once considered the doorstep of old age. Today, with 83-84 year life expectancies in Japan and other top-ranking nations, 60 is more accurately the beginning of the third act — with potentially 25 more active, healthy years ahead.',
-      'The psychological shift at 60 is notable. Studies using the MacArthur Foundation Research Network on Successful Aging found that adults in their 60s reported the highest scores on "mastery" — the sense of control over their own lives — of any age group. After decades of career demands, child-rearing pressures, and financial stress, 60 often brings a qualitatively different relationship with time.',
-      'Medicare eligibility begins at 65 in the United States; Social Security benefits can begin at 62 with reduced amounts or 67 at full rate. These financial milestones make the 60s a significant planning decade.',
+      'Sixty was once considered the doorstep of old age. Today, with life expectancy at birth around 84 in Japan and a bit lower in other long-lived countries, many people reach 60 with 20 or more years still ahead of them.',
+      'At 60 many people are near or past retirement, and life expectancy at 60 is long in many countries, so there can be 20 or more years ahead. Psychologists describe a shift toward valuing close relationships and meaning, which is the idea behind Laura Carstensen\'s socioemotional selectivity theory.',
+      'Medicare eligibility begins at 65 in the United States; Social Security benefits can begin at 62 with reduced amounts or at full rate at 67 for anyone born in 1960 or later. These financial milestones make the 60s a significant planning decade.',
       'Cognitively, crystallized intelligence — the accumulated knowledge, vocabulary, and judgment developed over a lifetime — continues increasing well into the 60s. Fluid intelligence (processing speed, novel problem-solving) begins declining more noticeably, but the tradeoff is often described as trading speed for depth.',
     ],
   },
@@ -98,9 +98,9 @@ const milestones = [
     color: 'border-rose-200 dark:border-rose-800 bg-rose-50 dark:bg-rose-900/20',
     badgeColor: 'bg-rose-100 text-rose-700 dark:bg-rose-900/40 dark:text-rose-400',
     body: [
-      'Seventy is where the statistics on ageing happiness reach their peak. The Harvard Study of Adult Development — the longest running study of adult life in history — found that social relationships were the single strongest predictor of health and happiness at 70 and beyond. The people who maintained close friendships and stayed actively engaged with others were measurably healthier, cognitively sharper, and happier than those who became isolated.',
+      'The Harvard Study of Adult Development, one of the longest-running studies of adult life, found that the quality of close relationships was a strong predictor of health and happiness into old age. People with warmer relationships tended to be healthier and happier than those who were isolated.',
       'The paradox of ageing is that it tends to improve emotional life even as it complicates physical life. Older adults report fewer negative emotions, more satisfaction with what they have, and less time wasted on grievances. Psychologist Laura Carstensen\'s "socioemotional selectivity theory" explains this: as we sense our time horizon shortening, we become more selective about how we spend it, prioritizing meaning over ambition.',
-      'Physically, 70 brings meaningful variability. Some 70-year-olds run marathons; others manage multiple chronic conditions. Genetics, lifestyle, and luck diverge at this age in ways they do not at 40 or 50. But the research on lifestyle\'s impact is clear: exercise, diet, social engagement, and sleep quality at 60-70 are the strongest predictors of the quality of life at 80.',
+      'Physically, 70 brings meaningful variability. Some 70-year-olds run marathons; others manage multiple chronic conditions. Genetics, lifestyle, and luck diverge at this age in ways they do not at 40 or 50. Research links regular exercise, a healthy diet and social connection in the 60s and 70s with better health later in life.',
     ],
   },
 ];
@@ -146,7 +146,7 @@ export default function MilestoneBirthdays() {
                 name: 'What happens to your body when you turn 30?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'At 30, muscle mass begins a slow decline (around 3-5% per decade without resistance training), metabolic rate edges down slightly, and recovery from intense exercise takes a little longer. None of these changes are dramatic at 30, but they mark the start of trends that reward attention.',
+                  text: 'From about 30, muscle mass tends to decline slowly (often cited as 3 to 5 percent per decade without resistance training), and recovery from intense exercise can take a little longer. None of this is dramatic at 30.',
                 },
               },
               {
@@ -154,7 +154,7 @@ export default function MilestoneBirthdays() {
                 name: 'Is a midlife crisis real?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'The dramatic "midlife crisis" is largely a cultural myth that affects a small minority. Research shows that most people in their 40s actually report increasing life satisfaction, emotional stability, and confidence — not crisis.',
+                  text: 'A universal "midlife crisis" is not well supported by research. Most people do not report one, although a minority do go through a hard time around midlife.',
                 },
               },
             ],
@@ -224,10 +224,10 @@ export default function MilestoneBirthdays() {
           The Happiness Curve: Why Life Gets Better
         </h2>
         <p>
-          Here is the finding that surprises most people: happiness research consistently shows that humans follow a U-curve through their lives. Wellbeing is highest in youth, dips to its lowest point in the mid-40s (the &quot;trough&quot;), then climbs steadily from 50 onward, reaching its highest sustained levels in the 60s and 70s.
+          Here is the finding that surprises most people: happiness research consistently shows that humans follow a U-curve through their lives. On average, reported wellbeing is higher in youth, dips to a low point in the late 40s (the &quot;trough&quot;), then rises again in later life.
         </p>
         <p>
-          This pattern has been found in data from over 72 countries across multiple independent research teams. The exact cause is debated — it may relate to declining expectations, increasing acceptance, growing social skill, or some combination — but the trend is robust. If you are dreading your 40s, the evidence says you are dreading the last rough patch before a long, sustained improvement.
+          The pattern has been reported by several research teams using data from dozens of countries, though not every study finds it and the size of the dip is modest. The cause is debated. It is an average across large groups, so it does not tell you how any one person will feel.
         </p>
 
         <h2 className="text-2xl font-bold text-slate-900 dark:text-white mt-10">
@@ -237,10 +237,10 @@ export default function MilestoneBirthdays() {
         <div className="space-y-5 not-prose">
           {[
             { q: 'What is considered a milestone birthday?', a: 'Milestone birthdays are typically the 18th, 21st, and then every decade birthday: 30, 40, 50, 60, 70, 80, 90, and 100. The 18th and 21st carry legal significance; the decade birthdays carry cultural and psychological weight.' },
-            { q: 'What happens to your body when you turn 30?', a: 'Muscle mass begins a slow decline (3-5% per decade without resistance training), metabolic rate edges down slightly, and recovery takes slightly longer. The prefrontal cortex reaches full maturity around 25, so by 30 decision-making and impulse control are actually at their peak.' },
-            { q: 'Is a midlife crisis real?', a: 'The dramatic "midlife crisis" is largely a cultural myth. Research shows most people in their 40s report increasing life satisfaction and emotional stability, not crisis. A small minority do experience significant disruption at midlife, but it is not the universal experience pop culture implies.' },
-            { q: 'When does life get better according to research?', a: 'Research consistently shows wellbeing troughs in the mid-40s, then climbs steadily. People in their 50s, 60s, and 70s consistently report higher life satisfaction than those in their 30s and 40s. The 50s and beyond appear to be, on average, the happiest decades of life.' },
-            { q: 'What is the significance of turning 50?', a: 'Fifty is roughly the midpoint of a long modern life, and research shows it marks the beginning of a sustained improvement in wellbeing. The "U-curve of happiness" reaches its trough in the mid-40s and begins its ascent around 50.' },
+            { q: 'What happens to your body when you turn 30?', a: 'Muscle mass tends to decline slowly from about 30 (often cited as 3 to 5 percent per decade without resistance training), and recovery from hard exercise can take a little longer. The changes are small at 30.' },
+            { q: 'Is a midlife crisis real?', a: 'A universal "midlife crisis" is not well supported by research. Most people do not report one, though a minority do experience a difficult period around midlife.' },
+            { q: 'When does life get better according to research?', a: 'Studies in many countries find that average wellbeing dips in the late 40s and rises afterward. The size of the effect is modest, and results vary by country and by study.' },
+            { q: 'What is the significance of turning 50?', a: 'Fifty is roughly the midpoint of a long modern life in high-income countries, where life expectancy is around 80. Many studies find average wellbeing is at its lowest in the late 40s and rises afterward.' },
           ].map((faq) => (
             <div key={faq.q} className="border border-slate-200 dark:border-slate-700 rounded-xl p-5">
               <h3 className="font-semibold text-slate-900 dark:text-white mb-2">{faq.q}</h3>

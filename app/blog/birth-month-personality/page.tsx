@@ -2,126 +2,54 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'What Your Birth Month Says About You — Science & Personality',
+  title: 'What Your Birth Month Says About You: What the Research Shows',
   description:
-    'What does your birth month say about your personality, health, and life outcomes? Explore the research behind birth month effects — from career trends to disease risk.',
+    'What does research say about birth month, health and school outcomes? A look at the relative age effect, the Columbia disease study and what is not supported.',
   alternates: { canonical: '/blog/birth-month-personality' },
   openGraph: {
-    title: 'What Your Birth Month Says About You — Science & Personality',
+    title: 'What Your Birth Month Says About You: What the Research Shows',
     description:
-      'The real science behind birth month effects on personality, health, career, and more — what the research actually shows.',
+      'What research shows about birth month, health and school results, and what it does not show.',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
   },
 };
 
 const months = [
   {
-    month: 'January',
-    emoji: '❄️',
-    color: 'border-sky-200 dark:border-sky-800 bg-sky-50 dark:bg-sky-900/20',
-    badge: 'bg-sky-100 text-sky-700 dark:bg-sky-900/40 dark:text-sky-400',
-    traits: 'Disciplined, analytical, ambitious',
-    healthNote: 'Studies link January births to slightly higher rates of schizophrenia (1–5%) — linked to prenatal vitamin D deficiency in winter pregnancies.',
-    funFact: 'January babies are statistically over-represented among general managers and CEOs in business research.',
+    month: "Winter (December to February)",
+    emoji: "❄️",
+    color: "border-sky-200 dark:border-sky-800 bg-sky-50 dark:bg-sky-900/20",
+    badge: "bg-sky-100 text-sky-700 dark:bg-sky-900/40 dark:text-sky-400",
+    traits: "Northern Hemisphere, December to February",
+    healthNote: "Several large studies link winter and early spring births to a slightly higher risk of schizophrenia. Low maternal vitamin D and winter infections are among the proposed explanations, and the evidence is not settled.",
+    funFact: "Where youth sports use a January 1 cutoff, as in Canadian hockey, players born in January to March are over-represented among elite players (Barnsley, 1985).",
   },
   {
-    month: 'February',
-    emoji: '💙',
-    color: 'border-indigo-200 dark:border-indigo-800 bg-indigo-50 dark:bg-indigo-900/20',
-    badge: 'bg-indigo-100 text-indigo-700 dark:bg-indigo-900/40 dark:text-indigo-400',
-    traits: 'Creative, independent, idealistic',
-    healthNote: 'February births correlate with slightly elevated rates of sleep disorders in some studies.',
-    funFact: 'February has the fewest births of any month, meaning February-born people are among the rarest by birthday.',
+    month: "Spring (March to May)",
+    emoji: "🌸",
+    color: "border-teal-200 dark:border-teal-800 bg-teal-50 dark:bg-teal-900/20",
+    badge: "bg-teal-100 text-teal-700 dark:bg-teal-900/40 dark:text-teal-400",
+    traits: "Northern Hemisphere, March to May",
+    healthNote: "In the 2015 Columbia University study of about 1.7 million patients, people born in May had the lowest overall disease risk. Some studies of multiple sclerosis find a higher risk for spring births, but results differ between regions.",
+    funFact: "Spring births fall in the middle of the school year in countries with a September start, so the relative age effect is small for them.",
   },
   {
-    month: 'March',
-    emoji: '🌬️',
-    color: 'border-teal-200 dark:border-teal-800 bg-teal-50 dark:bg-teal-900/20',
-    badge: 'bg-teal-100 text-teal-700 dark:bg-teal-900/40 dark:text-teal-400',
-    traits: 'Optimistic, empathetic, adaptable',
-    healthNote: 'March babies show slightly lower rates of cardiovascular disease in some Northern Hemisphere studies.',
-    funFact: 'Research from the University of Vienna found March births are linked to occupations requiring long-term planning — architects, pilots, and surgeons.',
+    month: "Summer (June to August)",
+    emoji: "☀️",
+    color: "border-amber-200 dark:border-amber-800 bg-amber-50 dark:bg-amber-900/20",
+    badge: "bg-amber-100 text-amber-700 dark:bg-amber-900/40 dark:text-amber-400",
+    traits: "Northern Hemisphere, June to August",
+    healthNote: "Studies that compare disease risk by birth month often disagree from place to place, because sunlight, infections and diet follow different seasons in different regions.",
+    funFact: "In England the school year runs from September 1 to August 31. Research from the Institute for Fiscal Studies finds that children born in the summer, the youngest in their class, tend to score lower than autumn-born classmates, and that the gap shrinks with age.",
   },
   {
-    month: 'April',
-    emoji: '🌧️',
-    color: 'border-green-200 dark:border-green-800 bg-green-50 dark:bg-green-900/20',
-    badge: 'bg-green-100 text-green-700 dark:bg-green-900/40 dark:text-green-400',
-    traits: 'Assertive, courageous, direct',
-    healthNote: 'April births have been associated with slightly lower rates of asthma in children, possibly due to the springtime in utero vitamin D environment.',
-    funFact: 'A 2013 Columbia University study found April-born people score highest on a hyperthymia scale — a tendency toward consistently elevated, positive moods.',
-  },
-  {
-    month: 'May',
-    emoji: '🌸',
-    color: 'border-pink-200 dark:border-pink-800 bg-pink-50 dark:bg-pink-900/20',
-    badge: 'bg-pink-100 text-pink-700 dark:bg-pink-900/40 dark:text-pink-400',
-    traits: 'Persistent, sensual, dependable',
-    healthNote: 'May babies tend to have the highest birth weights on average, possibly due to optimal maternal nutrition in late pregnancy.',
-    funFact: 'People born in May self-report the highest life satisfaction scores in several large UK surveys. They also have the lowest incidence of seasonal affective disorder (SAD).',
-  },
-  {
-    month: 'June',
-    emoji: '☀️',
-    color: 'border-yellow-200 dark:border-yellow-800 bg-yellow-50 dark:bg-yellow-900/20',
-    badge: 'bg-yellow-100 text-yellow-700 dark:bg-yellow-900/40 dark:text-yellow-400',
-    traits: 'Versatile, sociable, romantic',
-    healthNote: 'June babies benefit from high maternal vitamin D levels — linked in some studies to better bone density outcomes.',
-    funFact: 'June is one of the most common birth months for athletes in sports with December 31 age cutoffs (like US youth soccer), due to the relative age effect.',
-  },
-  {
-    month: 'July',
-    emoji: '🌞',
-    color: 'border-orange-200 dark:border-orange-800 bg-orange-50 dark:bg-orange-900/20',
-    badge: 'bg-orange-100 text-orange-700 dark:bg-orange-900/40 dark:text-orange-400',
-    traits: 'Protective, tenacious, intuitive',
-    healthNote: 'July births in the Northern Hemisphere correlate with slightly lower risk of multiple sclerosis — likely due to peak summer vitamin D exposure during key developmental months.',
-    funFact: 'July is consistently one of the most common birth months globally. The average person you meet is more likely to have been born in July than in any other month.',
-  },
-  {
-    month: 'August',
-    emoji: '🌻',
-    color: 'border-amber-200 dark:border-amber-800 bg-amber-50 dark:bg-amber-900/20',
-    badge: 'bg-amber-100 text-amber-700 dark:bg-amber-900/40 dark:text-amber-400',
-    traits: 'Confident, generous, perfectionist',
-    healthNote: 'The "relative age effect" hits August babies hardest in academic systems with September start dates — they are the youngest in their class year and often initially labelled as behind.',
-    funFact: 'A famous Malcolm Gladwell observation: the majority of elite Canadian hockey players are born in January–March, and the fewest are born in October–December — a direct consequence of the relative age effect in youth sports.',
-  },
-  {
-    month: 'September',
-    emoji: '🍂',
-    color: 'border-red-200 dark:border-red-800 bg-red-50 dark:bg-red-900/20',
-    badge: 'bg-red-100 text-red-700 dark:bg-red-900/40 dark:text-red-400',
-    traits: 'Methodical, meticulous, practical',
-    healthNote: 'September births benefit from the relative age effect in countries with September school start dates — they are the oldest in their class and consistently outperform peers academically in early years.',
-    funFact: 'Studies in multiple countries show September babies are statistically more likely to attend university and earn more in early adulthood — entirely because of being oldest in their school cohort.',
-  },
-  {
-    month: 'October',
-    emoji: '🍁',
-    color: 'border-orange-300 dark:border-orange-700 bg-orange-50 dark:bg-orange-900/20',
-    badge: 'bg-orange-100 text-orange-800 dark:bg-orange-900/40 dark:text-orange-300',
-    traits: 'Balanced, charming, decisive',
-    healthNote: 'October babies have been found in several studies to have lower-than-average risk of cardiovascular disease — a pattern researchers tentatively link to seasonal patterns in maternal diet.',
-    funFact: 'Research published in the Journal of Aging Research found October-born people have an above-average chance of living past 100, along with November and December births.',
-  },
-  {
-    month: 'November',
-    emoji: '🍂',
-    color: 'border-stone-300 dark:border-stone-700 bg-stone-50 dark:bg-stone-900/20',
-    badge: 'bg-stone-100 text-stone-700 dark:bg-stone-800 dark:text-stone-300',
-    traits: 'Intense, determined, magnetic',
-    healthNote: 'November is Scorpio territory in Western astrology — more practically, November babies are the most common birth month in many US datasets, possibly due to Valentine\'s Day conceptions.',
-    funFact: 'A study in the International Journal of Sports Medicine found November-born soccer players are significantly over-represented among elite European leagues — partly because November falls just after the January 1 age cutoff used in most European youth football systems.',
-  },
-  {
-    month: 'December',
-    emoji: '🌨️',
-    color: 'border-violet-200 dark:border-violet-800 bg-violet-50 dark:bg-violet-900/20',
-    badge: 'bg-violet-100 text-violet-700 dark:bg-violet-900/40 dark:text-violet-400',
-    traits: 'Adventurous, optimistic, generous',
-    healthNote: 'December babies face the double challenge of often being the youngest in their school year AND sharing their birthday season with major holidays — the social pressure of "holiday birthday" syndrome is a documented psychological phenomenon.',
-    funFact: 'Despite the relative age disadvantage in school, research from the UK finds December babies are among the most likely to become professional athletes — possibly because late bloomers who survive youth sports selection tend to be genuinely talented.',
+    month: "Autumn (September to November)",
+    emoji: "🍂",
+    color: "border-orange-200 dark:border-orange-800 bg-orange-50 dark:bg-orange-900/20",
+    badge: "bg-orange-100 text-orange-700 dark:bg-orange-900/40 dark:text-orange-400",
+    traits: "Northern Hemisphere, September to November",
+    healthNote: "In the Columbia study, October had the highest overall disease risk, although the differences between months were small.",
+    funFact: "A 2011 study in the Journal of Aging Research looked at 1,574 U.S. centenarians born in 1880 to 1895 and compared them with their siblings. Those born in autumn were more likely to reach 100 than those born in spring. The authors suggest early-life conditions, and the result may not apply today.",
   },
 ];
 
@@ -131,42 +59,42 @@ const faqSchema = {
   mainEntity: [
     {
       '@type': 'Question',
-      name: 'Does birth month actually affect personality?',
+      name: "Does birth month affect personality?",
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'The scientific evidence is mixed. Several large studies have found statistically significant correlations between birth month and certain personality traits, health outcomes, and career patterns. However, the effect sizes are generally small — birth month is a weak predictor at the individual level. The most well-established effects are the "relative age effect" (where being oldest or youngest in a school cohort affects educational and athletic outcomes) and vitamin D-related health effects (since vitamin D availability during pregnancy varies by season).',
+        text: "There is no good evidence that birth month shapes personality. Large studies have found small links between birth month and some health outcomes, and a well-documented link with school and sports results through the relative age effect. Claims about personality traits by month come from astrology, not from research. Any effect on an individual is small.",
       },
     },
     {
       '@type': 'Question',
-      name: 'What is the relative age effect?',
+      name: "What is the relative age effect?",
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'The relative age effect (RAE) is the phenomenon whereby children born just after the school year\'s cutoff date (and therefore the oldest in their cohort) significantly outperform those born just before it (the youngest). This advantage is particularly pronounced in early education and youth sports. A child who is 11 months older than a classmate at age 6 represents a 15% developmental difference — enormous at that stage. The effect can persist into adulthood through compounding advantages in confidence, selection, and coaching.',
+        text: "Children are grouped into school years by a cutoff date, so the oldest child in a class can be almost a year older than the youngest. Older children tend to do better in early school and are more often chosen for sports teams. The effect was described in Canadian hockey by Roger Barnsley and colleagues in 1985, and it is usually largest in young children and fades with age.",
       },
     },
     {
       '@type': 'Question',
-      name: 'Why are some birth months more common than others?',
+      name: "Why are some birth months more common than others?",
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Birth rates in many countries peak in late summer and early autumn (July–September in the US and UK), approximately nine months after the winter holiday season. Some researchers point to increased indoor activity and intimacy during cold winter months. There are also smaller spikes around nine months after Valentine\'s Day (November). The least common birth months in the US are typically January and February.',
+        text: "It varies by country and year. In U.S. records for 1994 to 2014, births were highest in late summer and September, and lowest around holidays and in February. Reasons are debated and include seasonal patterns in conception and scheduled births.",
       },
     },
     {
       '@type': 'Question',
-      name: 'Is there a birth month linked to longer life?',
+      name: "Is there a birth month linked to longer life?",
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'A study published in the Journal of Aging Research analysed 1,574 centenarians (people who reached 100) in the US and found that those born in the autumn (September, October, November) were significantly over-represented compared to those born in the spring. The researchers theorised this relates to seasonal variation in maternal health, vitamin D availability, and early childhood disease exposure. However, these are population-level statistical patterns — individual longevity depends overwhelmingly on lifestyle, genetics, and healthcare access.',
+        text: "One study of 1,574 U.S. centenarians born in 1880 to 1895 found that those born in autumn were somewhat more likely to reach 100 than those born in spring, compared with their siblings. It is a population-level result about people born over a century ago, and it does not predict any one person's lifespan.",
       },
     },
     {
       '@type': 'Question',
-      name: 'What birth month produces the most successful people?',
+      name: "Is the Columbia birth month study reliable?",
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Studies of CEOs, US presidents, and high-earning professionals tend to find over-representation of people born in certain months depending on the country\'s school start date. In the US (September school start), September and October births show advantages. In the UK (September school start), again September and autumn birthdays are advantaged. These effects are not destiny — they reflect systemic selection biases in early education and sport, not any inherent ability difference.',
+        text: "It is a large, peer-reviewed study of about 1.7 million patients at two New York hospitals. It found 55 diseases linked to birth month, but the patients may not represent everyone, and the differences were small. It shows association, not cause.",
       },
     },
   ],
@@ -175,9 +103,9 @@ const faqSchema = {
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline: 'What Your Birth Month Says About You — Science & Personality',
+  headline: 'What Your Birth Month Says About You: What the Research Shows',
   description:
-    'The real research behind birth month effects on personality, health, career success, and lifespan — month by month.',
+    'What research shows about birth month, health, school results and lifespan, by season of birth.',
   author: { '@type': 'Organization', name: 'Seconds Alive' },
   publisher: { '@type': 'Organization', name: 'Seconds Alive' },
   url: 'https://secondsalive.com/blog/birth-month-personality',
@@ -208,9 +136,9 @@ export default function BirthMonthPersonality() {
             What Your Birth Month Says About You
           </h1>
           <p className="text-lg text-slate-500 dark:text-slate-400 leading-relaxed">
-            Beyond horoscopes and folk wisdom, real scientific research has found measurable
-            links between birth month and personality, health, and life outcomes. Here is what
-            the data actually says — and why these patterns exist.
+            Researchers have found small links between birth month and some health and school
+            outcomes. They have not found links to personality. Here is what the studies show,
+            and where the evidence is weak.
           </p>
         </header>
 
@@ -220,31 +148,31 @@ export default function BirthMonthPersonality() {
             The Science Behind Birth Month Effects
           </h2>
           <p className="text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
-            Birth month research has generated hundreds of peer-reviewed studies. The findings
-            are often surprising — not because the month itself has magical properties, but
-            because the season of birth correlates with real biological and social factors:
+            The month itself does nothing. Where birth month shows a pattern, researchers point
+            to factors that follow the season of birth, or to how schools and sports group
+            children by age:
           </p>
           <div className="grid sm:grid-cols-2 gap-4 mb-4">
             {[
               {
                 icon: '☀️',
                 title: 'Vitamin D & Sunlight',
-                desc: 'Maternal vitamin D levels during pregnancy vary dramatically by season. Deficiency has been linked to higher risk of certain conditions including multiple sclerosis, schizophrenia, and some autoimmune conditions.',
+                desc: 'Sunlight changes with the seasons, and so can maternal vitamin D levels. Low vitamin D in pregnancy has been studied in relation to conditions such as multiple sclerosis and schizophrenia, but the evidence is mixed.',
               },
               {
                 icon: '🎓',
                 title: 'The Relative Age Effect',
-                desc: 'Being the oldest or youngest child in a school cohort creates compounding advantages or disadvantages in education, sports selection, and early confidence-building that can persist for decades.',
+                desc: 'Being the oldest or youngest child in a school year affects early test results and sports selection. The effect is usually largest in young children and fades with age.',
               },
               {
                 icon: '🌡️',
                 title: 'Seasonal Infections',
-                desc: 'Exposure to viruses and infections during critical developmental periods (both prenatal and early childhood) varies by season, influencing immune system calibration.',
+                desc: 'Infections such as flu and colds follow the seasons, so the infections a mother has in pregnancy and a baby has in infancy can differ by birth month. Researchers are still studying whether this matters for health later on.',
               },
               {
                 icon: '🌾',
                 title: 'Maternal Nutrition',
-                desc: 'The availability of fresh produce and dietary patterns varies by season, affecting the nutritional environment during key prenatal development windows.',
+                desc: 'Diet and food availability can vary by season, which may affect nutrition in pregnancy. This is a proposed explanation and is hard to separate from other factors.',
               },
             ].map((item) => (
               <div key={item.title} className="rounded-xl border border-slate-200 dark:border-slate-700 p-4 bg-white dark:bg-slate-900">
@@ -257,17 +185,16 @@ export default function BirthMonthPersonality() {
             ))}
           </div>
           <div className="rounded-xl bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800 p-4 text-sm text-slate-700 dark:text-slate-300">
-            <strong>Important caveat:</strong> All birth month effects are statistical patterns
-            across large populations. They say nothing certain about any individual. A person born
-            in December in a September-cutoff school system faces a statistical headwind — but it
-            is a small one, and individual effort, environment, and opportunity vastly outweigh it.
+            <strong>Important caveat:</strong> These are statistical patterns across large groups.
+            They say very little about any one person. Seasons are reversed in the Southern
+            Hemisphere, and school cutoff dates differ by country.
           </div>
         </section>
 
         {/* Month by month */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-slate-900 dark:text-white mb-6">
-            Your Birth Month — What Research Says
+            By Season of Birth: What Research Says
           </h2>
           <div className="space-y-4">
             {months.map((m) => (
@@ -297,34 +224,32 @@ export default function BirthMonthPersonality() {
         {/* Relative age deep dive */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-slate-900 dark:text-white mb-4">
-            The Relative Age Effect: The Most Consequential Birth Month Factor
+            The Relative Age Effect: The Best-Documented Birth Month Factor
           </h2>
           <p className="text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
-            Of all birth month effects, the relative age effect (RAE) is the most extensively
-            documented and the most practically significant. First described in the context of
-            Canadian youth hockey by researcher Roger Barnsley in 1985, the RAE has since been
-            found in education systems, professional sports, and business leadership studies
-            across dozens of countries.
+            Of the birth month effects, the relative age effect (RAE) is the best documented.
+            It was described in Canadian youth hockey by Roger Barnsley and colleagues in 1985,
+            and it has since been reported in schools and in many sports in many countries.
           </p>
           <p className="text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
             The mechanism is straightforward: when children are grouped by academic year with a
             fixed cutoff date, the oldest children in the cohort have had months more of
             cognitive and physical development than the youngest. At age 6, an eleven-month
-            age gap represents roughly 15% of the child&apos;s entire life experience. Teachers
-            identify the older children as &ldquo;gifted,&rdquo; select them for advanced
-            tracks, and give them more positive feedback. The effect compounds.
+            age gap is about 15% of the younger child&apos;s life (11 of about 72 months), which
+            is large at that age. Older children tend to score higher in early tests and are
+            more often picked for teams. The gap usually shrinks as children grow up.
           </p>
           <p className="text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
-            Malcolm Gladwell popularised this finding in <em>Outliers</em> (2008), noting
-            that the majority of elite Canadian NHL players were born in January, February,
-            and March — the months immediately following the January 1 hockey age cutoff.
-            The same pattern appears in European football, baseball, and cricket.
+            Malcolm Gladwell brought this finding to a wide audience in <em>Outliers</em> (2008),
+            describing how elite Canadian hockey players are born disproportionately in the
+            first months of the year, just after the January 1 age cutoff. Similar patterns
+            have been reported in other sports.
           </p>
           <p className="text-slate-600 dark:text-slate-400 leading-relaxed">
             Crucially, the relative age effect is not about the calendar month per se — it
             is about proximity to the cutoff date. If school years started in July, July
             babies would have the same systematic advantages that September babies currently
-            enjoy in the UK, or January babies in the US youth sports context.
+            enjoy in England, or January babies in a January 1 cutoff sport.
           </p>
         </section>
 

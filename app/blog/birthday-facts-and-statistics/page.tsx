@@ -2,14 +2,14 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '35 Fascinating Birthday Facts & Statistics You Never Knew',
+  title: '18 Birthday Facts and Statistics, Checked Against Sources',
   description:
-    "From the world's most common birthday to the odds of sharing one with someone famous — the surprising science and statistics behind birthdays.",
+    "The most common birthday, the birthday problem, birth month and health research, and more, each with the source behind it.",
   alternates: { canonical: '/blog/birthday-facts-and-statistics' },
   openGraph: {
-    title: '35 Fascinating Birthday Facts & Statistics You Never Knew',
+    title: '18 Birthday Facts and Statistics, Checked Against Sources',
     description:
-      "Surprising birthday statistics: the most common birth month, odds of a shared birthday, how birthdays affect health and success, and much more.",
+      "Birthday statistics with sources: the most common birthday, odds of a shared birthday, birth month and health research, and more.",
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
   },
 };
@@ -17,141 +17,117 @@ export const metadata: Metadata = {
 const facts = [
   {
     num: '01',
-    category: 'Calendar',
-    fact: 'The most common birthday in the United States is September 9th.',
-    detail: 'Births cluster heavily in September, which is exactly 40 weeks after the winter holiday period (late November through early January). The top 10 most common birthdays are all in September.',
+    category: "Calendar",
+    fact: "The most common birthday in the United States is September 9th.",
+    detail: "In U.S. birth records for 1994 to 2014, nine of the ten most common birthdays fall in September. That is about nine months after the winter holidays, though researchers do not agree on a single cause. The pattern is for the U.S. in those years and is not the same in every country.",
   },
   {
     num: '02',
-    category: 'Calendar',
-    fact: 'February 29th is the rarest birthday — it only occurs once every four years.',
-    detail: 'About 5 million people worldwide are "leaplings" — born on February 29th. They officially celebrate on February 28th or March 1st in non-leap years.',
+    category: "Calendar",
+    fact: "February 29th is the rarest birthday.",
+    detail: "It only exists in leap years, so roughly 1 in 1,461 people is born on it (four years of 365 days plus one extra day). In non-leap years, leaplings usually celebrate on February 28th or March 1st.",
   },
   {
     num: '03',
-    category: 'Calendar',
-    fact: 'The least common birthday in the US is December 25th, followed by January 1st.',
-    detail: 'Hospitals avoid inducing or scheduling C-sections on major holidays, which is the primary reason these dates see fewer births despite being statistically "neutral" conception timing.',
+    category: "Calendar",
+    fact: "December 25th is among the least common birthdays in the U.S., along with January 1st.",
+    detail: "In the same 1994 to 2014 U.S. records, Christmas Day and New Year's Day have far fewer births than ordinary days. A likely reason is that fewer inductions and scheduled C-sections happen on major holidays.",
   },
   {
     num: '04',
-    category: 'Probability',
-    fact: 'In a room of just 23 people, there is a 50% probability that two people share a birthday.',
-    detail: 'This is called the "Birthday Problem" or Birthday Paradox. With 70 people in a room, the probability exceeds 99.9%. It surprises almost everyone because we intuitively compare our own birthday to others\' rather than comparing every possible pair.',
+    category: "Probability",
+    fact: "In a room of 23 people, there is a better than 50% chance that two share a birthday.",
+    detail: "The exact figure is about 50.7%. This is the birthday problem. It feels wrong because we think about matching our own birthday, not about every possible pair of people.",
   },
   {
     num: '05',
-    category: 'Probability',
-    fact: 'In a room of 57 people, the probability of a shared birthday exceeds 99%.',
-    detail: 'The birthday paradox is a classic example of how human intuition about probability is systematically misleading. We are not good at thinking combinatorially.',
+    category: "Probability",
+    fact: "With 57 people the chance of a shared birthday passes 99%, and with 70 it passes 99.9%.",
+    detail: "These numbers assume 365 equally likely birthdays. Real birthdays are not perfectly even, which makes a match slightly more likely, not less.",
   },
   {
     num: '06',
-    category: 'Health',
-    fact: 'People are statistically more likely to die on their birthday than on any other single day of the year.',
-    detail: 'This is called the "birthday effect" and has been documented in multiple large-scale studies. The causes appear to be a combination of alcohol consumption, cardiovascular stress from social excitement or emotional reflection, and a possible "will to survive" effect — people delaying death to reach a milestone.',
+    category: "Health",
+    fact: "One large Swiss study found slightly more deaths on birthdays than expected.",
+    detail: "Researchers at the University of Zurich analysed more than two million deaths and reported a small excess of deaths on the person's birthday, partly linked to suicide, accidents and alcohol-related deaths. It is a statistical finding about groups, and other datasets may differ. Source: Ajdacic-Gross et al., 2012, International Journal of Biometeorology.",
   },
   {
     num: '07',
-    category: 'Health',
-    fact: 'Birth month is correlated with lifetime disease risk.',
-    detail: 'Research at Columbia University analyzing 1.7 million patients found that birth month correlates with 55 diseases. People born in October have a slightly lower overall disease burden; those born in March have a higher one. The likely mechanism is seasonal variation in vitamin D exposure during pregnancy and infancy.',
+    category: "Health",
+    fact: "Birth month is associated with the risk of some diseases.",
+    detail: "A 2015 Columbia University study of about 1.7 million patients at two New York hospitals found 55 diseases linked to season of birth. Overall, people born in May had the lowest disease risk and those born in October the highest. The differences were small, they show association rather than cause, and they say little about any one person.",
   },
   {
     num: '08',
-    category: 'Psychology',
-    fact: 'Relative age effect: children born just after a school enrollment cutoff date have measurable academic advantages.',
-    detail: 'A child who is the oldest in their class is up to 12 months more developmentally mature than the youngest. This leads to better early academic performance, more sports selection, and higher rates of "gifted" classification — effects that can persist for decades.',
+    category: "Psychology",
+    fact: "The oldest children in a school year tend to do better early on, a pattern called the relative age effect.",
+    detail: "Where a school year has a cutoff date, the oldest children in the class are up to almost a year older than the youngest. Studies in several countries find they tend to score higher in early grades and are more often picked for sports teams. The gap usually shrinks with age.",
   },
   {
     num: '09',
-    category: 'Psychology',
-    fact: 'People overestimate how much others care about their birthday.',
-    detail: 'Studies on the "spotlight effect" show we consistently believe we are more noticed and more important to others\' thoughts than we actually are. Most people\'s anxiety about how others remember (or forget) their birthday is significantly overblown.',
+    category: "Psychology",
+    fact: "We tend to overestimate how much other people notice us.",
+    detail: "In psychology this is called the spotlight effect, described by Thomas Gilovich and colleagues in 2000. It helps explain why many people worry that nobody will remember their birthday, when others are mostly thinking about themselves.",
   },
   {
     num: '10',
-    category: 'Culture',
-    fact: '"Happy Birthday to You" was the most recognized song in the English language for most of the 20th century.',
-    detail: 'Originally written in 1893 as "Good Morning to All" by Patty and Mildred Hill, it was copyrighted in 1935. Warner Music held the copyright and collected licensing fees until a 2015 federal court ruling placed it in the public domain. It had generated an estimated $2 million per year in royalties before that ruling.',
+    category: "Culture",
+    fact: "\"Happy Birthday to You\" began as a classroom song written in 1893.",
+    detail: "Sisters Mildred and Patty Hill published it as \"Good Morning to All\". In 2015 a U.S. federal judge ruled that Warner/Chappell Music did not hold a valid copyright on the song's lyrics, and a 2016 settlement put it in the public domain. Warner/Chappell had been reported to collect about $2 million a year in licensing fees.",
   },
   {
     num: '11',
-    category: 'Culture',
-    fact: 'Birthday candles originated from ancient Greece.',
-    detail: 'Greeks baked round cakes to honor Artemis, the moon goddess. The circular shape represented the moon, and lit candles symbolized its glow. Smoke from blowing them out was thought to carry prayers to the gods.',
+    category: "Culture",
+    fact: "Birthday candles are often traced back to Germany.",
+    detail: "The tradition of a cake with candles, one for each year plus one for the year to come, is commonly traced to 18th-century Germany. Earlier origin stories, including ones about ancient Greece, are popular but weakly documented.",
   },
   {
     num: '12',
-    category: 'Culture',
-    fact: 'The tradition of making a wish while blowing out birthday candles is likely German in origin.',
-    detail: 'The earliest written evidence of birthday candles and a wish-making ritual comes from 18th-century Germany, where a candle for each year of life was placed on a cake called "Kinderfest."',
+    category: "Global",
+    fact: "Roughly 350,000 to 380,000 babies are born around the world every day.",
+    detail: "That is about 130 million births a year, or four to five per second, according to United Nations population estimates. If birthdays were spread evenly, about 22 million of today's 8 billion people would share any given date.",
   },
   {
     num: '13',
-    category: 'Global',
-    fact: 'About 385,000 people are born every day worldwide.',
-    detail: 'That is approximately 4.5 births per second. If your birthday is January 1st, you share it with roughly 19 million other people alive today (based on a world population of 8 billion).',
+    category: "Global",
+    fact: "The seasonal pattern of births differs from country to country.",
+    detail: "Peak birth months vary with hemisphere, climate, culture and health policy, so a rule such as 'most people are born in September' only describes some countries and some years.",
   },
   {
     num: '14',
-    category: 'Global',
-    fact: 'The world record for the most common birthday month varies significantly by hemisphere.',
-    detail: 'In the Northern Hemisphere, September dominates due to holiday-season conception. In Australia and New Zealand, the bump shifts to March and April, offset by six months, for the same reason.',
+    category: "Records",
+    fact: "The oldest verified person ever was Jeanne Calment of France, who lived to 122 years and 164 days.",
+    detail: "She was born on February 21, 1875, and died on August 4, 1997. Her record is the longest confirmed human lifespan, although a few researchers have questioned it.",
   },
   {
     num: '15',
-    category: 'Science',
-    fact: 'Your precise birth time can affect your circadian rhythm setup for life.',
-    detail: 'Research suggests that being born in the morning versus the evening influences your natural sleep-wake preferences (chronotype). Morning-born individuals may have a slightly stronger tendency toward "morning person" schedules, though the effect size is modest compared to genetics and light exposure.',
+    category: "Records",
+    fact: "The most children born to one woman is said to be 69.",
+    detail: "According to historical accounts, the wife of Feodor Vassilyev, a Russian peasant, had 16 pairs of twins, seven sets of triplets and four sets of quadruplets between 1725 and 1765. The record comes from 18th-century reports and cannot be independently verified.",
   },
   {
     num: '16',
-    category: 'Records',
-    fact: 'The verified oldest person ever was Jeanne Calment of France, who lived to 122 years and 164 days.',
-    detail: 'Born in 1875, she died in 1997. She met Vincent van Gogh as a child and lived through two World Wars, the moon landing, and the invention of the internet.',
+    category: "Sports",
+    fact: "Elite athletes are often born soon after their sport's age cutoff.",
+    detail: "Studies of youth and professional hockey, soccer and baseball find more players born in the months just after the cutoff. Being older than teammates in youth leagues gives an early edge that can lead to more coaching and playing time.",
   },
   {
     num: '17',
-    category: 'Records',
-    fact: 'The record for most children born to one woman is 69, by a Russian peasant woman in the 18th century.',
-    detail: 'According to historical records, the wife of Feodor Vassilyev gave birth between 1725 and 1765 to 16 pairs of twins, seven sets of triplets, and four sets of quadruplets. The record is disputed by modern historians but cited in the Guinness Book.',
+    category: "Astrology",
+    fact: "Controlled tests have not found that birth sign predicts personality.",
+    detail: "The best-known test is Shawn Carlson's 1985 double-blind study in Nature, which found astrologers could not match birth charts to personality profiles better than chance. Horoscopes often feel accurate because of the Barnum effect, where vague statements seem personal.",
   },
   {
     num: '18',
-    category: 'Economics',
-    fact: 'Americans spend approximately $24 billion per year on birthday gifts.',
-    detail: 'Birthday celebrations are the single largest driver of greeting card purchases in the U.S., generating over $2 billion in card sales annually. The average American receives gifts from around six people for their birthday.',
+    category: "Psychology",
+    fact: "Surveys in many countries find that life satisfaction dips in midlife and rises later.",
+    detail: "Researchers describe a U-shaped curve, with the low point often in the late 40s. The effect is modest and not found in every study, so a milestone birthday does not predict how you will feel.",
   },
   {
     num: '19',
-    category: 'Sports',
-    fact: 'Professional athletes are disproportionately born in the months immediately after their sport\'s enrollment cutoff date.',
-    detail: 'Studies of the NHL, Premier League, MLB, and NBA all show the same pattern: players born just after the age cutoff — making them the oldest in their youth cohort — are significantly overrepresented. This is the relative age effect at scale, where early developmental advantages compound into professional selection.',
-  },
-  {
-    num: '20',
-    category: 'Astrology',
-    fact: 'Despite widespread belief in astrological influence, no rigorous study has found birth-sign-based personality effects beyond chance.',
-    detail: 'A 2006 study examining over 15,000 subjects found no correlation between birth sign and personality traits, IQ, or life outcomes after controlling for other variables. The perceived accuracy of horoscopes is largely explained by the Barnum effect — we accept vague, general statements as personally accurate.',
-  },
-  {
-    num: '21',
-    category: 'Technology',
-    fact: 'Facebook birthday notifications have made birthday awareness nearly universal for social media users.',
-    detail: 'Before Facebook, surveys showed that adults remembered the birthdays of an average of 3-4 friends and family members. After Facebook, users report receiving birthday messages from 20+ people, many of whom they have not spoken to in years.',
-  },
-  {
-    num: '22',
-    category: 'Psychology',
-    fact: 'The "big birthday" anxiety (turning 30, 40, 50) is cross-culturally consistent but largely contradicted by wellbeing data.',
-    detail: 'Studies measuring self-reported happiness across the lifespan show a U-curve — life satisfaction troughs in the mid-40s, then rises. People consistently overestimate how much milestone birthdays will affect their happiness, both positively and negatively.',
-  },
-  {
-    num: '23',
-    category: 'Science',
-    fact: 'Your DNA age (measured by methylation patterns) can differ significantly from your chronological birthday age.',
-    detail: 'Epigenetic clocks — biological age tests based on DNA methylation — can show a person is biologically 5–10 years older or younger than their chronological age. Lifestyle, stress, diet, and sleep are the primary drivers of whether biological age runs ahead of or behind the calendar.',
+    category: "Science",
+    fact: "Your biological age can differ from your birthday age.",
+    detail: "Epigenetic clocks estimate age from chemical marks on DNA. Their estimates can run ahead of or behind the calendar, and the link to lifestyle is still being studied. They are research tools, not medical tests.",
   },
 ];
 
@@ -164,9 +140,9 @@ export default function BirthdayFactsAndStatistics() {
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'Article',
-            headline: '35 Fascinating Birthday Facts & Statistics You Never Knew',
+            headline: '18 Birthday Facts and Statistics, Checked Against Sources',
             description:
-              'Surprising science and statistics behind birthdays — the Birthday Paradox, birth month disease correlations, relative age effect, and more.',
+              'Birthday facts and statistics with sources: the birthday problem, birth month and disease research, the relative age effect, and more.',
             url: 'https://secondsalive.com/blog/birthday-facts-and-statistics',
             publisher: {
               '@type': 'Organization',
@@ -190,7 +166,7 @@ export default function BirthdayFactsAndStatistics() {
           Birthdays
         </span>
         <h1 className="text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white mb-4 leading-tight">
-          35 Fascinating Birthday Facts & Statistics You Never Knew
+          18 Birthday Facts and Statistics, Checked Against Sources
         </h1>
         <p className="text-lg text-slate-500 dark:text-slate-400">8 min read</p>
       </div>

@@ -17,8 +17,8 @@ export const metadata: Metadata = {
 const generations = [
   {
     name: 'Generation Alpha',
-    years: '2013 – 2025',
-    ages: 'Under 13',
+    years: '2013 – 2024',
+    ages: 'Under 14',
     color: 'bg-sky-50 dark:bg-sky-900/20 border-sky-200 dark:border-sky-800',
     badge: 'bg-sky-100 text-sky-700 dark:bg-sky-900/40 dark:text-sky-400',
     description:
@@ -27,7 +27,7 @@ const generations = [
   {
     name: 'Generation Z',
     years: '1997 – 2012',
-    ages: '13 – 28',
+    ages: '14 – 29',
     color: 'bg-violet-50 dark:bg-violet-900/20 border-violet-200 dark:border-violet-800',
     badge: 'bg-violet-100 text-violet-700 dark:bg-violet-900/40 dark:text-violet-400',
     description:
@@ -36,7 +36,7 @@ const generations = [
   {
     name: 'Millennials',
     years: '1981 – 1996',
-    ages: '29 – 44',
+    ages: '30 – 45',
     color: 'bg-indigo-50 dark:bg-indigo-900/20 border-indigo-200 dark:border-indigo-800',
     badge: 'bg-indigo-100 text-indigo-700 dark:bg-indigo-900/40 dark:text-indigo-400',
     description:
@@ -45,7 +45,7 @@ const generations = [
   {
     name: 'Generation X',
     years: '1965 – 1980',
-    ages: '45 – 60',
+    ages: '46 – 61',
     color: 'bg-amber-50 dark:bg-amber-900/20 border-amber-200 dark:border-amber-800',
     badge: 'bg-amber-100 text-amber-700 dark:bg-amber-900/40 dark:text-amber-400',
     description:
@@ -54,7 +54,7 @@ const generations = [
   {
     name: 'Baby Boomers',
     years: '1946 – 1964',
-    ages: '61 – 79',
+    ages: '62 – 80',
     color: 'bg-orange-50 dark:bg-orange-900/20 border-orange-200 dark:border-orange-800',
     badge: 'bg-orange-100 text-orange-700 dark:bg-orange-900/40 dark:text-orange-400',
     description:
@@ -63,7 +63,7 @@ const generations = [
   {
     name: 'Silent Generation',
     years: '1928 – 1945',
-    ages: '80 – 97',
+    ages: '81 – 98',
     color: 'bg-slate-50 dark:bg-slate-900/20 border-slate-200 dark:border-slate-700',
     badge: 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-400',
     description:
@@ -72,7 +72,7 @@ const generations = [
   {
     name: 'Greatest Generation',
     years: '1901 – 1927',
-    ages: '98+',
+    ages: '99+',
     color: 'bg-rose-50 dark:bg-rose-900/20 border-rose-200 dark:border-rose-800',
     badge: 'bg-rose-100 text-rose-700 dark:bg-rose-900/40 dark:text-rose-400',
     description:
@@ -114,7 +114,7 @@ export default function WhatGenerationAmI() {
                 name: 'What years are Millennials?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'Millennials were born between 1981 and 1996, making them 29–44 years old in 2025. They are also known as Generation Y.',
+                  text: 'Millennials were born between 1981 and 1996, making them 30–45 years old in 2026. They are also known as Generation Y.',
                 },
               },
               {
@@ -122,7 +122,7 @@ export default function WhatGenerationAmI() {
                 name: 'What years are Gen Z?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'Generation Z includes people born between 1997 and 2012, making them approximately 13–28 years old in 2025.',
+                  text: 'Generation Z includes people born between 1997 and 2012, making them approximately 14–29 years old in 2026.',
                 },
               },
               {
@@ -146,7 +146,7 @@ export default function WhatGenerationAmI() {
                 name: 'What years are Baby Boomers?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'Baby Boomers were born between 1946 and 1964, making them 61–79 years old in 2025. The name comes from the dramatic post-WWII rise in birth rates.',
+                  text: 'Baby Boomers were born between 1946 and 1964, making them 62–80 years old in 2026. The name comes from the dramatic post-WWII rise in birth rates.',
                 },
               },
             ],
@@ -208,7 +208,7 @@ export default function WhatGenerationAmI() {
                 </div>
                 <div className="text-right text-sm text-slate-500 dark:text-slate-400">
                   <div className="font-semibold text-slate-900 dark:text-white">{gen.years}</div>
-                  <div>Age in 2025: {gen.ages}</div>
+                  <div>Age in 2026: {gen.ages}</div>
                 </div>
               </div>
               <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">{gen.description}</p>
@@ -220,7 +220,7 @@ export default function WhatGenerationAmI() {
           Why the Boundaries Are Fuzzy
         </h2>
         <p>
-          No one is born with a generational label stamped on them. The Pew Research Center, which is generally considered the most authoritative source on generation definitions, draws the Millennial/Gen Z cutoff at 1996. But the U.S. Census Bureau has used 1982 as the Millennial start date, and demographers William Strauss and Neil Howe &mdash; who coined the term &quot;Millennial&quot; &mdash; placed the start at 1982 as well.
+          No one is born with a generational label stamped on them. The Pew Research Center, which is generally considered the most authoritative source on generation definitions, draws the Millennial/Gen Z cutoff at 1996. Other sources draw the lines differently: the demographers William Strauss and Neil Howe, who coined the term &quot;Millennial&quot;, started the generation at 1982, and the U.S. Census Bureau has published Millennial figures using slightly different ranges, so check which definition a source uses.
         </p>
         <p>
           What matters more than the exact year is the formative experience. Someone born in 1980 and someone born in 1965 are both technically Gen X, but they had meaningfully different childhoods. The generation concept works best as a rough cultural guide, not a rigid identity box.
@@ -230,7 +230,7 @@ export default function WhatGenerationAmI() {
           The &quot;Zillennial&quot; Micro-Generation
         </h2>
         <p>
-          If you were born between roughly 1993 and 1998, you may find that neither &quot;Millennial&quot; nor &quot;Gen Z&quot; fully captures your experience. You likely had a childhood without smartphones but adopted them as a teenager. You remember MySpace and Facebook launching, but also grew up on Instagram and Snapchat. This micro-generation &mdash; sometimes called Zillennials or the Oregon Trail Generation &mdash; straddles the cultural divide in a way the broader categories miss.
+          If you were born between roughly 1993 and 1998, you may find that neither &quot;Millennial&quot; nor &quot;Gen Z&quot; fully captures your experience. You likely had a childhood without smartphones but adopted them as a teenager. You remember MySpace and Facebook launching, but also grew up on Instagram and Snapchat. This micro-generation &mdash; sometimes called Zillennials &mdash; straddles the cultural divide in a way the broader categories miss.
         </p>
 
         <h2 className="text-2xl font-bold text-slate-900 dark:text-white mt-10">
@@ -267,7 +267,7 @@ export default function WhatGenerationAmI() {
               <tr className="bg-slate-100 dark:bg-slate-800">
                 <th className="text-left px-4 py-3 font-semibold text-slate-900 dark:text-white rounded-tl-lg">Generation</th>
                 <th className="text-left px-4 py-3 font-semibold text-slate-900 dark:text-white">Birth Years</th>
-                <th className="text-left px-4 py-3 font-semibold text-slate-900 dark:text-white rounded-tr-lg">Age in 2025</th>
+                <th className="text-left px-4 py-3 font-semibold text-slate-900 dark:text-white rounded-tr-lg">Age in 2026</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-200 dark:divide-slate-700">
@@ -288,12 +288,12 @@ export default function WhatGenerationAmI() {
 
         <div className="space-y-5 not-prose">
           {[
-            { q: 'What years are Millennials?', a: 'Millennials were born between 1981 and 1996, making them 29–44 years old in 2025. They are also called Generation Y.' },
-            { q: 'What years are Gen Z?', a: 'Generation Z spans from 1997 to 2012, making them approximately 13–28 years old in 2025.' },
+            { q: 'What years are Millennials?', a: 'Millennials were born between 1981 and 1996, making them 30–45 years old in 2026. They are also called Generation Y.' },
+            { q: 'What years are Gen Z?', a: 'Generation Z spans from 1997 to 2012, making them approximately 14–29 years old in 2026.' },
             { q: 'Am I a Millennial or Gen Z?', a: 'If you were born between 1981–1996 you are a Millennial. Born 1997–2012, you are Gen Z. If you were born 1993–1998 you sit in the "Zillennial" micro-generation and may identify with traits of both.' },
             { q: 'What generation is 1995?', a: '1995 is technically Millennial (1981–1996), but sits squarely in the Zillennial micro-generation (roughly 1993–1998) that bridges Millennial and Gen Z culture.' },
-            { q: 'What years are Baby Boomers?', a: 'Baby Boomers were born between 1946 and 1964, making them 61–79 years old in 2025. The name comes from the post-WWII population surge.' },
-            { q: 'What generation is 2000?', a: 'Anyone born in 2000 is Generation Z (1997–2012), making them 25 years old in 2025.' },
+            { q: 'What years are Baby Boomers?', a: 'Baby Boomers were born between 1946 and 1964, making them 62–80 years old in 2026. The name comes from the post-WWII population surge.' },
+            { q: 'What generation is 2000?', a: 'Anyone born in 2000 is Generation Z (1997–2012), making them 26 years old in 2026.' },
           ].map((faq) => (
             <div key={faq.q} className="border border-slate-200 dark:border-slate-700 rounded-xl p-5">
               <h3 className="font-semibold text-slate-900 dark:text-white mb-2">{faq.q}</h3>
