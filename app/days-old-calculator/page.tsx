@@ -3,12 +3,12 @@ import RelatedTools from '../components/RelatedTools';
 import AgeCalculator from '../components/AgeCalculator';
 
 export const metadata: Metadata = {
-  title: 'How Many Days Old Am I? — Days Old Calculator',
+  title: 'How Many Days Old Am I? Calculator',
   description:
     'Calculate exactly how many days old you are right now. See milestone days, interesting age facts, and your live day count — plus heartbeats, breaths, and more.',
   alternates: { canonical: '/days-old-calculator' },
   openGraph: {
-    title: 'How Many Days Old Am I? — Days Old Calculator',
+    title: 'How Many Days Old Am I? Calculator',
     description: 'Calculate exactly how many days old you are right now. Milestones, facts, and your live day count.',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
   },

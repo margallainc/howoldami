@@ -2,12 +2,12 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Blog — Age, Birthdays & Life Stats Articles',
+  title: 'Blog: Age, Birthdays and Life Stats',
   description:
     'Explore articles on milestone birthdays, life expectancy, heartbeat statistics, generational guides, and more. Learn fascinating facts about age and time.',
   alternates: { canonical: '/blog' },
   openGraph: {
-    title: 'Blog — Age, Birthdays & Life Stats Articles',
+    title: 'Blog: Age, Birthdays and Life Stats',
     description:
       'Explore articles on milestone birthdays, life expectancy, heartbeat statistics, and more.',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],

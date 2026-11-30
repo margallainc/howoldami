@@ -3,12 +3,12 @@ import RelatedTools from '../components/RelatedTools';
 import AgeCalculator from '../components/AgeCalculator';
 
 export const metadata: Metadata = {
-  title: 'How Many Weeks Old Am I? — Weeks Old Calculator',
+  title: 'How Many Weeks Old Am I? Calculator',
   description:
     'Calculate your exact age in weeks. The 4,000-week lifespan, weekly milestones, and your live week count — a new way to see the scale of your life.',
   alternates: { canonical: '/weeks-old-calculator' },
   openGraph: {
-    title: 'How Many Weeks Old Am I? — Weeks Old Calculator',
+    title: 'How Many Weeks Old Am I? Calculator',
     description: 'The 4,000-week human lifespan and your exact age in weeks — live.',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
   },

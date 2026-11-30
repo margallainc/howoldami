@@ -3,12 +3,12 @@ import AgeCalculator from '../components/AgeCalculator';
 import RelatedTools from '../components/RelatedTools';
 
 export const metadata: Metadata = {
-  title: 'How Many Days Until My Birthday? — Birthday Countdown',
+  title: 'How Many Days Until My Birthday?',
   description:
     'Count down to your next birthday in days, hours, and minutes. See exactly how long until you turn a year older, plus your current age ticking live.',
   alternates: { canonical: '/next-birthday-countdown' },
   openGraph: {
-    title: 'How Many Days Until My Birthday? — Birthday Countdown',
+    title: 'How Many Days Until My Birthday?',
     description:
       'Count down to your next birthday in days, hours, and minutes.',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],

@@ -3,12 +3,12 @@ import AgeCalculator from '../components/AgeCalculator';
 import RelatedTools from '../components/RelatedTools';
 
 export const metadata: Metadata = {
-  title: 'Life Expectancy Calculator — See Your Life Progress by Country',
+  title: 'Life Expectancy Calculator by Country',
   description:
     'See how much of the average life expectancy you have lived, based on your country. Visual life progress bar with WHO data for 30+ countries.',
   alternates: { canonical: '/life-expectancy-calculator' },
   openGraph: {
-    title: 'Life Expectancy Calculator — See Your Life Progress by Country',
+    title: 'Life Expectancy Calculator by Country',
     description:
       'See how much of the average life expectancy you have lived based on your country.',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],

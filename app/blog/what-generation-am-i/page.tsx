@@ -2,12 +2,12 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'What Generation Am I? Complete Guide to Every Generation',
+  title: 'What Generation Am I? Birth Year Guide',
   description:
     'Find out which generation you belong to — Gen Z, Millennial, Gen X, Boomer, or Silent Generation. Exact year ranges, defining traits, and the events that shaped each era.',
   alternates: { canonical: '/blog/what-generation-am-i' },
   openGraph: {
-    title: 'What Generation Am I? Complete Guide to Every Generation',
+    title: 'What Generation Am I? Birth Year Guide',
     description:
       'Find out which generation you belong to with exact birth year ranges, defining characteristics, and the historical events that shaped each era.',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
@@ -89,7 +89,7 @@ export default function WhatGenerationAmI() {
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'Article',
-            headline: 'What Generation Am I? Complete Guide to Every Generation',
+            headline: 'What Generation Am I? Birth Year Guide',
             description:
               'Find out which generation you belong to with exact birth year ranges, defining characteristics, and historical context for each era.',
             url: 'https://secondsalive.com/blog/what-generation-am-i',

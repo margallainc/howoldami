@@ -2,12 +2,12 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'How Many Heartbeats Do You Get in a Lifetime?',
+  title: 'How Many Heartbeats in a Lifetime?',
   description:
     'The average human heart beats around 2.5 billion times over a lifetime. Discover the science behind this number, what affects your heart rate, and what it means for your health.',
   alternates: { canonical: '/blog/heartbeats-in-a-lifetime' },
   openGraph: {
-    title: 'How Many Heartbeats Do You Get in a Lifetime?',
+    title: 'How Many Heartbeats in a Lifetime?',
     description:
       'The average heart beats 2.5 billion times in a lifetime. Explore the science, the math, and what your heart rate reveals about your health.',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
@@ -31,7 +31,7 @@ export default function HeartbeatsInALifetime() {
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'Article',
-            headline: 'How Many Heartbeats Do You Get in a Lifetime?',
+            headline: 'How Many Heartbeats in a Lifetime?',
             description:
               'The average human heart beats around 2.5 billion times over a lifetime. Explore the science and what it means for your health.',
             url: 'https://secondsalive.com/blog/heartbeats-in-a-lifetime',

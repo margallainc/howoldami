@@ -2,12 +2,12 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Zodiac Sign by Birthday: Complete Astrology Date Guide',
+  title: 'Zodiac Sign by Birthday: Date Ranges',
   description:
     'Find your zodiac sign by birthday. Exact date ranges for all 12 signs, their core traits, ruling planets, compatible signs, and the history behind Western astrology.',
   alternates: { canonical: '/blog/zodiac-sign-by-birthday' },
   openGraph: {
-    title: 'Zodiac Sign by Birthday: Complete Astrology Date Guide',
+    title: 'Zodiac Sign by Birthday: Date Ranges',
     description:
       'Look up your zodiac sign by birthday — exact date ranges, personality traits, ruling planets, and compatibility for all 12 signs.',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
@@ -231,7 +231,7 @@ const faqSchema = {
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline: 'Zodiac Sign by Birthday: Complete Astrology Date Guide',
+  headline: 'Zodiac Sign by Birthday: Date Ranges',
   description:
     'Find your zodiac sign by birthday with exact date ranges for all 12 signs, personality traits, ruling planets, and compatibility.',
   author: { '@type': 'Organization', name: 'Seconds Alive' },

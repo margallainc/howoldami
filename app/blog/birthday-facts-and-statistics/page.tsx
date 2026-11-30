@@ -2,12 +2,12 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '18 Birthday Facts and Statistics, Checked Against Sources',
+  title: '18 Birthday Facts and Statistics',
   description:
     "The most common birthday, the birthday problem, birth month and health research, and more, each with the source behind it.",
   alternates: { canonical: '/blog/birthday-facts-and-statistics' },
   openGraph: {
-    title: '18 Birthday Facts and Statistics, Checked Against Sources',
+    title: '18 Birthday Facts and Statistics',
     description:
       "Birthday statistics with sources: the most common birthday, odds of a shared birthday, birth month and health research, and more.",
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
@@ -140,7 +140,7 @@ export default function BirthdayFactsAndStatistics() {
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'Article',
-            headline: '18 Birthday Facts and Statistics, Checked Against Sources',
+            headline: '18 Birthday Facts and Statistics',
             description:
               'Birthday facts and statistics with sources: the birthday problem, birth month and disease research, the relative age effect, and more.',
             url: 'https://secondsalive.com/blog/birthday-facts-and-statistics',

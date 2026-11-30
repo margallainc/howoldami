@@ -4,12 +4,12 @@ import RelatedTools from '../components/RelatedTools';
 import AgeCalculator from '../components/AgeCalculator';
 
 export const metadata: Metadata = {
-  title: 'How Many Heartbeats Have I Had? — Heartbeat Counter',
+  title: 'How Many Heartbeats Have I Had?',
   description:
     'Find out how many times your heart has beaten since birth. Heart rate data by age, resting vs. athletic rates, animal comparisons, and your live heartbeat count.',
   alternates: { canonical: '/heartbeats-since-birth' },
   openGraph: {
-    title: 'How Many Heartbeats Have I Had? — Heartbeat Counter',
+    title: 'How Many Heartbeats Have I Had?',
     description: 'Your live heartbeat count since birth, heart rate by age, and the science of cardiac longevity.',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
   },
