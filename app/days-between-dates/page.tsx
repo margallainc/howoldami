@@ -3,7 +3,7 @@ import DateDiffTool from '../components/DateDiffTool';
 import RelatedTools from '../components/RelatedTools';
 
 export const metadata: Metadata = {
-  title: 'Days Between Dates Calculator — Count Days, Weeks and Weekdays',
+  title: 'Days Between Dates Calculator',
   description:
     'Count the days between any two dates, with weeks, months and weekdays. Choose whether to include the end date. Worked examples for inclusive and exclusive counting.',
   alternates: { canonical: '/days-between-dates' },

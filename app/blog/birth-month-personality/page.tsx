@@ -2,12 +2,12 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'What Your Birth Month Says About You: What the Research Shows',
+  title: 'What Your Birth Month Says About You',
   description:
     'What does research say about birth month, health and school outcomes? A look at the relative age effect, the Columbia disease study and what is not supported.',
   alternates: { canonical: '/blog/birth-month-personality' },
   openGraph: {
-    title: 'What Your Birth Month Says About You: What the Research Shows',
+    title: 'What Your Birth Month Says About You',
     description:
       'What research shows about birth month, health and school results, and what it does not show.',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
@@ -103,7 +103,7 @@ const faqSchema = {
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline: 'What Your Birth Month Says About You: What the Research Shows',
+  headline: 'What Your Birth Month Says About You',
   description:
     'What research shows about birth month, health, school results and lifespan, by season of birth.',
   author: { '@type': 'Organization', name: 'Seconds Alive' },

@@ -3,12 +3,12 @@ import RelatedTools from '../components/RelatedTools';
 import AgeCalculator from '../components/AgeCalculator';
 
 export const metadata: Metadata = {
-  title: 'How Many Seconds Old Am I? — Seconds Old Calculator',
+  title: 'How Many Seconds Old Am I? Calculator',
   description:
     'Discover how many seconds old you are right now. The billion-second milestone, the science of time perception, and your live second count — ticking up before your eyes.',
   alternates: { canonical: '/seconds-old-calculator' },
   openGraph: {
-    title: 'How Many Seconds Old Am I? — Seconds Old Calculator',
+    title: 'How Many Seconds Old Am I? Calculator',
     description: 'Discover how many seconds old you are. The billion-second milestone and your live count.',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
   },

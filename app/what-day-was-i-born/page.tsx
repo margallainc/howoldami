@@ -3,12 +3,12 @@ import AgeCalculator from '../components/AgeCalculator';
 import RelatedTools from '../components/RelatedTools';
 
 export const metadata: Metadata = {
-  title: 'What Day of the Week Was I Born? — Birth Day Finder',
+  title: 'What Day of the Week Was I Born?',
   description:
     'Find out what day of the week you were born on. Enter your birthday and instantly see if you were born on a Monday, Tuesday, or any other day — plus your full life stats.',
   alternates: { canonical: '/what-day-was-i-born' },
   openGraph: {
-    title: 'What Day of the Week Was I Born? — Birth Day Finder',
+    title: 'What Day of the Week Was I Born?',
     description:
       'Enter your birthday and instantly find out what day of the week you were born on.',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],

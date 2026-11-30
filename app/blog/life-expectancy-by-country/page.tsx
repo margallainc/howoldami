@@ -2,12 +2,12 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Life Expectancy by Country: WHO Rankings (2023 Data)',
+  title: 'Life Expectancy by Country (WHO 2023)',
   description:
     'Life expectancy at birth for 35 selected countries, ranked using the latest WHO figures (2023). See what drives the gaps between nations and what the averages do and do not tell you.',
   alternates: { canonical: '/blog/life-expectancy-by-country' },
   openGraph: {
-    title: 'Life Expectancy by Country: WHO Rankings (2023 Data)',
+    title: 'Life Expectancy by Country (WHO 2023)',
     description:
       'Life expectancy at birth for 35 countries from WHO 2023 data: who lives longest, who falls short, and why the gaps exist.',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
@@ -61,7 +61,7 @@ export default function LifeExpectancyByCountry() {
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'Article',
-            headline: 'Life Expectancy by Country: WHO Rankings (2023 Data)',
+            headline: 'Life Expectancy by Country (WHO 2023)',
             description:
               'Life expectancy at birth for 35 selected countries from WHO 2023 data, with analysis of the factors behind the differences.',
             url: 'https://secondsalive.com/blog/life-expectancy-by-country',

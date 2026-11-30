@@ -2,12 +2,12 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'How to Calculate Your Exact Age in Years, Days, Hours & Seconds',
+  title: 'How to Calculate Your Exact Age',
   description:
     'A step-by-step guide to calculating your precise age in every unit of time. Why simple subtraction gets it wrong, how leap years affect the math, and what your age in days reveals.',
   alternates: { canonical: '/blog/how-to-calculate-your-exact-age' },
   openGraph: {
-    title: 'How to Calculate Your Exact Age in Years, Days, Hours & Seconds',
+    title: 'How to Calculate Your Exact Age',
     description:
       'Step-by-step guide to precise age calculation — years, months, days, hours, and seconds. Why simple subtraction gets it wrong and how to do it right.',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
@@ -23,7 +23,7 @@ export default function HowToCalculateExactAge() {
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'Article',
-            headline: 'How to Calculate Your Exact Age in Years, Days, Hours & Seconds',
+            headline: 'How to Calculate Your Exact Age',
             description:
               'Step-by-step guide to calculating your precise age across every unit of time, including handling for leap years and calendar arithmetic.',
             url: 'https://secondsalive.com/blog/how-to-calculate-your-exact-age',

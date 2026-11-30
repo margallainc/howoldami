@@ -2,12 +2,12 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Dog Years to Human Years: The Real Conversion Chart',
+  title: 'Dog Years to Human Years Chart',
   description:
     'Convert your dog\'s age to human years with the accurate breed-size-adjusted chart. The "multiply by 7" myth explained, plus the science of how dogs actually age.',
   alternates: { canonical: '/blog/dog-years-to-human-years' },
   openGraph: {
-    title: 'Dog Years to Human Years: The Real Conversion Chart',
+    title: 'Dog Years to Human Years Chart',
     description:
       'How old is your dog in human years? The accurate conversion chart — not the multiply-by-7 myth — plus the science of canine aging.',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
@@ -103,7 +103,7 @@ const faqSchema = {
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline: 'Dog Years to Human Years: The Real Conversion Chart',
+  headline: 'Dog Years to Human Years Chart',
   description:
     'How to accurately convert your dog\'s age to human years, why the multiply-by-7 rule is wrong, and the science of canine aging.',
   author: { '@type': 'Organization', name: 'Seconds Alive' },

@@ -2,12 +2,12 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'How Many Weeks Pregnant Am I? Pregnancy Weeks Explained',
+  title: 'How Many Weeks Pregnant Am I?',
   description:
     'Calculate how many weeks pregnant you are, understand how pregnancy trimesters work, and learn what happens to your body and baby in each week of pregnancy.',
   alternates: { canonical: '/blog/how-many-weeks-pregnant-am-i' },
   openGraph: {
-    title: 'How Many Weeks Pregnant Am I? Pregnancy Weeks Explained',
+    title: 'How Many Weeks Pregnant Am I?',
     description:
       'Everything you need to know about pregnancy weeks — how to calculate them, what happens each trimester, and key milestones week by week.',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
@@ -153,7 +153,7 @@ const faqSchema = {
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline: 'How Many Weeks Pregnant Am I? Pregnancy Weeks Explained',
+  headline: 'How Many Weeks Pregnant Am I?',
   description:
     'How to calculate pregnancy weeks, what happens in each trimester, and key milestones from week 4 to week 40.',
   author: { '@type': 'Organization', name: 'Seconds Alive' },

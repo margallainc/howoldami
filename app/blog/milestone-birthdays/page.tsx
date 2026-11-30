@@ -2,12 +2,12 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Milestone Birthdays: What 30, 40, 50, 60 & 70 Actually Mean',
+  title: 'Milestone Birthdays: 30, 40, 50, 60, 70',
   description:
     'The science, psychology, and cultural meaning behind every major milestone birthday. What really changes at 30, 40, 50, 60, and 70 — in your body, brain, and outlook on life.',
   alternates: { canonical: '/blog/milestone-birthdays' },
   openGraph: {
-    title: 'Milestone Birthdays: What 30, 40, 50, 60 & 70 Actually Mean',
+    title: 'Milestone Birthdays: 30, 40, 50, 60, 70',
     description:
       'What really changes at each milestone birthday? The science, psychology, and cultural significance of turning 30, 40, 50, 60, and 70.',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
@@ -114,7 +114,7 @@ export default function MilestoneBirthdays() {
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'Article',
-            headline: 'Milestone Birthdays: What 30, 40, 50, 60 & 70 Actually Mean',
+            headline: 'Milestone Birthdays: 30, 40, 50, 60, 70',
             description:
               'The science, psychology, and cultural significance of every major milestone birthday.',
             url: 'https://secondsalive.com/blog/milestone-birthdays',

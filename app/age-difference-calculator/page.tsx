@@ -3,7 +3,7 @@ import DateDiffTool from '../components/DateDiffTool';
 import RelatedTools from '../components/RelatedTools';
 
 export const metadata: Metadata = {
-  title: 'Age Difference Calculator — Years, Months and Days Between Two Birth Dates',
+  title: 'Age Difference Calculator',
   description:
     'Find the exact age gap between two people from their birth dates, in years, months, weeks and days. Includes a worked example and why the age ratio changes while the gap does not.',
   alternates: { canonical: '/age-difference-calculator' },
