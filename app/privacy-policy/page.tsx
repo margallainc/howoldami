@@ -89,7 +89,9 @@ export default function PrivacyPolicyPage() {
           <p>
             We use Google Analytics to understand how visitors use the Site, such as which pages are
             viewed and how people arrive. Google Analytics sets cookies and receives your IP address
-            and device and page-view data. You can opt out with the{' '}
+            and device and page-view data. Analytics and ad cookies are off by default and only
+            switch on if you click Accept in the cookie bar. You can change your choice any time with
+            the Cookie settings link in the footer. You can opt out with the{' '}
             <a
               href="https://tools.google.com/dlpage/gaoptout"
               target="_blank"
