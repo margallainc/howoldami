@@ -19,14 +19,14 @@ type Props = {
 
 /**
  * Responsive display ad. The AdSense loader script is already included once in
- * layout.tsx, so this only pushes the slot. Without a slot id it renders nothing,
+ * layout.tsx, so this only pushes the slot. Without NEXT_PUBLIC_ADS_ENABLED=true and a slot id it renders nothing,
  * so it is safe to merge before any ad units exist.
  */
 export default function AdUnit({ slot, minHeight = 280, className = '' }: Props) {
   const pushed = useRef(false);
 
   useEffect(() => {
-    if (!slot || pushed.current) return;
+    if (!SITE.adsEnabled || !slot || pushed.current) return;
     pushed.current = true;
     try {
       (window.adsbygoogle = window.adsbygoogle || []).push({});
@@ -35,7 +35,7 @@ export default function AdUnit({ slot, minHeight = 280, className = '' }: Props)
     }
   }, [slot]);
 
-  if (!slot) return null;
+  if (!SITE.adsEnabled || !slot) return null;
 
   return (
     <aside

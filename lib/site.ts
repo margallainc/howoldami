@@ -14,6 +14,9 @@ export const SITE = {
   adsensePublisherId: 'ca-pub-3426561171885671',
   // Ad unit slot ids. Create ad units in AdSense, then set these as build env vars in
   // Cloudflare (NEXT_PUBLIC_ADSENSE_SLOT_RESULTS / _INCONTENT). Empty = no ad rendered.
+  // Master switch. Ads render only when NEXT_PUBLIC_ADS_ENABLED=true, even if slot ids are set.
+  // Keep it unset until AdSense approves the site.
+  adsEnabled: process.env.NEXT_PUBLIC_ADS_ENABLED === 'true',
   adSlots: {
     results: process.env.NEXT_PUBLIC_ADSENSE_SLOT_RESULTS ?? '',
     inContent: process.env.NEXT_PUBLIC_ADSENSE_SLOT_INCONTENT ?? '',
