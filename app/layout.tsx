@@ -4,6 +4,8 @@ import './globals.css';
 import DarkModeToggle from './components/DarkModeToggle';
 import Link from 'next/link';
 import Script from 'next/script';
+import ConsentBanner from './components/ConsentBanner';
+import CookieSettingsButton from './components/CookieSettingsButton';
 
 const dmSerifDisplay = DM_Serif_Display({
   weight: '400',
@@ -65,6 +67,24 @@ export default function RootLayout({
         <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d0d0d" />
         <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f9f6f1" />
         <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              (function() {
+                var v = 'denied';
+                try { if (localStorage.getItem('sa-consent') === 'granted') v = 'granted'; } catch(e) {}
+                gtag('consent', 'default', {
+                  analytics_storage: v,
+                  ad_storage: v,
+                  ad_user_data: v,
+                  ad_personalization: v
+                });
+              })();
+            `,
+          }}
+        />
+        <script
           async
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3426561171885671"
           crossOrigin="anonymous"
@@ -89,9 +109,7 @@ export default function RootLayout({
       <body className="min-h-screen transition-colors duration-300">
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-BY5MGZ569J" strategy="afterInteractive" />
         <Script id="ga4-init" strategy="afterInteractive">
-          {`window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
+          {`gtag('js', new Date());
 gtag('config', 'G-BY5MGZ569J');`}
         </Script>
         {/* ── Navigation ── */}
@@ -138,17 +156,19 @@ gtag('config', 'G-BY5MGZ569J');`}
         {/* ── Footer ── */}
         <footer className="border-t border-[var(--border)] mt-24">
           <div className="max-w-5xl mx-auto px-6 sm:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[var(--muted)] text-xs tracking-wide">
-            <span>© {new Date().getFullYear()} Seconds Alive. Your birthdate is calculated in your browser and never sent to us. Ads use cookies; see Privacy.</span>
-            <div className="flex items-center gap-5">
+            <span>© {new Date().getFullYear()} Seconds Alive. Your birthdate is calculated in your browser and never sent to us. Analytics and ad cookies are off unless you accept; see Privacy.</span>
+            <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
               <Link href="/tools" className="hover:text-[var(--text)] transition-colors">All tools</Link>
               <Link href="/blog" className="hover:text-[var(--text)] transition-colors">Blog</Link>
               <Link href="/about" className="hover:text-[var(--text)] transition-colors">About</Link>
               <Link href="/contact" className="hover:text-[var(--text)] transition-colors">Contact</Link>
               <Link href="/privacy-policy" className="hover:text-[var(--text)] transition-colors">Privacy</Link>
               <Link href="/terms-of-service" className="hover:text-[var(--text)] transition-colors">Terms</Link>
+              <CookieSettingsButton />
             </div>
           </div>
         </footer>
+        <ConsentBanner />
       </body>
     </html>
   );
