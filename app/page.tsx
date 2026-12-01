@@ -117,6 +117,7 @@ export default function Home() {
             { href: '/months-old-calculator', label: 'Age in Months' },
             { href: '/seconds-old-calculator', label: 'Seconds Old' },
             { href: '/weeks-old-calculator', label: 'Weeks Old' },
+            { href: '/zodiac-sign-calculator', label: 'Zodiac Sign' },
             { href: '/heartbeats-since-birth', label: 'Heartbeats' },
             { href: '/life-expectancy-calculator', label: 'Life Expectancy' },
             { href: '/next-birthday-countdown', label: 'Birthday Countdown' },
