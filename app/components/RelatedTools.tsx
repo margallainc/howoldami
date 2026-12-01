@@ -5,6 +5,7 @@ export const TOOLS = [
   { href: '/days-old-calculator', label: 'Days Old', note: 'Your day count and day milestones' },
   { href: '/weeks-old-calculator', label: 'Weeks Old', note: 'Your life in weeks, and the 4,000-week view' },
   { href: '/hours-old-calculator', label: 'Hours Old', note: 'Hours lived and how they are spent' },
+  { href: '/minutes-old-calculator', label: 'Minutes Old', note: 'Your age in minutes and the minute milestones' },
   { href: '/seconds-old-calculator', label: 'Seconds Old', note: 'Seconds alive and your billionth second' },
   { href: '/heartbeats-since-birth', label: 'Heartbeats', note: 'Estimated heartbeats since birth' },
   { href: '/life-expectancy-calculator', label: 'Life Expectancy', note: 'Time lived against national averages' },

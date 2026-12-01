@@ -3,13 +3,13 @@ import RelatedTools from '../components/RelatedTools';
 import AgeCalculator from '../components/AgeCalculator';
 
 export const metadata: Metadata = {
-  title: 'How Many Days Old Am I? Calculator',
+  title: 'How Many Days Old Am I? Days Alive Count',
   description:
-    'Calculate exactly how many days old you are right now. See milestone days, interesting age facts, and your live day count — plus heartbeats, breaths, and more.',
+    'How many days have you been alive? Enter your birth date for your exact day count today, plus a table of days by age (18, 30, 50) and your 10,000th day.',
   alternates: { canonical: '/days-old-calculator' },
   openGraph: {
-    title: 'How Many Days Old Am I? Calculator',
-    description: 'Calculate exactly how many days old you are right now. Milestones, facts, and your live day count.',
+    title: 'How Many Days Old Am I? Days Alive Count',
+    description: 'How many days have you been alive? Your exact day count today, and days by age.',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
   },
 };
@@ -18,6 +18,14 @@ const faqSchema = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
   mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'How many days have I been alive?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Enter your birth date in the calculator above for your exact count today. As a rough guide, an average year is 365.25 days, so 18 years is about 6,575 days, 30 years is about 10,958 days and 50 years is about 18,263 days.',
+      },
+    },
     {
       '@type': 'Question',
       name: 'How many days old am I if I was born in 1990?',
@@ -143,6 +151,22 @@ export default function DaysOldCalculator() {
       </section>
 
       {/* FAQ */}
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">How Many Days Have I Been Alive? Days by Age</h2>
+        <p>If you only want a quick estimate, multiply your age by 365.25. The table gives the result for common ages, rounded to the nearest day. Your exact number depends on your birth date, so use the calculator above for that.</p>
+        <div className="overflow-x-auto border border-[var(--border)]">
+          <table className="w-full text-sm">
+            <thead><tr className="border-b border-[var(--border)]" style={{ background: 'var(--surface)' }}><th className="text-left px-4 py-3 text-[var(--muted)] font-medium">Age</th><th className="text-left px-4 py-3 text-[var(--muted)] font-medium">Days (approx.)</th></tr></thead>
+            <tbody>
+              {[[18, '6,575'], [21, '7,670'], [25, '9,131'], [30, '10,958'], [40, '14,610'], [50, '18,263'], [65, '23,741']].map(([a, d]) => (
+                <tr key={a} className="border-b border-[var(--border)]"><td className="px-4 py-3 text-[var(--text)]">{a} years</td><td className="px-4 py-3 text-[var(--muted)]">{d}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p>To count the days between any two dates, such as a birth date and a past date, use the <a href="/days-between-dates" className="underline">days between dates calculator</a>. To see when you reach 10,000 days, use the <a href="/age-milestone-calculator" className="underline">age milestone calculator</a>. For minutes, see the <a href="/minutes-old-calculator" className="underline">minutes old calculator</a>.</p>
+      </section>
+
       <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
         <h2 className="font-display text-[var(--text)] text-2xl">Counting Your Days by Hand: a Worked Example</h2>
         <p>Say someone was born on 14 March 1995 and we want their age in days on 1 January 2026. The calculator does this in a blink, but the steps are worth knowing, because they show where the usual mistakes come from.</p>
