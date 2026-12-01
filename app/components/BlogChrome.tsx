@@ -4,6 +4,8 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { POSTS, formatDate } from '../../lib/blog';
 import { TOOLS } from './RelatedTools';
+import AdUnit from './AdUnit';
+import { SITE } from '../../lib/site';
 
 const NOTICE_LABEL = {
   medical: 'Health information notice',
@@ -40,6 +42,9 @@ export default function BlogChrome({ children }: { children: React.ReactNode }) 
       )}
 
       {children}
+
+      {/* Off until NEXT_PUBLIC_ADS_ENABLED=true and a slot id is set. Reserves height to avoid CLS. */}
+      <AdUnit slot={SITE.adSlots.inContent} minHeight={280} />
 
       <footer className="mt-16 pt-8 border-t border-slate-200 dark:border-slate-700 text-sm text-slate-600 dark:text-slate-400">
         <h2 className="text-lg font-semibold text-slate-900 dark:text-white mb-3">Sources and further reading</h2>
