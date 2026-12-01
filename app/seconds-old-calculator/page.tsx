@@ -3,13 +3,13 @@ import RelatedTools from '../components/RelatedTools';
 import AgeCalculator from '../components/AgeCalculator';
 
 export const metadata: Metadata = {
-  title: 'How Many Seconds Old Am I? Calculator',
+  title: 'How Many Seconds Old Am I? Live Counter',
   description:
-    'Discover how many seconds old you are right now. The billion-second milestone, the science of time perception, and your live second count — ticking up before your eyes.',
+    'How old are you in seconds? Enter your birth date to see how many seconds you have been alive, counting live, plus when you will reach your billionth second.',
   alternates: { canonical: '/seconds-old-calculator' },
   openGraph: {
-    title: 'How Many Seconds Old Am I? Calculator',
-    description: 'Discover how many seconds old you are. The billion-second milestone and your live count.',
+    title: 'How Many Seconds Old Am I? Live Counter',
+    description: 'How many seconds have you been alive? Your live count and your billionth second.',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
   },
 };

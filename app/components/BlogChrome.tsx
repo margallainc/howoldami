@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { POSTS, formatDate } from '../../lib/blog';
+import { TOOLS } from './RelatedTools';
 
 const NOTICE_LABEL = {
   medical: 'Health information notice',
@@ -64,6 +65,16 @@ export default function BlogChrome({ children }: { children: React.ReactNode }) 
           {post.related.map((s) => (
             <li key={s}>
               <Link href={`/blog/${s}`} className="underline">{POSTS[s].title}</Link>
+            </li>
+          ))}
+        </ul>
+
+        <h2 className="text-lg font-semibold text-slate-900 dark:text-white mt-8 mb-3">Calculators</h2>
+        <ul className="space-y-1.5">
+          {TOOLS.filter((t) => t.href !== post.tool?.href).slice(0, 5).map((t) => (
+            <li key={t.href}>
+              <Link href={t.href} className="underline">{t.label}</Link>
+              <span className="text-slate-500 dark:text-slate-400">: {t.note}</span>
             </li>
           ))}
         </ul>
