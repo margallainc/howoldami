@@ -3,6 +3,7 @@ import Link from 'next/link';
 export const TOOLS = [
   { href: '/', label: 'Exact Age Calculator', note: 'Years, months, days and seconds, live' },
   { href: '/days-old-calculator', label: 'Days Old', note: 'Your day count and day milestones' },
+  { href: '/months-old-calculator', label: 'Age in Months', note: 'Your age in whole months, today or on any date' },
   { href: '/weeks-old-calculator', label: 'Weeks Old', note: 'Your life in weeks, and the 4,000-week view' },
   { href: '/hours-old-calculator', label: 'Hours Old', note: 'Hours lived and how they are spent' },
   { href: '/minutes-old-calculator', label: 'Minutes Old', note: 'Your age in minutes and the minute milestones' },
