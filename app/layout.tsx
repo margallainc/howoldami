@@ -3,6 +3,7 @@ import { DM_Serif_Display, DM_Sans } from 'next/font/google';
 import './globals.css';
 import DarkModeToggle from './components/DarkModeToggle';
 import Link from 'next/link';
+import Script from 'next/script';
 
 const dmSerifDisplay = DM_Serif_Display({
   weight: '400',
@@ -86,6 +87,13 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-screen transition-colors duration-300">
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-BY5MGZ569J" strategy="afterInteractive" />
+        <Script id="ga4-init" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-BY5MGZ569J');`}
+        </Script>
         {/* ── Navigation ── */}
         <header className="sticky top-0 z-50 border-b border-[var(--border)] bg-[var(--bg)]/90 backdrop-blur-md">
           <div className="max-w-5xl mx-auto px-4 sm:px-8 h-14 flex items-center justify-between">
