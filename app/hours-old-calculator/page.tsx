@@ -50,6 +50,30 @@ const faqSchema = {
         text: 'A typical full-time career spans approximately 40 years at around 2,000 hours per year (40 hours/week × 50 working weeks), totalling about 80,000 hours. This is roughly a third of your waking hours over a working life.',
       },
     },
+    {
+      '@type': 'Question',
+      name: 'How many hours are in a year?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'A common year has 8,760 hours (365 × 24) and a leap year has 8,784 hours (366 × 24). Averaged over the 400-year Gregorian cycle a year is 365.2425 days, or about 8,765.8 hours. This site uses 8,766 hours (365.25 days) for rough conversions, so 10 years is about 87,660 hours.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'How old am I when I reach 100,000 hours?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: '100,000 hours is 4,166 days and 16 hours, which is about 11 years and 5 months. A person who is 12 years old has already passed it. One million hours is about 114 years, so almost nobody reaches it.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Does daylight saving time change how many hours old I am?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Not in elapsed time. Where clocks change, one calendar day lasts 23 hours in spring and 25 hours in autumn, but every hour is still 3,600 seconds long. Hours lived is elapsed time divided by 3,600 seconds, so a clock change moves the time shown on a clock, not how many hours you have been alive.',
+      },
+    },
   ],
 };
 
