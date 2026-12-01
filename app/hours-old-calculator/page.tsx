@@ -3,12 +3,12 @@ import RelatedTools from '../components/RelatedTools';
 import AgeCalculator from '../components/AgeCalculator';
 
 export const metadata: Metadata = {
-  title: 'How Many Hours Old Am I? Calculator',
+  title: 'How Many Hours Old Am I? Hours Alive Count',
   description:
-    'Find out exactly how many hours old you are. The 10,000-hour rule, how much of your life you spend sleeping, and your live hour count with life stats.',
+    'How many hours have you been alive? Enter your birth date for your exact age in hours, live, plus the 10,000-hour rule and how your hours are spent.',
   alternates: { canonical: '/hours-old-calculator' },
   openGraph: {
-    title: 'How Many Hours Old Am I? Calculator',
+    title: 'How Many Hours Old Am I? Hours Alive Count',
     description: 'Find out exactly how many hours old you are — live, plus the fascinating science of how we spend our hours.',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
   },
