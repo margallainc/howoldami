@@ -9,8 +9,8 @@ Baseline (Search Console, 3 months to 29 Nov 2026): 161 clicks, 29.7K impression
 | Priority | Item | Status |
 |---|---|---|
 | 1 | Seconds, days, minutes, months calculators with query-matched titles | Done (#16, #19, #20) |
-| 2 | Zodiac sign calculator (blog post already gets 1.9K impressions on "birthday zodiac" queries) | PR #27 open |
-| 3 | Hours and weeks title/description pass | PR #28 open |
+| 2 | Zodiac sign calculator (blog post already gets 1.9K impressions on "birthday zodiac" queries) | Done (#27) |
+| 3 | Hours and weeks title/description pass | Done (#28) |
 | 4 | Next "how many X old am I" variants, ranked by Search Console demand (candidates: age in years/week of year, Chinese zodiac year, age in dog years, generation/birth-year lookup) | Research, not started |
 | 5 | Re-check titles against new Search Console data every two weeks | Ongoing (daily check wake) |
 
