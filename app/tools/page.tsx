@@ -28,6 +28,18 @@ export default function ToolsPage() {
           </Link>
         ))}
       </div>
+      <section className="mt-14 max-w-3xl space-y-4 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">How these calculators work</h2>
+        <p>
+          Every calculator uses the calendar dates you enter and your device clock. Ages are counted in whole calendar years, months and days first, and the smaller units (weeks, hours, minutes, seconds) are derived from the exact number of days between the two dates. Leap years are handled, so a birthday on 29 February is counted correctly.
+        </p>
+        <p>
+          Your birthdate is processed in your browser and is not sent to our servers. Results are estimates for general interest. Life expectancy, heartbeat and sleep figures use published averages, so they describe a typical person and not you in particular.
+        </p>
+        <p>
+          Not sure where to start? Try the <Link href="/" className="underline hover:text-[var(--gold)]">main age calculator</Link> for a full breakdown, or read how to <Link href="/blog/how-to-calculate-your-exact-age" className="underline hover:text-[var(--gold)]">calculate your exact age</Link> by hand. Spotted a wrong result? <Link href="/contact" className="underline hover:text-[var(--gold)]">Tell us</Link>.
+        </p>
+      </section>
     </>
   );
 }
