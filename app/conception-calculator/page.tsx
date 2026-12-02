@@ -4,13 +4,13 @@ import ConceptionTool from '../components/ConceptionTool';
 import RelatedTools from '../components/RelatedTools';
 
 export const metadata: Metadata = {
-  title: 'When Did I Conceive? Conception Date Calculator',
+  title: 'Conception Calculator: Estimate From Your Due Date',
   description:
-    'Estimate your conception date from your due date or your baby\u2019s birth date, using the standard 280-day rule, with the estimated last period date.',
+    'Estimate a rough conception date from a due date using the standard 280-day rule. Not an exact date and not paternity evidence; clinical dating uses menstrual history and ultrasound.',
   alternates: { canonical: '/conception-calculator' },
   openGraph: {
-    title: 'When Did I Conceive? Conception Date Calculator',
-    description: 'Estimate the conception date from a due date or birth date.',
+    title: 'Conception Calculator: Estimate From Your Due Date',
+    description: 'A rough conception estimate from a due date, with its limits stated plainly.',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
   },
 };
@@ -18,15 +18,15 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: 'How is the conception date estimated?',
-    a: 'With the standard obstetric convention: the due date is 280 days after the first day of the last period, and conception happens about 14 days into that cycle. So the estimated conception date is the due date minus 266 days.',
+    a: 'With the standard obstetric convention: the due date is 280 days after the first day of the last period, and conception happens about 14 days into that cycle. Counting back, the rough conception estimate is the due date minus 266 days.',
   },
   {
     q: 'How accurate is the estimate?',
-    a: 'Treat it as a window of about a week. Ovulation does not always fall on day 14, cycles vary in length, and most babies do not arrive exactly on their due date. When the input is a birth date rather than a due date, the estimate assumes the pregnancy was full term.',
+    a: 'It has no fixed accuracy. The 280-day rule assumes a 28-day cycle with ovulation on day 14, and real cycles vary. It cannot identify an exact conception date. Actual pregnancy dating comes from menstrual history and, most reliably, an ultrasound read by a clinician.',
   },
   {
-    q: 'Can I work out a due date from the conception date?',
-    a: 'Yes, with the same rule: add 266 days to the conception date. The calculator shows that forward direction too, so you can see the due date that the estimated conception date implies.',
+    q: 'Can this establish paternity?',
+    a: 'No. A rough date convention like this one cannot establish paternity, and neither can any calendar-based estimate. Questions about paternity are separate from date conventions and need proper medical and legal channels.',
   },
   {
     q: 'Why do doctors count pregnancy from the last period?',
@@ -44,7 +44,7 @@ export default function Page() {
       }) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         '@context': 'https://schema.org', '@type': 'WebApplication',
-        name: 'Conception Date Calculator', url: 'https://secondsalive.com/conception-calculator',
+        name: 'Conception Calculator', url: 'https://secondsalive.com/conception-calculator',
         applicationCategory: 'UtilityApplication', operatingSystem: 'Any',
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
       }) }} />
@@ -52,19 +52,19 @@ export default function Page() {
       <section className="mb-12 pt-4">
         <p className="text-[var(--muted)] text-xs tracking-[0.35em] uppercase mb-6">Conception calculator</p>
         <h1 className="font-display text-[var(--text)] leading-[1.05] mb-5" style={{ fontSize: 'clamp(2.2rem, 6vw, 4rem)' }}>
-          When Did I Conceive?
+          Rough Conception Estimate From a Due Date
         </h1>
         <p className="text-[var(--muted)] text-base sm:text-lg max-w-2xl leading-relaxed">
-          Enter a due date or a birth date to estimate the conception date and the last period date it implies.
+          Enter a due date to see the conception date implied by the standard 280-day rule, and the last period date it assumes.
         </p>
       </section>
 
       <ConceptionTool />
 
       <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
-        <h2 className="font-display text-[var(--text)] text-2xl">How the estimate works</h2>
+        <h2 className="font-display text-[var(--text)] text-2xl">A convention, not a measurement</h2>
         <p>
-          The standard rule counts 280 days from the first day of the last period to the due date, with conception about 14 days in. Working backwards from a due date, the conception estimate is 266 days earlier. From a birth date, the same math applies, with the extra assumption that the pregnancy ran full term.
+          The rule counts 280 days from the first day of the last period to the due date, with conception about 14 days in, so the estimate here is the due date minus 266 days. Real cycles vary, so the result has no fixed accuracy: it cannot identify an exact conception date, and it cannot establish paternity. Pregnancy dating comes from menstrual history and, most reliably, an ultrasound read by a clinician.
         </p>
         <p>
           For where a pregnancy stands now, see the <Link href="/pregnancy-weeks-calculator" className="underline">pregnancy weeks calculator</Link>, which shows weeks pregnant, trimester and due date from the last period.
