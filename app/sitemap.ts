@@ -35,6 +35,9 @@ const calculators = [
   'date-calculator',
   'day-of-year-calculator',
   'leap-year-calculator',
+  'conception-calculator',
+  'golden-birthday-calculator',
+  'planet-age-calculator',
 ];
 const blogPosts = [
   'birth-month-personality',
