@@ -17,6 +17,7 @@ export const TOOLS = [
   { href: '/days-until-i-turn', label: 'Days Until I Turn', note: 'Countdown to any birthday age, like 18 or 65' },
   { href: '/business-days-calculator', label: 'Business Days', note: 'Working days between dates, skipping US, CA or UK holidays' },
   { href: '/retirement-countdown-calculator', label: 'Retirement Countdown', note: 'Days, working days and pay periods until you retire' },
+  { href: '/chinese-zodiac-sign-calculator', label: 'Chinese Zodiac', note: 'Your animal and element, with exact Lunar New Year boundaries' },
   { href: '/zodiac-sign-calculator', label: 'Zodiac Sign', note: 'Your sign from your birth date, with all 12 date ranges' },
   { href: '/billion-seconds-old', label: 'Billion Seconds', note: 'Your billionth second and who reaches it today' },
   { href: '/age-difference-calculator', label: 'Age Difference', note: 'The gap between two birth dates' },
