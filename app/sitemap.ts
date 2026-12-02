@@ -32,6 +32,9 @@ const calculators = [
   'birthstone-calculator',
   'days-since-calculator',
   'week-of-year-calculator',
+  'date-calculator',
+  'day-of-year-calculator',
+  'leap-year-calculator',
 ];
 const blogPosts = [
   'birth-month-personality',
