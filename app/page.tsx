@@ -111,6 +111,7 @@ export default function Home() {
         </p>
         <div className="grid grid-cols-2 sm:grid-cols-3 gap-px border border-[var(--border)]" style={{ background: 'var(--border)' }}>
           {[
+            { href: '/half-birthday-calculator', label: 'Half Birthday' },
             { href: '/days-old-calculator', label: 'Days Old' },
             { href: '/hours-old-calculator', label: 'Hours Old' },
             { href: '/minutes-old-calculator', label: 'Minutes Old' },
