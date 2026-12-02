@@ -76,7 +76,7 @@ export default function DaysSinceTool() {
         {result && result.r && result.r.kind !== 'today' && (
           <div>
             <p className="font-display text-[var(--text)] text-4xl sm:text-5xl mb-2">
-              {result.r.days.toLocaleString()} {plural(result.r.days, 'day')}
+              {plural(result.r.days, 'day')}
             </p>
             <p className="text-[var(--muted)] text-sm mb-6">
               {result.r.kind === 'past' ? `since ${fmt(result.r.d)}` : `until ${fmt(result.r.d)}`}
@@ -84,7 +84,7 @@ export default function DaysSinceTool() {
             <dl>
               <Row
                 label={result.r.kind === 'past' ? 'Time since that date' : 'Time until that date'}
-                value={`${result.r.weeks.toLocaleString()} ${plural(result.r.weeks, 'week')}, ${result.r.remDays} ${plural(result.r.remDays, 'day')}`}
+                value={`${plural(result.r.weeks, 'week')}, ${plural(result.r.remDays, 'day')}`}
               />
               {result.r.kind === 'past' && result.r.ymd && (
                 <Row

@@ -78,7 +78,7 @@ export default function WeekOfYearTool() {
               <Row label="Weeks in this ISO year" value={String(result.r.total)} />
               <Row
                 label="Weeks left after this one"
-                value={`${result.r.total - result.r.week} ${plural(result.r.total - result.r.week, 'week')}`}
+                value={plural(result.r.total - result.r.week, 'week')}
               />
               <Row label="This date falls on a" value={result.r.dayName} />
             </dl>
