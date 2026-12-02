@@ -3,13 +3,13 @@ import RelatedTools from '../components/RelatedTools';
 import AgeCalculator from '../components/AgeCalculator';
 
 export const metadata: Metadata = {
-  title: 'How Many Days Old Am I? Days Alive Count',
+  title: 'How Many Days Have I Been Alive? Days Old Calculator',
   description:
-    'How many days have you been alive? Enter your birth date for your exact day count today, plus a table of days by age (18, 30, 50) and your 10,000th day.',
+    'Calculate how many days you have been alive. Enter your birth date for your exact day count today, plus a table of days by age (18, 30, 50) and your 10,000th day.',
   alternates: { canonical: '/days-old-calculator' },
   openGraph: {
-    title: 'How Many Days Old Am I? Days Alive Count',
-    description: 'How many days have you been alive? Your exact day count today, and days by age.',
+    title: 'How Many Days Have I Been Alive? Days Old Calculator',
+    description: 'Calculate how many days you have been alive. Your exact day count today, and days by age.',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
   },
 };
