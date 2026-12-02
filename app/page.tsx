@@ -116,6 +116,7 @@ export default function Home() {
             { href: '/minutes-old-calculator', label: 'Minutes Old' },
             { href: '/months-old-calculator', label: 'Age in Months' },
             { href: '/seconds-old-calculator', label: 'Seconds Old' },
+            { href: '/korean-age-calculator', label: 'Korean Age' },
             { href: '/weeks-old-calculator', label: 'Weeks Old' },
             { href: '/zodiac-sign-calculator', label: 'Zodiac Sign' },
             { href: '/chinese-zodiac-sign-calculator', label: 'Chinese Zodiac' },
