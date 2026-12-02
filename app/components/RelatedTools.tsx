@@ -6,6 +6,7 @@ export const TOOLS = [
   { href: '/months-old-calculator', label: 'Age in Months', note: 'Your age in whole months, today or on any date' },
   { href: '/weeks-old-calculator', label: 'Weeks Old', note: 'Your life in weeks, and the 4,000-week view' },
   { href: '/hours-old-calculator', label: 'Hours Old', note: 'Hours lived and how they are spent' },
+  { href: '/dog-years-calculator', label: 'Dog Years', note: 'Your dog’s age in human years, adjusted for size' },
   { href: '/minutes-old-calculator', label: 'Minutes Old', note: 'Your age in minutes and the minute milestones' },
   { href: '/seconds-old-calculator', label: 'Seconds Old', note: 'Seconds alive and your billionth second' },
   { href: '/heartbeats-since-birth', label: 'Heartbeats', note: 'Estimated heartbeats since birth' },

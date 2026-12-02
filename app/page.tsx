@@ -113,6 +113,7 @@ export default function Home() {
           {[
             { href: '/days-old-calculator', label: 'Days Old' },
             { href: '/hours-old-calculator', label: 'Hours Old' },
+            { href: '/dog-years-calculator', label: 'Dog Years' },
             { href: '/minutes-old-calculator', label: 'Minutes Old' },
             { href: '/months-old-calculator', label: 'Age in Months' },
             { href: '/seconds-old-calculator', label: 'Seconds Old' },

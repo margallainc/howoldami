@@ -3,7 +3,7 @@ import type { MetadataRoute } from 'next';
 const BASE = 'https://secondsalive.com';
 
 // Indexable pages only. /sleep is noindex and /age-in-days redirects, so both are excluded.
-const calculators = ['days-old-calculator', 'hours-old-calculator', 'seconds-old-calculator', 'weeks-old-calculator', 'heartbeats-since-birth', 'what-day-was-i-born', 'next-birthday-countdown', 'life-expectancy-calculator', 'age-difference-calculator', 'days-between-dates', 'age-milestone-calculator', 'age-on-date-calculator', 'days-until-i-turn', 'business-days-calculator', 'retirement-countdown-calculator', 'billion-seconds-old', 'minutes-old-calculator', 'months-old-calculator', 'zodiac-sign-calculator', 'chinese-zodiac-sign-calculator'];
+const calculators = ['days-old-calculator', 'hours-old-calculator', 'seconds-old-calculator', 'weeks-old-calculator', 'heartbeats-since-birth', 'what-day-was-i-born', 'next-birthday-countdown', 'life-expectancy-calculator', 'age-difference-calculator', 'days-between-dates', 'age-milestone-calculator', 'age-on-date-calculator', 'days-until-i-turn', 'business-days-calculator', 'retirement-countdown-calculator', 'billion-seconds-old', 'minutes-old-calculator', 'dog-years-calculator', 'months-old-calculator', 'zodiac-sign-calculator', 'chinese-zodiac-sign-calculator'];
 const blogPosts = ['birth-month-personality', 'birthday-facts-and-statistics', 'dog-years-to-human-years', 'heartbeats-in-a-lifetime', 'how-many-weeks-pregnant-am-i', 'how-to-calculate-your-exact-age', 'life-expectancy-by-country', 'milestone-birthdays', 'what-generation-am-i', 'zodiac-sign-by-birthday'];
 const info = ['tools', 'embed', 'about', 'contact', 'privacy-policy', 'terms-of-service'];
 
