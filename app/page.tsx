@@ -118,6 +118,7 @@ export default function Home() {
             { href: '/seconds-old-calculator', label: 'Seconds Old' },
             { href: '/weeks-old-calculator', label: 'Weeks Old' },
             { href: '/zodiac-sign-calculator', label: 'Zodiac Sign' },
+            { href: '/generation-calculator', label: 'Generation' },
             { href: '/chinese-zodiac-sign-calculator', label: 'Chinese Zodiac' },
             { href: '/heartbeats-since-birth', label: 'Heartbeats' },
             { href: '/life-expectancy-calculator', label: 'Life Expectancy' },
