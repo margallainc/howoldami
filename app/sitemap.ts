@@ -29,6 +29,9 @@ const calculators = [
   'pregnancy-weeks-calculator',
   'half-birthday-calculator',
   'korean-age-calculator',
+  'birthstone-calculator',
+  'days-since-calculator',
+  'week-of-year-calculator',
 ];
 const blogPosts = [
   'birth-month-personality',
