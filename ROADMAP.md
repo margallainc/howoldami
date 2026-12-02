@@ -9,8 +9,8 @@ Baseline (Search Console, 3 months to 29 Nov 2026): 161 clicks, 29.7K impression
 | Priority | Item | Status |
 |---|---|---|
 | 1 | Seconds, days, minutes, months calculators with query-matched titles | Done (#16, #19, #20) |
-| 2 | Zodiac sign calculator (blog post already gets 1.9K impressions on "birthday zodiac" queries) | PR #27 open |
-| 3 | Hours and weeks title/description pass | PR #28 open |
+| 2 | Zodiac sign calculator (blog post already gets 1.9K impressions on "birthday zodiac" queries) | Done (#27, live) |
+| 3 | Hours and weeks title/description pass | Done (#28, live) |
 | 4 | Next "how many X old am I" variants, ranked by Search Console demand (candidates: age in years/week of year, Chinese zodiac year, age in dog years, generation/birth-year lookup) | Research, not started |
 | 5 | Re-check titles against new Search Console data every two weeks | Ongoing (daily check wake) |
 
@@ -37,7 +37,7 @@ Ads stay off until AdSense approves the site. No AdSense account changes without
 | 2 | Original-content and thin-page review before applying (tools hub explainer, longer FAQs) | Done (#26, #22) |
 | 3 | ads.txt cleanup | Done (#25) |
 | 4 | Ad master switch and placement plan; blog in-content slot (both off until enabled) | Done (#23, #24) |
-| 5 | Apply to AdSense (owner action) | Waiting on owner |
+| 5 | AdSense application | Review pending (owner reactivated it Nov 30 and confirmed it is in review); decision not independently checked |
 | 6 | Certified consent platform for EEA/UK/CH ad serving after approval | Open: the current bar is custom, not Google-certified |
 
 ## Workstream 4: Content and backlinks
