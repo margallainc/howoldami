@@ -121,6 +121,7 @@ export default function Home() {
             { href: '/chinese-zodiac-sign-calculator', label: 'Chinese Zodiac' },
             { href: '/heartbeats-since-birth', label: 'Heartbeats' },
             { href: '/life-expectancy-calculator', label: 'Life Expectancy' },
+            { href: '/pregnancy-weeks-calculator', label: 'Pregnancy Weeks' },
             { href: '/next-birthday-countdown', label: 'Birthday Countdown' },
             { href: '/what-day-was-i-born', label: 'What Day Was I Born?' },
             { href: '/age-difference-calculator', label: 'Age Difference' },

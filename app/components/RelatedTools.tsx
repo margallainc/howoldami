@@ -19,6 +19,7 @@ export const TOOLS = [
   { href: '/retirement-countdown-calculator', label: 'Retirement Countdown', note: 'Days, working days and pay periods until you retire' },
   { href: '/chinese-zodiac-sign-calculator', label: 'Chinese Zodiac', note: 'Your animal and element, with exact Lunar New Year boundaries' },
   { href: '/zodiac-sign-calculator', label: 'Zodiac Sign', note: 'Your sign from your birth date, with all 12 date ranges' },
+  { href: '/pregnancy-weeks-calculator', label: 'Pregnancy Weeks', note: 'Weeks pregnant, trimester and due date from your last period' },
   { href: '/billion-seconds-old', label: 'Billion Seconds', note: 'Your billionth second and who reaches it today' },
   { href: '/age-difference-calculator', label: 'Age Difference', note: 'The gap between two birth dates' },
   { href: '/days-between-dates', label: 'Days Between Dates', note: 'Count days and weekdays between two dates' },
