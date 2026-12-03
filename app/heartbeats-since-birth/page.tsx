@@ -24,7 +24,7 @@ const faqSchema = {
       name: 'How many times does the heart beat in a lifetime?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'The average human heart beats roughly 2.7 billion times over a lifetime, based on 70 beats per minute over 73 years (70 × 60 × 24 × 365.25 × 73). Resting heart rate varies significantly — athletes with resting rates of 40 bpm accumulate fewer beats in the same time, while people with higher resting rates accumulate more. Large observational studies link a lower resting heart rate with lower cardiovascular risk, but that shows association, not cause.',
+        text: 'At a constant 70 beats per minute over 73 years the arithmetic gives about 2.7 billion beats (70 × 60 × 24 × 365.25 × 73). That is a calculation from an assumed rate, not a measured human average. Resting heart rate varies: people with lower resting rates accumulate fewer beats in the same time, and people with higher resting rates accumulate more. A 2017 meta-analysis of cohort studies found a higher resting heart rate associated with higher cardiovascular disease and all-cause mortality risk, which shows association, not cause.',
       },
     },
     {
@@ -32,7 +32,7 @@ const faqSchema = {
       name: 'What is a normal resting heart rate?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'For adults, a normal resting heart rate is between 60 and 100 beats per minute (bpm). Athletes and highly fit individuals often have resting rates between 40 and 60 bpm. Rates consistently above 100 bpm at rest (tachycardia) or below 40 bpm (bradycardia, in non-athletes) warrant medical evaluation.',
+        text: 'For adults, a normal resting heart rate is between 60 and 100 beats per minute (bpm). MedlinePlus lists 40 to 60 bpm for well-trained athletes. A resting rate above 100 bpm (tachycardia) or below 60 bpm (bradycardia) is not always a problem, but the American Heart Association says it can signal one, so ask a doctor about a rate that stays outside the normal range or comes with symptoms.',
       },
     },
     {
@@ -40,7 +40,7 @@ const faqSchema = {
       name: 'Does a lower resting heart rate mean a longer life?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Large observational studies have found that a higher resting heart rate is associated with higher cardiovascular risk. A low resting heart rate from regular aerobic exercise is common in fit people. A low rate together with dizziness, fainting or fatigue can be a medical concern and is worth discussing with a doctor.',
+        text: 'A 2017 meta-analysis of cohort studies found a higher resting heart rate associated with higher cardiovascular risk and all-cause mortality. These are associations, not proof of cause, and they say nothing certain about one person. A low resting rate is common in athletes, but a low rate together with dizziness, fainting or fatigue is worth discussing with a doctor.',
       },
     },
     {
@@ -48,20 +48,21 @@ const faqSchema = {
       name: 'Which animal has the most heartbeats per minute?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'The Etruscan pygmy shrew, the world\'s smallest mammal by mass, has one of the highest heart rates of any mammal, up to roughly 1,500 beats per minute. Hummingbirds reach around 1,260 bpm in flight. At the other extreme, a 2019 study found a blue whale\'s heart can slow to about 2 beats per minute during deep dives.',
+        text: 'The Etruscan pygmy shrew, the world\'s smallest mammal by mass, has one of the highest heart rates of any mammal, up to 1,511 beats per minute (Jürgens et al., 1996). The US National Park Service cites 1,260 bpm measured in a blue-throated hummingbird. At the other extreme, a 2019 PNAS study recorded a blue whale heart rate as low as 2 beats per minute during dives.',
       },
     },
   ],
 };
 
 const heartRateByAge = [
-  { age: 'Newborn (0–1 mo)', bpm: '120–160', note: 'Highest resting rate of any life stage' },
-  { age: 'Infant (1–12 mo)', bpm: '80–140', note: 'Gradual slowing begins' },
-  { age: 'Child (1–10 yrs)', bpm: '70–120', note: 'Active play keeps rates elevated' },
-  { age: 'Adolescent (10–17)', bpm: '60–100', note: 'Approaching adult baseline' },
-  { age: 'Adult (18–64)', bpm: '60–100', note: 'Normal adult range' },
-  { age: 'Trained athlete', bpm: '40–60', note: 'Cardiac efficiency from endurance training' },
-  { age: 'Older adult (65+)', bpm: '60–100', note: 'Range unchanged; fitness more important' },
+  { age: 'Newborn (0–1 mo)', bpm: '70–190', note: 'Widest range of any age group' },
+  { age: 'Infant (1–11 mo)', bpm: '80–160', note: 'Faster than adults' },
+  { age: 'Child (1–2 yrs)', bpm: '80–130', note: 'Rates fall with age' },
+  { age: 'Child (3–4 yrs)', bpm: '80–120', note: 'Rates fall with age' },
+  { age: 'Child (5–6 yrs)', bpm: '75–115', note: 'Rates fall with age' },
+  { age: 'Child (7–9 yrs)', bpm: '70–110', note: 'Rates fall with age' },
+  { age: 'Age 10 and older, adults and seniors', bpm: '60–100', note: 'Normal resting range' },
+  { age: 'Well-trained athlete', bpm: '40–60', note: 'Lower rates are common in athletes' },
 ];
 
 export default function HeartbeatsSinceBirth() {
@@ -81,10 +82,10 @@ export default function HeartbeatsSinceBirth() {
           How Many Heartbeats Have I Had?
         </h1>
         <p className="text-[var(--muted)] text-base sm:text-lg max-w-2xl leading-relaxed mb-4">
-          Your heart has been beating since before you were born — approximately 22 days after conception, the primitive cardiovascular system begins its first contractions. By birth, it has already beaten millions of times. By the time you reach your third decade, it has pumped over a billion times. It has never paused, never rested, never asked permission.
+          Your heart has been beating since before you were born — about 22 days after fertilization, according to a standard embryology timeline, the heart begins to beat. By the time you reach your third decade, at an assumed 70 beats per minute, it has beaten over a billion times.
         </p>
         <p className="text-[var(--muted)] text-base max-w-2xl leading-relaxed">
-          The counter below estimates your total heartbeats at an average resting rate of 70 beats per minute — the commonly cited midpoint for healthy adults. Enter your birthdate to see the number counting live.
+          The counter below estimates your total heartbeats at an average resting rate of 70 beats per minute — an assumed figure inside the 60 to 100 bpm normal resting range for adults. Enter your birthdate to see the number counting live.
         </p>
       </section>
 
@@ -118,18 +119,14 @@ export default function HeartbeatsSinceBirth() {
       <section className="mt-16 max-w-2xl space-y-6 text-[var(--muted)] leading-relaxed">
         <h2 className="font-display text-[var(--text)] text-2xl">The Heart Rate–Longevity Connection</h2>
         <p>
-          A compelling body of research links resting heart rate to lifespan. Several large observational studies have found that people with higher resting heart rates tend to have higher cardiovascular mortality over follow-up periods of many years. These studies show association, not cause, and they cannot predict how long any one person will live.
+          A 2017 systematic review and meta-analysis (Aune et al.) found that a higher resting heart rate was associated with higher risk of cardiovascular disease and all-cause mortality, though the authors note the evidence is not fully consistent. These studies show association, not cause, and they cannot predict how long any one person will live.
+        </p>
+                <h2 className="font-display text-[var(--text)] text-2xl pt-4">The Heart Rate Budget — Animal Comparisons</h2>
+        <p>
+          Levine (1997) reported an inverse relationship between resting heart rate and life expectancy among mammals, and that heartbeats per lifetime are, within an order of magnitude, remarkably constant across species. It is a rough pattern, not a law, and it does not show that a person has a fixed number of beats to spend.
         </p>
         <p>
-          Endurance athletes demonstrate the most striking examples of cardiac adaptation. Elite endurance athletes have been reported with resting rates in the 30s, and well-trained runners commonly measure 40–55 bpm. This lower rate reflects a larger, more efficient heart that pushes more blood with each stroke — a physiological condition called cardiac hypertrophy (the athletic variety). Each beat does more work, and the heart needs fewer of them.
-        </p>
-
-        <h2 className="font-display text-[var(--text)] text-2xl pt-4">The Heart Rate Budget — Animal Comparisons</h2>
-        <p>
-          There is a long-standing biological observation that mammals appear to have a roughly fixed &ldquo;heartbeat budget&rdquo; — on the order of one billion heartbeats over a lifetime, within a factor of two or so for many species. A mouse&apos;s heart beats 500–600 times per minute; it lives 2–3 years. An elephant&apos;s heart beats about 25–30 times per minute; it lives 60–70 years. The product of heart rate × lifespan comes out in a similar range across many species, though it is a rough pattern, not a law.
-        </p>
-        <p>
-          Humans are one of the notable exceptions to this pattern. Our heart rate is moderate (60–100 bpm) but our lifespan vastly exceeds what the simple formula would predict — which scientists generally attribute to factors such as medicine, nutrition and sanitation, though the reasons are debated.
+          Humans live longer than this pattern would predict, and this page does not claim to know why.
         </p>
       </section>
 
@@ -149,6 +146,17 @@ export default function HeartbeatsSinceBirth() {
           </table>
         </div>
         <p>Each 10 bpm of difference in your average rate moves the total by about 162 million beats at this age. Resting rate is also lower during sleep and higher during exercise, illness and stress, so a single average hides a lot. Children have faster resting rates than adults, which means the 70 bpm assumption slightly undercounts the early years and slightly overcounts the later ones for many people.</p>
+        <h2 className="font-display text-[var(--text)] text-xl pt-4">Sources</h2>
+        <ul className="list-disc pl-5 space-y-1 text-sm">
+          <li><a className="underline" href="https://medlineplus.gov/ency/article/003399.htm" target="_blank" rel="noopener noreferrer">MedlinePlus (NIH): Pulse, resting heart rate by age and for athletes</a></li>
+          <li><a className="underline" href="https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse" target="_blank" rel="noopener noreferrer">American Heart Association: All About Heart Rate</a></li>
+          <li><a className="underline" href="https://www.vhlab.umn.edu/atlas/congenital-defects-tutorial/normal-cardiac-development/development-timeline-of-human-heart-embryology.shtml" target="_blank" rel="noopener noreferrer">University of Minnesota: Development timeline of human heart embryology</a></li>
+          <li><a className="underline" href="https://pubmed.ncbi.nlm.nih.gov/28552551/" target="_blank" rel="noopener noreferrer">Aune et al. (2017): Resting heart rate and the risk of cardiovascular disease, total cancer and all-cause mortality</a></li>
+          <li><a className="underline" href="https://pubmed.ncbi.nlm.nih.gov/9316546/" target="_blank" rel="noopener noreferrer">Levine (1997), J Am Coll Cardiol: Rest heart rate and life expectancy</a></li>
+          <li><a className="underline" href="https://pubmed.ncbi.nlm.nih.gov/9110952/" target="_blank" rel="noopener noreferrer">Jürgens et al. (1996): Heart and respiratory rates in the Etruscan shrew</a></li>
+          <li><a className="underline" href="https://www.pnas.org/doi/full/10.1073/pnas.1914273116" target="_blank" rel="noopener noreferrer">Goldbogen et al. (2019), PNAS: blue whale heart rate recorded with an ECG tag</a></li>
+          <li><a className="underline" href="https://npshistory.com/publications/cham/brochures/hummingbirds.pdf" target="_blank" rel="noopener noreferrer">National Park Service: Hummingbirds brochure</a></li>
+        </ul>
         <p>None of this is medical advice. Use this page for curiosity, not to judge your health. If you are worried about your heart rate, talk to a doctor.</p>
       </section>
 

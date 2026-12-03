@@ -84,6 +84,10 @@ export const POSTS: Record<string, PostMeta> = {
     refs: [
       { label: 'American Heart Association: All About Heart Rate', url: 'https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse' },
       { label: 'Mayo Clinic: Heart rate, what\u2019s normal?', url: 'https://www.mayoclinic.org/healthy-lifestyle/fitness/expert-answers/heart-rate/faq-20057979' },
+      { label: 'MedlinePlus (NIH): Pulse, resting heart rate by age and for athletes', url: 'https://medlineplus.gov/ency/article/003399.htm' },
+      { label: 'Aune et al. (2017): Resting heart rate and the risk of cardiovascular disease, total cancer and all-cause mortality', url: 'https://pubmed.ncbi.nlm.nih.gov/28552551/' },
+      { label: 'Levine (1997), J Am Coll Cardiol: Rest heart rate and life expectancy', url: 'https://pubmed.ncbi.nlm.nih.gov/9316546/' },
+      { label: 'University of Minnesota: Development timeline of human heart embryology', url: 'https://www.vhlab.umn.edu/atlas/congenital-defects-tutorial/normal-cardiac-development/development-timeline-of-human-heart-embryology.shtml' },
     ],
     related: ['life-expectancy-by-country', 'milestone-birthdays', 'how-to-calculate-your-exact-age'],
     tool: { href: '/heartbeats-since-birth', label: 'Heartbeats Calculator' },

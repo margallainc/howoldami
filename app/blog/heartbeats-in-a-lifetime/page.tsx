@@ -16,10 +16,10 @@ export const metadata: Metadata = {
 
 const heartRateTable = [
   { category: 'Well-trained athlete', bpm: '40 – 60', dailyBeats: '57,600 – 86,400', lifetime: '1.6B – 2.5B' },
-  { category: 'Healthy adult (average)', bpm: '60 – 100', dailyBeats: '86,400 – 144,000', lifetime: '2.5B – 4.1B' },
+  { category: 'Adult (normal range)', bpm: '60 – 100', dailyBeats: '86,400 – 144,000', lifetime: '2.5B – 4.1B' },
   { category: 'Sedentary adult', bpm: '80 – 100', dailyBeats: '115,200 – 144,000', lifetime: '3.3B – 4.1B' },
-  { category: 'Newborn infant', bpm: '120 – 160', dailyBeats: '172,800 – 230,400', lifetime: 'n/a' },
-  { category: 'Child (6–12 years)', bpm: '70 – 110', dailyBeats: '100,800 – 158,400', lifetime: 'n/a' },
+  { category: 'Newborn (0 to 1 month)', bpm: '70 – 190', dailyBeats: '100,800 – 273,600', lifetime: 'n/a' },
+  { category: 'Child (7 to 9 years)', bpm: '70 – 110', dailyBeats: '100,800 – 158,400', lifetime: 'n/a' },
 ];
 
 export default function HeartbeatsInALifetime() {
@@ -173,54 +173,38 @@ export default function HeartbeatsInALifetime() {
           Do Animals Have a &quot;Heartbeat Budget&quot;?
         </h2>
         <p>
-          One of the most fascinating observations in biology is the consistency of lifetime heartbeats across mammalian species. A mouse lives about 2&ndash;3 years with a heart rate of 500&ndash;600 bpm. An elephant lives 60&ndash;70 years with a heart rate of 25&ndash;35 bpm. Their lifetime totals land in the same broad range, roughly 0.5 to 1.3 billion heartbeats each, even though one lives about 25 times longer.
+          One of the most fascinating observations in biology is the consistency of lifetime heartbeats across mammalian species. Across mammals, a faster heart rate goes with a shorter life: Levine (1997) found an inverse relationship between resting heart rate and life expectancy, and that the product, heartbeats per lifetime, is &ldquo;within an order of magnitude&rdquo; remarkably constant across species.
         </p>
         <p>
-          This observation led to the popular idea of a &quot;lifetime heartbeat budget&quot; &mdash; that each animal gets a fixed number of beats, and the faster you use them, the sooner you die. While this is a compelling pattern, it is an observation rather than a mechanism. Humans are a notable exception: at roughly 2.5 billion beats or more, we live far longer than the pattern would predict, and researchers do not agree on why.
+          This observation led to the popular idea of a &quot;lifetime heartbeat budget&quot; &mdash; that each animal gets a fixed number of beats, and the faster you use them, the sooner you die. While this is a compelling pattern, it is an observation rather than a mechanism. Humans live longer than the pattern would predict, with a lifetime total well above the roughly one billion often quoted for other mammals.
         </p>
 
         <h2 className="text-2xl font-bold text-slate-900 dark:text-white mt-10">
           What Your Resting Heart Rate Tells You
         </h2>
         <p>
-          Resting heart rate is one of the simplest and most accessible indicators of cardiovascular health. A lower resting heart rate generally indicates:
+          Resting heart rate is one of the simplest and most accessible indicators of cardiovascular health. A lower resting rate is common in well-trained athletes (AHA). In a 2017 meta-analysis of cohort studies (Aune et al.), a higher resting heart rate was associated with higher risks of cardiovascular disease and all-cause mortality, though the evidence is not fully consistent:
         </p>
         <ul className="space-y-3 my-4">
-          <li className="flex gap-3">
-            <span className="mt-1.5 w-2 h-2 rounded-full bg-emerald-400 flex-shrink-0"></span>
-            <div><strong className="text-slate-900 dark:text-white">Greater cardiac efficiency.</strong> A well-trained heart pumps more blood per beat, so it needs fewer beats per minute to circulate the same volume.</div>
-          </li>
-          <li className="flex gap-3">
-            <span className="mt-1.5 w-2 h-2 rounded-full bg-emerald-400 flex-shrink-0"></span>
-            <div><strong className="text-slate-900 dark:text-white">Better autonomic nervous system balance.</strong> A lower resting rate reflects stronger parasympathetic (rest-and-digest) tone and lower chronic stress response.</div>
-          </li>
+          
+          
           <li className="flex gap-3">
             <span className="mt-1.5 w-2 h-2 rounded-full bg-emerald-400 flex-shrink-0"></span>
             <div><strong className="text-slate-900 dark:text-white">Reduced cardiovascular risk.</strong> Large observational studies link a higher resting heart rate with a higher risk of cardiovascular disease and early death. This shows association, not that heart rate itself is the cause.</div>
           </li>
         </ul>
         <p>
-          The American Heart Association considers a resting heart rate between 60 and 100 bpm normal for adults. Well-trained endurance athletes often have resting rates of 40–55 bpm. A resting rate that stays above 100 bpm, or any unusual symptom such as dizziness or chest pain, is worth discussing with a doctor.
+          The American Heart Association considers a resting heart rate between 60 and 100 bpm normal for adults. MedlinePlus lists 40 to 60 bpm for well-trained athletes. A resting rate that stays above 100 bpm, or any unusual symptom such as dizziness or chest pain, is worth discussing with a doctor.
         </p>
 
         <h2 className="text-2xl font-bold text-slate-900 dark:text-white mt-10">
           How Exercise Affects Your Lifetime Beat Count
         </h2>
         <p>
-          Here is the interesting paradox: regular aerobic exercise raises your heart rate during the workout — potentially adding millions of beats in the short term — but lowers your resting heart rate over time, saving far more beats in the long run.
+          Exercise raises your heart rate while you do it, and a lower resting rate is common in well-trained athletes (AHA, MedlinePlus).
         </p>
         <p>
-          Someone who exercises regularly and lowers their resting rate from 75 to 60 bpm saves about 21,600 beats per day, or roughly 7.9 million beats per year. Over 30 years of consistent exercise, that is a saving of approximately 236 million beats — nearly a 10% reduction in lifetime total. More importantly, the cardiovascular benefits of that exercise extend lifespan, meaning the heart actually ends up beating more total times — but with much less strain per beat.
-        </p>
-
-        <h2 className="text-2xl font-bold text-slate-900 dark:text-white mt-10">
-          Heart Rate Variability: The Metric That Matters More
-        </h2>
-        <p>
-          Beyond resting heart rate, cardiologists increasingly focus on heart rate variability (HRV) — the variation in time between consecutive heartbeats. A healthy heart does not beat with mechanical regularity; it fluctuates slightly with each breath and in response to dozens of other signals. Higher HRV indicates a more adaptable, resilient cardiovascular system. Lower HRV is associated with stress, overtraining, poor recovery, and increased risk of cardiac events.
-        </p>
-        <p>
-          Many consumer smartwatches and fitness bands now report an HRV estimate, often measured during sleep. These readings are useful for tracking your own trends, but they are not clinical measurements and should not be used to diagnose anything.
+          As arithmetic only: lowering a resting rate from 75 to 60 bpm is 15 fewer beats a minute, or 21,600 a day and about 7.9 million a year. This is a calculation, not a health claim; this page does not state that exercise changes how long you live.
         </p>
 
         <h2 className="text-2xl font-bold text-slate-900 dark:text-white mt-10">
@@ -232,7 +216,7 @@ export default function HeartbeatsInALifetime() {
             { q: 'How many times does the human heart beat in a lifetime?', a: 'Approximately 2.5 billion times over a 70-year lifespan at an average resting rate of 70 bpm. Over a 78-year lifespan the same rate gives about 2.9 billion. Real totals vary from person to person.' },
             { q: 'How many heartbeats per day does a human have?', a: 'At 70 bpm average, approximately 100,800 beats per day. This rises during exercise, fever, and stress, and falls during deep sleep.' },
             { q: 'How many heartbeats per minute is normal?', a: 'The American Heart Association defines a normal resting heart rate as 60–100 bpm for adults. Well-trained athletes typically range from 40–60 bpm.' },
-            { q: 'Does a slower heart rate mean you live longer?', a: 'A lower resting rate from fitness is associated with better health outcomes, but there is no simple "beat budget" that determines lifespan. Exercise-induced bradycardia is beneficial; pathological bradycardia is not.' },
+            { q: 'Does a slower heart rate mean you live longer?', a: 'A lower resting rate from fitness is associated with better health outcomes, but there is no simple "beat budget" that determines lifespan. A low resting rate is common in athletes, but a slow rate can also come from a medical problem or medication (AHA), so ask a doctor about your own rate.' },
             { q: 'How many heartbeats since birth have I had?', a: 'Use our heartbeats-since-birth calculator for a real-time estimate based on your exact age and an average resting rate of 70 bpm.' },
           ].map((faq) => (
             <div key={faq.q} className="border border-slate-200 dark:border-slate-700 rounded-xl p-5">
