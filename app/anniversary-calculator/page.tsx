@@ -87,6 +87,15 @@ export default function Page() {
         </div>
       </section>
 
+      <section className="mt-16 max-w-2xl text-sm text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-xl mb-3">Sources</h2>
+        <p className="mb-3">The traditional gift list shown is the widely used US traditional list, matched here year by year against Hallmark&apos;s official list and Encyclopaedia Britannica&apos;s table of traditional and modern gifts. Lists vary between sources, and a separate modern list exists.</p>
+        <ul className="list-disc pl-5 space-y-1">
+          <li><a className="underline" href="https://ideas.hallmark.com/articles/anniversary-ideas/anniversary-gifts-by-year/" target="_blank" rel="noopener noreferrer">Hallmark: Anniversary gifts by year (official Hallmark list)</a></li>
+          <li><a className="underline" href="https://kids.britannica.com/students/article/marriage/275700" target="_blank" rel="noopener noreferrer">Encyclopaedia Britannica: Marriage - wedding anniversaries table (traditional and modern gifts, including 75th: diamond)</a></li>
+        </ul>
+      </section>
+
       <RelatedTools current="/anniversary-calculator" />
     </>
   );

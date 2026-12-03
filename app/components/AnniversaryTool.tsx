@@ -15,7 +15,7 @@ function Row({ label, value }: { label: string; value: string }) {
   );
 }
 
-// Traditional US anniversary gifts, as published by sources like Hallmark and The Knot.
+// Traditional US anniversary gifts, verified against Hallmark's official list and Britannica.
 const TRADITIONAL: [number, string][] = [
   [1, 'Paper'], [5, 'Wood'], [10, 'Tin or aluminum'], [15, 'Crystal'], [20, 'China'],
   [25, 'Silver'], [30, 'Pearl'], [35, 'Coral'], [40, 'Ruby'], [45, 'Sapphire'],
