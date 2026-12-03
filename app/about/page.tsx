@@ -94,7 +94,8 @@ export default function AboutPage() {
         <p>
           Sleep statistics assume an average of 8 hours of sleep per night. The number of nights
           slept equals the number of full days you have lived. While actual sleep patterns vary
-          significantly, 8 hours is the standard recommendation for adults.
+          significantly, 8 hours sits inside the CDC's adult recommendation of 7 or more hours
+          per night.
         </p>
 
         <h3 className="text-lg font-semibold text-slate-900 dark:text-white">
