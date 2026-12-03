@@ -233,6 +233,14 @@ export default function MilestoneBirthdays() {
           The pattern has been reported by several research teams using data from dozens of countries, though not every study finds it and the size of the dip is modest. The cause is debated. It is an average across large groups, so it does not tell you how any one person will feel.
         </p>
 
+        <p>
+          Not every milestone is a round number. A golden birthday is the year your age matches the day of the month you were born, such as turning 25 on the 25th. The{' '}
+          <Link href="/golden-birthday-calculator" className="text-indigo-600 dark:text-indigo-400 font-medium hover:underline">
+            golden birthday calculator
+          </Link>{' '}
+          works out when yours falls, or whether it has already passed.
+        </p>
+
         <h2 className="text-2xl font-bold text-slate-900 dark:text-white mt-10">
           Frequently Asked Questions
         </h2>
