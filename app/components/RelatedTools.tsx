@@ -31,6 +31,7 @@ export const TOOLS = [
   { href: '/golden-birthday-calculator', label: 'Golden Birthday', note: 'The year your age matches your birth date' },
   { href: '/planet-age-calculator', label: 'Planet Age', note: 'Your age in the years of every planet' },
   { href: '/sleep', label: 'Sleep Cycle', note: 'Bedtime and wake-up times that fit whole sleep cycles' },
+  { href: '/christmas-countdown', label: 'Christmas Countdown', note: 'Live days, hours and seconds until December 25' },
   { href: '/generation-calculator', label: 'Generation', note: 'Boomer to Gen Beta: which generation you belong to' },
   { href: '/chinese-zodiac-sign-calculator', label: 'Chinese Zodiac', note: 'Your animal and element, with exact Lunar New Year boundaries' },
   { href: '/zodiac-sign-calculator', label: 'Zodiac Sign', note: 'Your sign from your birth date, with all 12 date ranges' },

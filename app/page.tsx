@@ -131,6 +131,7 @@ export default function Home() {
             { href: '/conception-calculator', label: 'Conception Date' },
             { href: '/golden-birthday-calculator', label: 'Golden Birthday' },
             { href: '/planet-age-calculator', label: 'Planet Age' },
+            { href: '/christmas-countdown', label: 'Christmas Countdown' },
             { href: '/generation-calculator', label: 'Generation' },
             { href: '/chinese-zodiac-sign-calculator', label: 'Chinese Zodiac' },
             { href: '/heartbeats-since-birth', label: 'Heartbeats' },
