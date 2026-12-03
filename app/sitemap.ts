@@ -2,7 +2,7 @@ import type { MetadataRoute } from 'next';
 
 const BASE = 'https://secondsalive.com';
 
-// Indexable pages only. /sleep is noindex and /age-in-days redirects, so both are excluded.
+// Indexable pages only. /age-in-days redirects, so it is excluded.
 const calculators = [
   'days-old-calculator',
   'hours-old-calculator',
@@ -38,6 +38,7 @@ const calculators = [
   'conception-calculator',
   'golden-birthday-calculator',
   'planet-age-calculator',
+  'sleep',
 ];
 const blogPosts = [
   'birth-month-personality',
