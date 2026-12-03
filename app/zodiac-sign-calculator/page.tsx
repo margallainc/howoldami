@@ -99,6 +99,15 @@ export default function Page() {
         </div>
       </section>
 
+      <section className="mt-16 max-w-2xl text-sm text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-xl mb-3">Sources</h2>
+        <p className="mb-3">Date ranges are the conventional Western (tropical) zodiac ranges. Astrology is a cultural tradition, not a science: controlled tests have found no predictive validity for astrological claims.</p>
+        <ul className="list-disc pl-5 space-y-1">
+          <li><a className="underline" href="https://www.britannica.com/topic/zodiac" target="_blank" rel="noopener noreferrer">Encyclopaedia Britannica: Zodiac</a></li>
+          <li><a className="underline" href="https://www.nature.com/articles/318419a0" target="_blank" rel="noopener noreferrer">Carlson (1985), Nature: A double-blind test of astrology</a></li>
+        </ul>
+      </section>
+
       <RelatedTools current="/zodiac-sign-calculator" />
     </>
   );

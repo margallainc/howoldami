@@ -100,6 +100,15 @@ export default function Page() {
         </div>
       </section>
 
+      <section className="mt-16 max-w-2xl text-sm text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-xl mb-3">Sources</h2>
+        <p className="mb-3">The 12-animal cycle and the great-race legend are a cultural tradition. Chinese New Year dates fall on the new moon between 21 January and 20 February; this calculator&apos;s table of Chinese New Year dates (1924&ndash;2031) was generated with a lunar calendar converter and cross-checked against published tables.</p>
+        <ul className="list-disc pl-5 space-y-1">
+          <li><a className="underline" href="https://www.britannica.com/topic/zodiac" target="_blank" rel="noopener noreferrer">Encyclopaedia Britannica: Zodiac (including the Chinese zodiac)</a></li>
+          <li><a className="underline" href="https://en.wikipedia.org/wiki/Chinese_New_Year" target="_blank" rel="noopener noreferrer">Wikipedia: Chinese New Year (dates of recent and upcoming years)</a></li>
+        </ul>
+      </section>
+
       <RelatedTools current="/chinese-zodiac-sign-calculator" />
     </>
   );

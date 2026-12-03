@@ -124,7 +124,10 @@ export const POSTS: Record<string, PostMeta> = {
       kind: 'entertainment',
       text: 'Astrology is a cultural tradition, not a science. Personality descriptions here are for entertainment and do not predict real outcomes.',
     },
-    refs: [{ label: 'Encyclopaedia Britannica: Zodiac', url: 'https://www.britannica.com/topic/zodiac' }],
+    refs: [
+      { label: 'Encyclopaedia Britannica: Zodiac', url: 'https://www.britannica.com/topic/zodiac' },
+      { label: 'Carlson (1985), Nature: A double-blind test of astrology', url: 'https://www.nature.com/articles/318419a0' },
+    ],
     related: ['birth-month-personality', 'birthday-facts-and-statistics', 'milestone-birthdays'],
     tool: { href: '/what-day-was-i-born', label: 'What Day Was I Born?' },
   },

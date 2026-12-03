@@ -223,7 +223,7 @@ const faqSchema = {
       name: 'What is the rarest zodiac sign?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Ophiuchus is sometimes called the "13th sign" (the Sun passes through the Ophiuchus constellation between November 29 and December 18). Western astrology uses a 12-sign system based on the ecliptic seasons rather than the current positions of constellations, so Ophiuchus is not included in traditional Western zodiac calculations.',
+        text: 'Ophiuchus is sometimes called the "13th sign": the Sun passes through the Ophiuchus constellation between November 30 and December 18 (Britannica). Western astrology uses a 12-sign system based on the ecliptic seasons rather than the current positions of constellations, so Ophiuchus is not included in traditional Western zodiac calculations.',
       },
     },
   ],
@@ -406,8 +406,10 @@ export default function ZodiacSignByBirthday() {
               the constellation Aries physically appears. This is why your Western zodiac sign
               differs from your Vedic (sidereal) sign, which tracks the actual astronomical
               positions: due to a phenomenon called precession, the equinoxes have shifted by
-              roughly 25 degrees since the zodiac was set, so the constellations and the zodiac
-              signs are now out of sync by most of one sign.
+              nearly 30 degrees since the zodiac was set, so the constellations and the zodiac
+              signs are now out of sync by most of one sign. For example, astrological Aries runs
+              March 21 to April 19, but the Sun is actually in the Aries constellation from about
+              April 19 to May 14 (Britannica).
             </p>
             <p>
               Astrology spread through the Roman Empire and survived into the medieval period
