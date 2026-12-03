@@ -47,11 +47,10 @@ const largeDogChart = [
 ];
 
 const lifeExpectancy = [
-  { size: 'Toy / Extra Small', weight: 'Under 10 lbs', examples: 'Chihuahua, Yorkshire Terrier', avgYears: '14–16 years' },
-  { size: 'Small', weight: '10–20 lbs', examples: 'Shih Tzu, Pug, Miniature Dachshund', avgYears: '13–15 years' },
-  { size: 'Medium', weight: '20–50 lbs', examples: 'Beagle, Cocker Spaniel, Border Collie', avgYears: '11–14 years' },
-  { size: 'Large', weight: '50–90 lbs', examples: 'Labrador, German Shepherd', avgYears: '10–12 years' },
-  { size: 'Giant', weight: '90+ lbs', examples: 'Great Dane, Saint Bernard', avgYears: '7–10 years' },
+  { size: 'Small', weight: 'Under about 20 lbs', examples: 'Chihuahua (15–17), Yorkshire Terrier (12–15), Pomeranian (14–16)', avgYears: '10–15 years, some to 18' },
+  { size: 'Medium', weight: 'About 20–50 lbs', examples: 'Cocker Spaniel (13–15), Poodle (12–15), Whippet (12–15)', avgYears: '10–13 years' },
+  { size: 'Large', weight: 'About 50–90 lbs', examples: 'Labrador Retriever, German Shepherd, Golden Retriever', avgYears: '10–12 years' },
+  { size: 'Giant', weight: 'Over about 90 lbs', examples: 'Great Dane (8–10), Mastiff', avgYears: '8–10 years' },
 ];
 
 const faqSchema = {
@@ -79,7 +78,7 @@ const faqSchema = {
       name: 'When is a dog considered a senior?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Veterinarians generally classify dogs as "senior" when they have reached the last 25% of their expected lifespan for their size: roughly age 7 for large breeds, age 8–9 for medium breeds, and age 10–11 for small breeds. "Geriatric" is used for dogs in the final 10–15% of their expected lifespan. Senior dogs benefit from twice-yearly vet check-ups, dental care, joint supplements, and adjusted nutrition.',
+        text: 'The AVMA considers small dogs "senior" from about age 7, and larger breeds earlier, at about 5 to 6. The AAHA life-stage guidelines define the senior stage more formally as the last 25% of a dog\'s estimated lifespan for its breed and size, followed by an end-of-life stage. Senior dogs benefit from more frequent veterinary check-ups, dental care, and adjusted nutrition.',
       },
     },
     {
@@ -87,7 +86,7 @@ const faqSchema = {
       name: 'What is the oldest dog ever recorded?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Bobi, a Rafeiro do Alentejo from Portugal, was claimed to be 31 years old and was recognised by Guinness World Records in 2023 as the oldest dog ever. In February 2024, Guinness World Records revoked the title after a review found no conclusive evidence of his age. The long-standing record holder is therefore Bluey, an Australian cattle dog who lived to 29 years and 5 months, dying in 1939. Both stories are extreme outliers far beyond typical lifespans.',
+        text: 'Bobi, a Rafeiro do Alentejo from Portugal, was recognised by Guinness World Records in 2023 as the oldest dog ever at a claimed age of 30 years 266 days. In February 2024, after a review found no conclusive evidence for his age, Guinness World Records withdrew the title and said it was not yet in a position to confirm a new record holder. Before Bobi, the record had stood for nearly a century with Bluey (1910–1939), an Australian cattle dog who lived 29 years and 5 months. Both cases are extreme outliers far beyond typical lifespans.',
       },
     },
     {
@@ -95,7 +94,7 @@ const faqSchema = {
       name: 'How can I help my dog live longer?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'The factors most strongly associated with longer dog lifespan are: maintaining a healthy weight (obese dogs live significantly shorter lives), regular veterinary care including dental cleanings, daily exercise appropriate to the breed, high-quality nutrition, keeping vaccinations and parasite prevention current, and addressing health problems early. Neutering/spaying has a complex relationship with lifespan — it eliminates certain cancers but may increase risk of others depending on breed and timing.',
+        text: 'The factor with the strongest experimental evidence is keeping dogs lean: in a lifetime feeding study, Labradors fed 25% less than their pair-mates had a significantly longer median lifespan and later onset of chronic disease (Kealy et al., 2002). Regular veterinary care, dental health, daily exercise appropriate to the breed, good nutrition, and keeping vaccinations and parasite prevention current are also standard veterinary advice. Neutering has a complex, breed-dependent relationship with health: a UC Davis study of 35 breeds found that for some breeds, neutering (especially before one year of age) is associated with increased risks of certain joint disorders and cancers, while many breeds show no increased risk (Hart et al., 2020).',
       },
     },
   ],
@@ -242,10 +241,11 @@ export default function DogYearsToHumanYears() {
             Average Dog Lifespan by Breed Size
           </h2>
           <p className="text-slate-600 dark:text-slate-400 mb-5 leading-relaxed">
-            Breed size is the single strongest predictor of dog lifespan. Small dogs consistently
-            outlive large dogs by a significant margin — a pattern that is the reverse of what we
-            see when comparing large and small animal species. A Chihuahua can routinely reach
-            15–18 years; a Great Dane is geriatric at 8.
+            Body size is the strongest single predictor of dog lifespan: a study of more than
+            40,000 purebred dogs found small breeds outlive large ones by about 5 years on average,
+            and up to 8. That pattern is the reverse of what we see when comparing large and small
+            animal species. A Chihuahua typically lives 15–17 years, while a Great Dane averages
+            8–10 and is considered senior by about 5–6.
           </p>
           <div className="overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-700">
             <table className="w-full text-sm">
@@ -283,14 +283,14 @@ export default function DogYearsToHumanYears() {
                 range: 'Birth – 2 weeks',
                 emoji: '🐾',
                 color: 'border-pink-200 bg-pink-50 dark:border-pink-800 dark:bg-pink-900/20',
-                desc: 'Eyes and ears are closed. Puppies are entirely dependent on their mother for warmth, nutrition, and stimulation. The brain is present but minimally functional; the world is experienced only through touch and smell.',
+                desc: 'Eyes and ears are closed, and puppies are entirely dependent on their mother for warmth, nutrition, and care; the world is experienced only through touch and smell.',
               },
               {
                 stage: 'Socialization',
                 range: '3–12 weeks',
                 emoji: '🐶',
                 color: 'border-rose-200 bg-rose-50 dark:border-rose-800 dark:bg-rose-900/20',
-                desc: 'The most critical developmental window in a dog\'s life. Positive exposure to people, animals, environments, and sounds during this period shapes temperament for life. Dogs poorly socialized in this window are disproportionately likely to develop fear and aggression issues.',
+                desc: 'The most important developmental window: the American Veterinary Society of Animal Behavior identifies the first three months of life as the primary socialization period. Positive exposure to people, animals, environments, and sounds during this period shapes temperament, and poor socialization is linked to later fear and behavior problems.',
               },
               {
                 stage: 'Juvenile',
@@ -304,21 +304,21 @@ export default function DogYearsToHumanYears() {
                 range: '6 months – 2 years',
                 emoji: '⚡',
                 color: 'border-orange-200 bg-orange-50 dark:border-orange-800 dark:bg-orange-900/20',
-                desc: 'Sexual maturity arrives, bringing hormonal surges that can temporarily undo training and increase risk-taking. Many dogs are surrendered to shelters during this phase. Patience, consistency, and continued training are essential. Large breeds continue growing until 18–24 months.',
+                desc: 'Sexual maturity arrives, bringing hormonal surges that can temporarily undo training and increase risk-taking. Patience, consistency, and continued training are essential. Large breeds keep growing longer than small ones.',
               },
               {
                 stage: 'Adult',
                 range: '2–7 years (size dependent)',
                 emoji: '🐕',
                 color: 'border-green-200 bg-green-50 dark:border-green-800 dark:bg-green-900/20',
-                desc: 'Full physical and mental maturity. Energy levels stabilize. Most dogs are at their behavioral best during this stage — trained, bonded, and reliably predictable. Annual vet check-ups are sufficient for healthy adults.',
+                desc: 'Full physical and mental maturity. Energy levels stabilize. Most dogs are at their behavioral best during this stage — trained, bonded, and reliably predictable. Regular vet check-ups keep healthy adults on track.',
               },
               {
                 stage: 'Senior / Geriatric',
-                range: '7+ years (large breeds) / 10+ years (small)',
+                range: 'From about 5–7 years, earlier for large breeds',
                 emoji: '🌟',
                 color: 'border-slate-200 bg-slate-50 dark:border-slate-700 dark:bg-slate-800/30',
-                desc: 'Gradual slowing is normal — reduced exercise tolerance, greying muzzle, possible joint stiffness. Cognitive decline (canine cognitive dysfunction) was reported in about 14% of dogs over 8 years in one UK owner survey. Semi-annual vet visits, joint support, dental care, and adjusted nutrition become important.',
+                desc: 'Gradual slowing is normal — reduced exercise tolerance, greying muzzle, possible joint stiffness. Canine cognitive dysfunction was reported in about 14% of dogs over 8 years in one owner survey (Salvin et al., 2010). More frequent vet visits, joint support, dental care, and adjusted nutrition become important.',
               },
             ].map((s) => (
               <div key={s.stage} className={`rounded-xl border p-5 ${s.color}`}>

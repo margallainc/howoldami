@@ -1,5 +1,7 @@
 // Dog age to human-year equivalent. Same charts as /blog/dog-years-to-human-years:
-// first year ~15, second ~24, then per-year steps that diverge by size from age 6.
+// first year ~15, second ~24 (the AVMA/AKC guideline), then per-year steps that
+// diverge by size from age 6, following widely published size-based veterinary charts
+// (see AKC: https://www.akc.org/expert-advice/health/how-to-calculate-dog-years-to-human-years/).
 // Medium dogs fall between the small and large charts (per the blog post), so the
 // medium conversion is the midpoint of the two. Values between chart points are
 // linearly interpolated.

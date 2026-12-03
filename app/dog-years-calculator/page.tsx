@@ -26,7 +26,7 @@ const faqs = [
   },
   {
     q: 'When is a dog considered senior?',
-    a: 'Veterinarians generally call a dog senior in the last quarter of its expected lifespan for its size: roughly age 7 for large breeds, 8 to 9 for medium breeds, and 10 to 11 for small breeds.',
+    a: 'The AVMA considers small dogs senior from about age 7, and larger breeds earlier, at about 5 to 6. The AAHA life-stage guidelines define the senior stage more formally as the last 25% of a dog\u2019s estimated lifespan for its breed and size. Ask your veterinarian what applies to your dog.',
   },
   {
     q: 'How accurate is this calculator?',
@@ -77,6 +77,16 @@ export default function Page() {
             </details>
           ))}
         </div>
+      </section>
+
+      <section className="mt-16 max-w-2xl text-sm text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-xl mb-3">Sources</h2>
+        <p className="mb-3">The conversion charts follow the AVMA/AKC guideline (first year about 15 human years, second about 9 more, then roughly 5 per year) and widely published size-based veterinary charts. Life-stage definitions are from the AVMA and AAHA.</p>
+        <ul className="list-disc pl-5 space-y-1">
+          <li><a className="underline" href="https://healthtopics.vetmed.ucdavis.edu/health-topics/canine/calculating-your-dogs-age" target="_blank" rel="noopener noreferrer">UC Davis School of Veterinary Medicine: Calculating Your Dog&apos;s Age</a></li>
+          <li><a className="underline" href="https://www.akc.org/expert-advice/health/how-to-calculate-dog-years-to-human-years/" target="_blank" rel="noopener noreferrer">American Kennel Club: How to Calculate Dog Years to Human Years</a></li>
+          <li><a className="underline" href="https://www.aaha.org/resources/life-stage-canine-2019/canine-life-stage-definitions/" target="_blank" rel="noopener noreferrer">AAHA: Canine Life Stage Definitions</a></li>
+        </ul>
       </section>
 
       <RelatedTools current="/dog-years-calculator" />
