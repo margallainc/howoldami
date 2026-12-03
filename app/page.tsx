@@ -134,6 +134,7 @@ export default function Home() {
             { href: '/planet-age-calculator', label: 'Planet Age' },
             { href: '/christmas-countdown', label: 'Christmas Countdown' },
             { href: '/new-year-countdown', label: 'New Year Countdown' },
+            { href: '/anniversary-calculator', label: 'Anniversary' },
             { href: '/generation-calculator', label: 'Generation' },
             { href: '/chinese-zodiac-sign-calculator', label: 'Chinese Zodiac' },
             { href: '/heartbeats-since-birth', label: 'Heartbeats' },

@@ -49,6 +49,7 @@ const calculators = [
   'sleep',
   'christmas-countdown',
   'new-year-countdown',
+  'anniversary-calculator',
 ];
 const blogPosts = [
   'birth-month-personality',
