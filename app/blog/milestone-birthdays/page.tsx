@@ -75,7 +75,7 @@ const milestones = [
     body: [
       'In high-income countries, where life expectancy at birth is around 80 to 84 years, turning 50 is roughly the halfway point. It does not have to feel like half-time: in many studies, average wellbeing rises again after the late 40s.',
       'Economists David Blanchflower and Andrew Oswald found a U-shaped pattern of wellbeing across age in data from dozens of countries: it tends to dip in the late 40s and recover afterward. The pattern is an average across large groups, and individuals vary. Explanations include shifting expectations and a growing appreciation for what you already have.',
-      'Physically, menopause usually occurs between about 45 and 55 for women (the average in the U.S. is around 51, according to the National Institute on Aging). For men, testosterone declines gradually with age. Bone density loss and cardiovascular risk both rise, which is why screenings and exercise matter in these years.',
+      'Physically, menopause usually occurs between about 45 and 55 for women (the average in the U.S. is 52, according to the National Institute on Aging). For men, testosterone declines gradually with age. Bone density loss and cardiovascular risk both rise, which is why screenings and exercise matter in these years.',
       'The AARP defines 50 as the entry point to its membership for a reason: this is when retirement planning, estate planning, and long-term care conversations move from abstract to urgent.',
     ],
   },
