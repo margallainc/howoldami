@@ -80,6 +80,15 @@ export default function Page() {
         </div>
       </section>
 
+      <section className="mt-16 max-w-2xl text-sm text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-xl mb-3">Sources</h2>
+        <p className="mb-3">South Korea&apos;s age-counting amendments (passed December 2022) took effect on 28 June 2023, unifying official use on the international system. The traditional system (1 at birth, +1 every 1 January) and year age (current year minus birth year, used for conscription, school entrance and alcohol/tobacco ages) are described below.</p>
+        <ul className="list-disc pl-5 space-y-1">
+          <li><a className="underline" href="https://www.reuters.com/world/asia-pacific/south-koreans-become-year-or-two-younger-traditional-way-counting-age-scrapped-2023-06-28/" target="_blank" rel="noopener noreferrer">Reuters: South Koreans become a year or two younger as traditional way of counting age scrapped (28 June 2023)</a></li>
+          <li><a className="underline" href="https://blogs.loc.gov/law/2023/01/koreans-becoming-younger-unification-of-age-counting-systems/" target="_blank" rel="noopener noreferrer">Library of Congress, In Custodia Legis: Koreans Becoming Younger - Unification of Age-Counting Systems</a></li>
+        </ul>
+      </section>
+
       <RelatedTools current="/korean-age-calculator" />
     </>
   );
