@@ -132,6 +132,7 @@ export default function Home() {
             { href: '/golden-birthday-calculator', label: 'Golden Birthday' },
             { href: '/planet-age-calculator', label: 'Planet Age' },
             { href: '/christmas-countdown', label: 'Christmas Countdown' },
+            { href: '/new-year-countdown', label: 'New Year Countdown' },
             { href: '/generation-calculator', label: 'Generation' },
             { href: '/chinese-zodiac-sign-calculator', label: 'Chinese Zodiac' },
             { href: '/heartbeats-since-birth', label: 'Heartbeats' },

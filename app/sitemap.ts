@@ -40,6 +40,7 @@ const calculators = [
   'planet-age-calculator',
   'sleep',
   'christmas-countdown',
+  'new-year-countdown',
 ];
 const blogPosts = [
   'birth-month-personality',
