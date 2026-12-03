@@ -109,6 +109,9 @@ export const POSTS: Record<string, PostMeta> = {
     updated: '2026-11-30',
     refs: [
       { label: 'Pew Research Center: Where Millennials end and Generation Z begins', url: 'https://www.pewresearch.org/short-reads/2019/01/17/where-millennials-end-and-generation-z-begins/' },
+      { label: 'McCrindle: Understanding Generation Alpha (born 2010\u20132024)', url: 'https://mccrindle.com.au/article/topic/generation-alpha/generation-alpha-defined/' },
+      { label: 'McCrindle: Generation Beta, the complete guide (born 2025\u20132039)', url: 'https://mccrindle.com.au/article/generation-beta-the-complete-guide/' },
+      { label: 'Library of Congress: Generations research guide', url: 'https://guides.loc.gov/consumer-research/market-segments/generations' },
     ],
     related: ['milestone-birthdays', 'birthday-facts-and-statistics', 'life-expectancy-by-country'],
     tool: { href: '/', label: 'Exact Age Calculator' },

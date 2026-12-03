@@ -18,12 +18,12 @@ export const metadata: Metadata = {
 const generations = [
   {
     name: 'Generation Alpha',
-    years: '2013 – 2024',
-    ages: 'Under 14',
+    years: '2010 – 2024',
+    ages: '2 – 16',
     color: 'bg-sky-50 dark:bg-sky-900/20 border-sky-200 dark:border-sky-800',
     badge: 'bg-sky-100 text-sky-700 dark:bg-sky-900/40 dark:text-sky-400',
     description:
-      'The first generation born entirely in the 21st century. Raised with iPads as toys, voice assistants as companions, and AI as a normal part of daily life. The most technologically immersed generation ever.',
+      'The first generation born entirely in the 21st century. Mark McCrindle, who coined the name, dates it from 2010, the year the iPad launched. Raised with tablets as toys, voice assistants as companions, and AI as a normal part of daily life.',
   },
   {
     name: 'Generation Z',

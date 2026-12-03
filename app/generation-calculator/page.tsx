@@ -23,11 +23,11 @@ const faqs = [
   },
   {
     q: 'Who decides where one generation ends and the next begins?',
-    a: 'No one body does. The ranges from 1928 to 2012 used here come from the Pew Research Center, the most widely cited source. Generation Alpha (2013 to 2024) and Generation Beta (2025 to 2039) follow Mark McCrindle, who coined both names. Other researchers draw some boundaries a year or two differently, so treat the edges as approximate.',
+    a: 'No one body does. The ranges from 1928 to 2012 used here come from the Pew Research Center, the most widely cited source; Pew does not define the Greatest Generation, so that range (1901 to 1927) follows the widely used convention. Generation Alpha (2010 to 2024) and Generation Beta (2025 to 2039) follow Mark McCrindle, who coined both names. Because McCrindle starts Alpha in 2010 while Pew\u2019s Gen Z runs to 2012, those three years fall in both camps; this calculator reports Gen Z for them.',
   },
   {
     q: 'What comes after Generation Z?',
-    a: 'Generation Alpha (born 2013 to 2024), then Generation Beta (starting 2025). The names follow the Greek alphabet, a convention started when the Latin alphabet ran out after Generation Z.',
+    a: 'Generation Alpha (born 2010 to 2024), then Generation Beta (starting 2025). Mark McCrindle, who coined both names, switched to the Greek alphabet because the Latin alphabet ran out after Generation Z.',
   },
   {
     q: 'Why do different websites give different generation ranges?',
@@ -97,6 +97,17 @@ export default function Page() {
             </details>
           ))}
         </div>
+      </section>
+
+      <section className="mt-16 max-w-2xl text-sm text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-xl mb-3">Sources</h2>
+        <p className="mb-3">Generation boundaries are conventions, not exact science. This calculator uses the Pew Research Center ranges where Pew publishes them and Mark McCrindle&apos;s ranges for Generation Alpha and Beta.</p>
+        <ul className="list-disc pl-5 space-y-1">
+          <li><a className="underline" href="https://www.pewresearch.org/short-reads/2019/01/17/where-millennials-end-and-generation-z-begins/" target="_blank" rel="noopener noreferrer">Pew Research Center: Where Millennials end and Generation Z begins</a></li>
+          <li><a className="underline" href="https://mccrindle.com.au/article/topic/generation-alpha/generation-alpha-defined/" target="_blank" rel="noopener noreferrer">McCrindle: Understanding Generation Alpha (born 2010&ndash;2024)</a></li>
+          <li><a className="underline" href="https://mccrindle.com.au/article/generation-beta-the-complete-guide/" target="_blank" rel="noopener noreferrer">McCrindle: Generation Beta, the complete guide (born 2025&ndash;2039)</a></li>
+          <li><a className="underline" href="https://guides.loc.gov/consumer-research/market-segments/generations" target="_blank" rel="noopener noreferrer">Library of Congress: Generations research guide</a></li>
+        </ul>
       </section>
 
       <RelatedTools current="/generation-calculator" />
