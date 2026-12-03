@@ -40,7 +40,7 @@ const faqSchema = {
       name: 'How many seconds does the average human live?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Based on the global average life expectancy of approximately 73 years, the average human lives around 2,303,884,800 seconds — roughly 2.3 billion seconds. In countries with higher life expectancy like Japan (84 years), this rises to about 2,650,464,000 seconds.',
+        text: 'Based on the global average life expectancy of approximately 73 years, the average human lives around 2,303,704,800 seconds — roughly 2.3 billion seconds. In countries with higher life expectancy like Japan (84 years), this rises to about 2,650,838,400 seconds.',
       },
     },
     {
@@ -48,7 +48,7 @@ const faqSchema = {
       name: 'What happens in one second?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'In one second: your heart beats approximately once, the Earth travels about 30 kilometres in its orbit around the Sun, lightning strikes the Earth\'s surface roughly 100 times globally, and the human eye can distinguish 10–12 separate still images (the basis of film at 24 frames per second). The second is defined scientifically as 9,192,631,770 cycles of radiation from a caesium-133 atom.',
+        text: 'In one second: your heart beats approximately once, the Earth travels about 30 kilometres in its orbit around the Sun, lightning strikes the Earth\'s surface about 40 times per second worldwide by satellite estimates, and the human eye can distinguish 10–12 separate still images (the basis of film at 24 frames per second). The second is defined scientifically as 9,192,631,770 cycles of radiation from a caesium-133 atom.',
       },
     },
   ],
@@ -165,6 +165,18 @@ export default function SecondsOldCalculator() {
             </details>
           ))}
         </div>
+      </section>
+
+      <section className="mt-16 max-w-2xl text-sm text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-xl mb-3">Sources</h2>
+        <ul className="list-disc pl-5 space-y-1">
+          <li><a className="underline" href="https://www.bipm.org/en/si-base-units/second" target="_blank" rel="noopener noreferrer">BIPM: SI base unit, the second (9,192,631,770 caesium-133 transitions)</a></li>
+          <li><a className="underline" href="https://www.timeanddate.com/time/leapseconds.html" target="_blank" rel="noopener noreferrer">timeanddate.com: Leap seconds (27 in total, the last at the end of 2016)</a></li>
+          <li><a className="underline" href="https://www.nist.gov/pml/time-and-frequency-division/leap-seconds-faqs" target="_blank" rel="noopener noreferrer">NIST: Leap Seconds FAQs</a></li>
+          <li><a className="underline" href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html" target="_blank" rel="noopener noreferrer">NASA: Earth fact sheet (mean orbital velocity 29.78 km/s)</a></li>
+          <li><a className="underline" href="https://www.noaa.gov/jetstream/lightning" target="_blank" rel="noopener noreferrer">NOAA: Lightning (about 40 flashes per second worldwide)</a></li>
+          <li><a className="underline" href="https://www.who.int/data/gho/data/themes/mortality-and-global-health-estimates/ghe-life-expectancy-and-healthy-life-expectancy" target="_blank" rel="noopener noreferrer">WHO: Life expectancy and healthy life expectancy (global 73.3 years in 2023)</a></li>
+        </ul>
       </section>
 
       <RelatedTools current="/seconds-old-calculator" />
