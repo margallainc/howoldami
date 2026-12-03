@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import dates from '../../sitemap-dates.json';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
@@ -103,6 +104,8 @@ const faqSchema = {
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
+  datePublished: '2026-03-17',
+  dateModified: (dates as Record<string, string>)['/blog/dog-years-to-human-years'],
   headline: 'Dog Years to Human Years Chart',
   description:
     'How to accurately convert your dog\'s age to human years, why the multiply-by-7 rule is wrong, and the science of canine aging.',

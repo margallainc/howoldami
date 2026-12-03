@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import dates from '../../sitemap-dates.json';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
@@ -231,6 +232,8 @@ const faqSchema = {
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
+  datePublished: '2026-03-17',
+  dateModified: (dates as Record<string, string>)['/blog/zodiac-sign-by-birthday'],
   headline: 'Zodiac Sign by Birthday: Date Ranges',
   description:
     'Find your zodiac sign by birthday with exact date ranges for all 12 signs, personality traits, ruling planets, and compatibility.',

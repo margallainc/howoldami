@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import dates from '../../sitemap-dates.json';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
@@ -23,6 +24,8 @@ export default function HowToCalculateExactAge() {
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'Article',
+            datePublished: '2026-03-15',
+            dateModified: (dates as Record<string, string>)['/blog/how-to-calculate-your-exact-age'],
             headline: 'How to Calculate Your Exact Age',
             description:
               'Step-by-step guide to calculating your precise age across every unit of time, including handling for leap years and calendar arithmetic.',

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import dates from '../../sitemap-dates.json';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
@@ -61,6 +62,8 @@ export default function LifeExpectancyByCountry() {
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'Article',
+            datePublished: '2026-03-15',
+            dateModified: (dates as Record<string, string>)['/blog/life-expectancy-by-country'],
             headline: 'Life Expectancy by Country (WHO 2023)',
             description:
               'Life expectancy at birth for 35 selected countries from WHO 2023 data, with analysis of the factors behind the differences.',

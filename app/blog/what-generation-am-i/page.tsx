@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import dates from '../../sitemap-dates.json';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
@@ -89,6 +90,8 @@ export default function WhatGenerationAmI() {
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'Article',
+            datePublished: '2026-03-15',
+            dateModified: (dates as Record<string, string>)['/blog/what-generation-am-i'],
             headline: 'What Generation Am I? Birth Year Guide',
             description:
               'Find out which generation you belong to with exact birth year ranges, defining characteristics, and historical context for each era.',

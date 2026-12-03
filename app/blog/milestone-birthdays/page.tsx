@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import dates from '../../sitemap-dates.json';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
@@ -114,6 +115,8 @@ export default function MilestoneBirthdays() {
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'Article',
+            datePublished: '2026-03-15',
+            dateModified: (dates as Record<string, string>)['/blog/milestone-birthdays'],
             headline: 'Milestone Birthdays: 30, 40, 50, 60, 70',
             description:
               'The science, psychology, and cultural significance of every major milestone birthday.',

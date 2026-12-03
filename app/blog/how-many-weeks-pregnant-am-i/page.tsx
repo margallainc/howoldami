@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import dates from '../../sitemap-dates.json';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
@@ -143,6 +144,8 @@ const faqSchema = {
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
+  datePublished: '2026-03-17',
+  dateModified: (dates as Record<string, string>)['/blog/how-many-weeks-pregnant-am-i'],
   headline: 'How Many Weeks Pregnant Am I?',
   description:
     'How to calculate pregnancy weeks, what happens in each trimester, and key milestones from week 4 to week 40.',

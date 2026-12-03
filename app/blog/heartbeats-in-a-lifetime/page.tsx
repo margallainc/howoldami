@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import dates from '../../sitemap-dates.json';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
@@ -31,6 +32,8 @@ export default function HeartbeatsInALifetime() {
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'Article',
+            datePublished: '2026-03-15',
+            dateModified: (dates as Record<string, string>)['/blog/heartbeats-in-a-lifetime'],
             headline: 'How Many Heartbeats in a Lifetime?',
             description:
               'The average human heart beats around 2.5 billion times over a lifetime. Explore the science and what it means for your health.',

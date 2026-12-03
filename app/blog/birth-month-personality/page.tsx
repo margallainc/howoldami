@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import dates from '../../sitemap-dates.json';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
@@ -103,6 +104,8 @@ const faqSchema = {
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
+  datePublished: '2026-03-17',
+  dateModified: (dates as Record<string, string>)['/blog/birth-month-personality'],
   headline: 'What Your Birth Month Says About You',
   description:
     'What research shows about birth month, health, school results and lifespan, by season of birth.',
