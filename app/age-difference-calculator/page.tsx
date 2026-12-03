@@ -26,6 +26,49 @@ export default function AgeDifferencePage() {
           }),
         }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: [
+              {
+                '@type': 'Question',
+                name: 'Can I enter the dates in either order?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'Yes. The calculator sorts them and tells you which date belongs to the older person.',
+                },
+              },
+              {
+                '@type': 'Question',
+                name: 'Does it include the time of birth?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'No. It uses calendar dates only, so the result is in whole days.',
+                },
+              },
+              {
+                '@type': 'Question',
+                name: 'Why is the months-and-days result sometimes different from a plain days count divided by 30?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'Months have 28 to 31 days. The calculator counts real calendar months, so it will not match a 30-day-month estimate.',
+                },
+              },
+              {
+                '@type': 'Question',
+                name: 'Is anything stored?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'No. The dates are processed in your browser and are not sent anywhere.',
+                },
+              },
+            ],
+          }),
+        }}
+      />
       <section className="mb-12 pt-4">
         <h1 className="font-display text-[var(--text)] leading-[1.05] mb-5" style={{ fontSize: 'clamp(2.2rem, 6vw, 4rem)' }}>
           Age Difference Calculator

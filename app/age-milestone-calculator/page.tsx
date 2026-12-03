@@ -27,6 +27,57 @@ export default function AgeMilestonePage() {
           }),
         }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: [
+              {
+                '@type': 'Question',
+                name: 'When will I be 10,000 days old?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: '10,000 days is about 27 years and 5 months, so most people reach it in their late 20s. Enter your birth date above for the exact day. Someone born on 14 March 1995 reached it on Saturday, 30 July 2022.',
+                },
+              },
+              {
+                '@type': 'Question',
+                name: 'When is my billionth second?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'One billion seconds is 11,574 days and about 1 hour 46 minutes, or just over 31 years and 8 months. For a birth date of 14 March 1995 that falls on Friday, 20 November 2026. The clock time shown assumes birth at midnight; if you know your birth time, add it.',
+                },
+              },
+              {
+                '@type': 'Question',
+                name: 'Why does the calculator show a time for seconds and hours but not days?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'A day milestone lands on a calendar date. Seconds, minutes and hours milestones usually fall part way through a day, so the table shows the approximate clock time counted from midnight on your birth date.',
+                },
+              },
+              {
+                '@type': 'Question',
+                name: 'Does it account for leap years and daylight saving?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'Yes. It counts real calendar days, which includes every leap day, and it uses dates rather than elapsed clock hours, so daylight saving changes never move a result.',
+                },
+              },
+              {
+                '@type': 'Question',
+                name: 'Is anything stored or sent?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'No. The date is processed in your browser.',
+                },
+              },
+            ],
+          }),
+        }}
+      />
       <section className="mb-12 pt-4">
         <h1 className="font-display text-[var(--text)] leading-[1.05] mb-5" style={{ fontSize: 'clamp(2.2rem, 6vw, 4rem)' }}>
           When Will I Be 10,000 Days Old?

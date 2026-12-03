@@ -26,6 +26,41 @@ export default function Page() {
           }),
         }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: [
+              {
+                '@type': 'Question',
+                name: 'What if I was born on 29 February?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'In years that are not leap years the calculator shows 28 February as the birthday. Some legal systems use 1 March instead, so check the rule that applies to you.',
+                },
+              },
+              {
+                '@type': 'Question',
+                name: 'Does it count today?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'The countdown is the number of days between today and the birthday. On the birthday itself it shows Today.',
+                },
+              },
+              {
+                '@type': 'Question',
+                name: 'Is my birth date stored?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'No. Everything is calculated in your browser.',
+                },
+              },
+            ],
+          }),
+        }}
+      />
       <section className="mb-12 pt-4">
         <h1 className="font-display text-[var(--text)] leading-[1.05] mb-5" style={{ fontSize: 'clamp(2.2rem, 6vw, 4rem)' }}>
           How Many Days Until I Turn 18 (or Any Age)?

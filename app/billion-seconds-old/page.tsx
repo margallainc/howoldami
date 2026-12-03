@@ -61,6 +61,49 @@ export default function Page() {
           }),
         }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: [
+              {
+                '@type': 'Question',
+                name: 'How many days is a billion seconds?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: '11,574 whole days and 1 hour, 46 minutes and 40 seconds.',
+                },
+              },
+              {
+                '@type': 'Question',
+                name: 'Is a billion seconds the same as 31 years?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'No. It is about 31.69 years, so a bit under 31 years and 9 months.',
+                },
+              },
+              {
+                '@type': 'Question',
+                name: 'Where can I find my own milestone dates?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'Use the age milestone calculator: enter your birth date and it lists 19 milestones including 10,000 days and your billionth second.',
+                },
+              },
+              {
+                '@type': 'Question',
+                name: 'Is anything stored?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'No. Today\'s date comes from your device and nothing is sent anywhere.',
+                },
+              },
+            ],
+          }),
+        }}
+      />
       <section className="mb-12 pt-4">
         <h1 className="font-display text-[var(--text)] leading-[1.05] mb-5" style={{ fontSize: 'clamp(2.2rem, 6vw, 4rem)' }}>
           When Are You 1 Billion Seconds Old?

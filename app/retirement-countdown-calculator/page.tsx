@@ -26,6 +26,49 @@ export default function Page() {
           }),
         }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: [
+              {
+                '@type': 'Question',
+                name: 'Does it tell me when I can claim a pension?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'No. It counts days to the age you enter. Pension ages vary by country and birth year; see the official sources in the section above.',
+                },
+              },
+              {
+                '@type': 'Question',
+                name: 'How are working days counted?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'Mondays to Fridays from today up to the retirement date, not including that date, minus public holidays for the calendar you choose. Your own holidays and leave are not subtracted.',
+                },
+              },
+              {
+                '@type': 'Question',
+                name: 'What is a two-week pay period?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'If you are paid every two weeks, this is roughly how many paychecks remain: calendar days divided by 14, rounded down. Your payroll calendar may differ by one.',
+                },
+              },
+              {
+                '@type': 'Question',
+                name: 'Is anything stored?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'No. The dates are processed in your browser and are not sent anywhere.',
+                },
+              },
+            ],
+          }),
+        }}
+      />
       <section className="mb-12 pt-4">
         <h1 className="font-display text-[var(--text)] leading-[1.05] mb-5" style={{ fontSize: 'clamp(2.2rem, 6vw, 4rem)' }}>
           Retirement Countdown Calculator

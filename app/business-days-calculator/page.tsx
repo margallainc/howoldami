@@ -26,6 +26,49 @@ export default function Page() {
           }),
         }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: [
+              {
+                '@type': 'Question',
+                name: 'Does it count the start date?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'Yes for business days between two dates. The start date is counted and the end date is not, unless you tick the inclusive box. When adding business days the start date itself is not counted.',
+                },
+              },
+              {
+                '@type': 'Question',
+                name: 'Why does my result differ from another calculator?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'Calculators differ on whether the start and end dates are counted and on which holidays they skip. Check both settings and the holiday list shown under the result.',
+                },
+              },
+              {
+                '@type': 'Question',
+                name: 'Can I subtract business days?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'Yes. Switch to add or subtract mode and enter a negative number.',
+                },
+              },
+              {
+                '@type': 'Question',
+                name: 'Is anything stored?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'No. The dates are processed in your browser and are not sent anywhere.',
+                },
+              },
+            ],
+          }),
+        }}
+      />
       <section className="mb-12 pt-4">
         <h1 className="font-display text-[var(--text)] leading-[1.05] mb-5" style={{ fontSize: 'clamp(2.2rem, 6vw, 4rem)' }}>
           Business Days Calculator

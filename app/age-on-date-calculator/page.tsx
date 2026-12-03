@@ -26,6 +26,41 @@ export default function Page() {
           }),
         }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: [
+              {
+                '@type': 'Question',
+                name: 'Can I use a date in the past?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'Yes. Enter any date on or after the birth date, for example to find how old someone was at a past event.',
+                },
+              },
+              {
+                '@type': 'Question',
+                name: 'How is a 29 February birthday handled?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'The calculator counts calendar months, so someone born on 29 February is counted as reaching a full year on the last day of February in a non-leap year. Some rules, such as legal ones, move the birthday to 1 March instead. Check the rule that applies to you.',
+                },
+              },
+              {
+                '@type': 'Question',
+                name: 'Is my date of birth stored?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'No. The dates are processed in your browser and are not sent anywhere.',
+                },
+              },
+            ],
+          }),
+        }}
+      />
       <section className="mb-12 pt-4">
         <h1 className="font-display text-[var(--text)] leading-[1.05] mb-5" style={{ fontSize: 'clamp(2.2rem, 6vw, 4rem)' }}>
           How Old Will I Be on a Date?

@@ -26,6 +26,49 @@ export default function DaysBetweenDatesPage() {
           }),
         }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: [
+              {
+                '@type': 'Question',
+                name: 'Does it count weekends?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'The main day count includes every calendar day. The weekday line counts Monday to Friday only.',
+                },
+              },
+              {
+                '@type': 'Question',
+                name: 'How do I count business days exactly?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'Use the weekday figure, then subtract public holidays that fall on weekdays in your region. The tool does not know local holidays.',
+                },
+              },
+              {
+                '@type': 'Question',
+                name: 'What happens if the end date is before the start date?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'The calculator swaps them, so you always get a positive count.',
+                },
+              },
+              {
+                '@type': 'Question',
+                name: 'Is my data stored?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'No. Everything runs in your browser.',
+                },
+              },
+            ],
+          }),
+        }}
+      />
       <section className="mb-12 pt-4">
         <h1 className="font-display text-[var(--text)] leading-[1.05] mb-5" style={{ fontSize: 'clamp(2.2rem, 6vw, 4rem)' }}>
           Days Between Dates Calculator
