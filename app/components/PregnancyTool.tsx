@@ -67,7 +67,7 @@ export default function PregnancyTool() {
               {result.r.termStatus && <Row label="Term status" value={result.r.termStatus} />}
             </dl>
             <p className="mt-4 text-sm text-[var(--muted)]">
-              Estimates only. Pregnancy is conventionally counted from the last period, about two weeks before conception, and only about 5% of babies arrive on their due date. Your provider may date the pregnancy differently, especially with an early ultrasound.
+              Estimates only. Pregnancy is conventionally counted from the last period, about two weeks before conception, and many babies arrive before or after the due date. Your provider may date the pregnancy differently, especially with an early ultrasound.
             </p>
           </div>
         )}
