@@ -17,82 +17,72 @@ export const metadata: Metadata = {
 const trimesters = [
   {
     name: 'First Trimester',
-    weeks: 'Weeks 1–12',
+    weeks: 'LMP to 13 weeks 6 days',
     emoji: '🌱',
     color: 'border-rose-200 dark:border-rose-800 bg-rose-50 dark:bg-rose-900/20',
     badge: 'bg-rose-100 text-rose-700 dark:bg-rose-900/40 dark:text-rose-400',
     babyHighlights: [
-      'Week 4: The embryo implants in the uterine wall; hCG hormone triggers a positive pregnancy test.',
-      'Week 6: The heart begins to beat, and a heartbeat can usually be seen on ultrasound around this time.',
-      'Week 8: All major organ systems have started forming. Facial features are emerging.',
-      'Week 10: Fingers and toes are distinct. The embryo is still called an embryo until about week 11.',
-      'Week 12: The fetus is about 2 inches (5 to 6 cm) long and is now called a fetus. Risk of miscarriage drops sharply after this point.',
+      'Weeks 4 to 5: The brain and spinal cord begin to form, the heart begins to form, and arm and leg buds appear.',
+      'Week 8: All major organs and external body structures have begun to form, and the heart beats with a regular rhythm.',
+      'End of week 8: The embryo becomes a fetus and looks more like a human. It is nearly 1 inch long.',
+      'Week 12: The nerves and muscles begin to work together and the baby can make a fist. The baby is about 3 inches long.',
     ],
     momHighlights: [
-      'Nausea (morning sickness) is common — though it can strike at any hour.',
-      'Extreme fatigue is typical, driven by rapidly rising progesterone.',
-      'Breast tenderness and increased urination are among the earliest physical changes.',
-      'The first prenatal visit and dating ultrasound typically occur around 8–12 weeks.',
+      'Extreme tiredness, tender breasts, nausea or an upset stomach (morning sickness), mood swings and needing to pass urine more often are all common.',
+      'A missed period is a clear sign of pregnancy.',
+      'Most of these discomforts ease as pregnancy progresses, and some people feel none of them.',
     ],
   },
   {
     name: 'Second Trimester',
-    weeks: 'Weeks 13–26',
+    weeks: '14 weeks 0 days to 27 weeks 6 days',
     emoji: '🌿',
     color: 'border-emerald-200 dark:border-emerald-800 bg-emerald-50 dark:bg-emerald-900/20',
     badge: 'bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-400',
     babyHighlights: [
-      'Week 16: The baby can make facial expressions and starts to develop fingerprints.',
-      'Week 18–20: Anatomy scan ultrasound — often when sex can be determined.',
-      'Week 20: You may begin to feel movement ("quickening") — most feel this between 16–24 weeks.',
-      'Week 24: The baby reaches "viability" — the point at which survival outside the womb becomes possible with medical support.',
-      'Week 26: Eyes are opening. The baby responds to sounds from outside the womb.',
+      'Week 16: Skin begins to form, the baby makes sucking motions and is about 4 to 5 inches long.',
+      'Week 20: The baby is more active, can hear and swallow, and is about 6 inches long. Eyebrows, eyelashes and nails have formed.',
+      'Week 24: Footprints and fingerprints have formed, and the baby sleeps and wakes regularly. The lungs are formed but do not yet work.',
+      'Most people first feel the baby move between 16 and 24 weeks. A first-time parent may not feel movement until after 20 weeks.',
     ],
     momHighlights: [
-      'Most people feel significantly better in the second trimester — energy returns, nausea fades.',
-      'A visible baby bump typically appears during this period.',
-      'The anatomy scan at 18–20 weeks checks for structural abnormalities.',
-      'Glucose screening for gestational diabetes is typically done around week 24–28.',
+      'Most people find the second trimester easier than the first, as nausea and tiredness often fade.',
+      'Your abdomen expands as the baby grows. Body aches, stretch marks and skin changes are common.',
+      'In England the NHS offers a screening ultrasound scan (the 20-week scan) between 18 weeks 0 days and 20 weeks 6 days.',
     ],
   },
   {
     name: 'Third Trimester',
-    weeks: 'Weeks 27–40',
+    weeks: '28 weeks 0 days to birth',
     emoji: '🌳',
     color: 'border-indigo-200 dark:border-indigo-800 bg-indigo-50 dark:bg-indigo-900/20',
     badge: 'bg-indigo-100 text-indigo-700 dark:bg-indigo-900/40 dark:text-indigo-400',
     babyHighlights: [
-      'Week 28: Brain development accelerates rapidly. Rapid eye movement (REM) sleep patterns can first be seen around this time.',
-      'Week 32: Bones are fully formed but still soft. The baby is practising breathing.',
-      'Week 36: Most babies turn head-down in preparation for birth.',
-      'Week 38: Considered "early term" — lungs and brain are still maturing.',
-      'Week 40: The estimated due date. Full term is 39 weeks through 40 weeks and 6 days.',
+      'Week 32: The bones are fully formed but still soft, the eyes can open and close, and the baby practises breathing movements. The baby is about 15 to 17 inches long.',
+      'Week 36: The protective coating called vernix gets thicker and body fat increases. The baby is about 16 to 19 inches long.',
+      'Week 39: ACOG calls 39 weeks 0 days to 40 weeks 6 days full term.',
+      'Near the due date most babies turn head down for birth.',
     ],
     momHighlights: [
-      'Braxton Hicks contractions become more frequent — practice contractions preparing the uterus.',
-      'Back pain, pelvic pressure, and sleep difficulty increase as the baby grows.',
-      'Prenatal appointments become weekly in the final month.',
-      'The cervix begins to efface (thin) and dilate in preparation for labour.',
+      'Shortness of breath, heartburn, swelling, trouble sleeping and needing the toilet more often are common as the baby grows.',
+      'Contractions can be a sign of real or false labor.',
+      'The cervix becomes thinner and softer (effacing) as the due date nears.',
     ],
   },
 ];
 
 const weekMilestones = [
-  { week: 4, milestone: 'Positive pregnancy test possible; embryo implants' },
-  { week: 6, milestone: 'Heartbeat detectable on ultrasound' },
-  { week: 8, milestone: 'All major organs begin forming' },
-  { week: 10, milestone: 'Fingers and toes distinct; fetal stage begins around week 11' },
-  { week: 12, milestone: 'First trimester ends; miscarriage risk drops' },
-  { week: 16, milestone: 'Facial expressions appear; fingerprints develop' },
-  { week: 20, milestone: 'Anatomy scan; movement felt ("quickening")' },
-  { week: 24, milestone: 'Viability threshold — survival possible with support' },
-  { week: 28, milestone: 'Third trimester begins; REM sleep starts' },
-  { week: 32, milestone: 'Bones formed; baby practises breathing' },
-  { week: 36, milestone: 'Baby turns head-down; considered "late preterm"' },
-  { week: 37, milestone: 'Early term — lungs near maturity' },
-  { week: 39, milestone: 'Full term begins' },
+  { week: 8, milestone: 'Heart beats with a regular rhythm; the embryo becomes a fetus at the end of week 8' },
+  { week: 12, milestone: 'Nerves and muscles work together; baby can make a fist' },
+  { week: 16, milestone: 'Skin begins to form; baby makes sucking motions' },
+  { week: 20, milestone: 'Baby is more active, can hear and swallow; halfway through the pregnancy' },
+  { week: 24, milestone: 'Fingerprints and footprints formed; lungs formed but not yet working' },
+  { week: 32, milestone: 'Bones fully formed but soft; practice breathing movements' },
+  { week: 37, milestone: 'Early term begins (ACOG)' },
+  { week: 39, milestone: 'Full term begins (ACOG)' },
   { week: 40, milestone: 'Estimated due date' },
-  { week: 42, milestone: 'Post-term; induction typically considered' },
+  { week: 41, milestone: 'Late term begins (ACOG)' },
+  { week: 42, milestone: 'Post-term begins (ACOG)' },
 ];
 
 const faqSchema = {
@@ -104,7 +94,7 @@ const faqSchema = {
       name: 'How do doctors calculate how many weeks pregnant I am?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Pregnancy is measured from the first day of your last menstrual period (LMP), not from the date of conception. This means you are technically considered "pregnant" for two weeks before conception actually occurs. If you have irregular cycles or are unsure of your LMP, an early ultrasound (before 14 weeks) can date the pregnancy very accurately using the size of the embryo or fetus.',
+        text: 'Pregnancy is measured from the first day of your last menstrual period (LMP), not from the date of conception. This means you are technically considered "pregnant" for two weeks before conception actually occurs. ACOG notes that the first 2 weeks counted at the start of pregnancy are a convention: you are not yet pregnant during them. If your cycles are irregular or you are unsure of your LMP, your care provider may use an ultrasound, ideally in the first trimester, to estimate the due date.',
       },
     },
     {
@@ -112,7 +102,7 @@ const faqSchema = {
       name: 'What is a due date and how accurate is it?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'A due date is calculated as 40 weeks (280 days) from the first day of the last menstrual period. Only about 5% of babies are born on their exact due date. Most births happen within a couple of weeks either side of the due date. The due date is best understood as the midpoint of a likely birth window rather than a precise prediction.',
+        text: 'A due date is calculated as 40 weeks (280 days) from the first day of the last menstrual period. The due date is an estimate. Pregnancy normally lasts between 37 and 42 weeks, and it is common to give birth before or after the due date (NHS).',
       },
     },
     {
@@ -120,7 +110,7 @@ const faqSchema = {
       name: 'What does "full term" mean?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Full term is defined as 39 weeks 0 days to 40 weeks 6 days. "Early term" is 37–38 weeks, "late term" is 41 weeks, and "post-term" is 42 weeks or beyond. Babies born before 37 weeks are considered premature (preterm). The brain and lungs continue to mature significantly between weeks 37 and 40, which is why "full term" was redefined to 39 weeks in 2013.',
+        text: 'Full term is defined as 39 weeks 0 days to 40 weeks 6 days. "Early term" is 37–38 weeks, "late term" is 41 weeks, and "post-term" is 42 weeks or beyond. ACOG and the Society for Maternal-Fetal Medicine introduced these labels in 2013 because outcomes, especially breathing problems, vary depending on when within the old 5-week "term" range a baby is born.',
       },
     },
     {
@@ -128,7 +118,7 @@ const faqSchema = {
       name: 'When do I find out the sex of my baby?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'The anatomy scan ultrasound, typically done between 18 and 20 weeks, is when fetal sex can usually be determined visually — though it depends on the baby\'s position. Non-invasive prenatal testing (NIPT) blood tests, which screen for chromosomal conditions, can also reveal fetal sex as early as 10 weeks. Chorionic villus sampling (CVS) and amniocentesis can determine sex earlier still but are invasive and typically reserved for higher-risk pregnancies.',
+        text: 'The Office on Women\'s Health notes that a person who has an ultrasound in the second trimester or later might be able to find out the baby\'s sex, depending on the baby\'s position. Cell-free DNA blood screening, which ACOG describes as a screen for chromosome conditions, can include sex chromosome results if you ask for them. Ask your care provider what is offered where you live.',
       },
     },
     {
@@ -136,7 +126,7 @@ const faqSchema = {
       name: 'How many weeks pregnant is 9 months?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'This is where the calendar gets confusing. Pregnancy is 40 weeks, but calendar months are not equal in length. 40 weeks works out to approximately 9 months and 1 week. Pregnancy is typically divided into three trimesters of roughly 13 weeks each — not three months each. Healthcare providers universally use weeks as the primary unit because months are imprecise.',
+        text: 'This is where the calendar gets confusing. Pregnancy is 40 weeks, but calendar months are not equal in length. 40 weeks works out to approximately 9 months and 1 week. Pregnancy is divided into three trimesters, which ACOG defines by weeks rather than by calendar months. Pregnancy is measured in weeks because months vary in length.',
       },
     },
     {
@@ -144,7 +134,7 @@ const faqSchema = {
       name: 'What is the viability threshold in pregnancy?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'The viability threshold — the point at which a fetus can potentially survive outside the womb with intensive medical support — is generally considered to be around 22–24 weeks. Survival rates improve dramatically with each additional week: survival rates with intensive care rise steeply between 22 and 28 weeks, and by 28 weeks most babies survive. Exact figures vary by hospital and country, and the policy on starting intensive care also varies. Ask your care provider about the numbers where you live.',
+        text: 'There is no single threshold. ACOG describes weeks 20 through 25 and 6 days as the periviable period, and says survival depends on many factors beyond gestational age, including sex, genetics, weight, circumstances around delivery and the availability of neonatal intensive care. Even with all of these considered, survival cannot be predicted with certainty. Ask your care provider about the numbers where you live.',
       },
     },
   ],
@@ -202,14 +192,13 @@ export default function HowManyWeeksPregnant() {
               <strong>The standard method:</strong> Pregnancy is counted from the first day of
               your last menstrual period (LMP) — <em>not</em> from the date of conception. Because
               ovulation and conception happen approximately two weeks after your period begins,
-              you are considered &ldquo;2 weeks pregnant&rdquo; at the moment of conception.
+              you are counted as about 2 weeks pregnant at the moment of conception.
             </p>
           </div>
           <p className="text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
-            This system was standardised before modern medicine could pinpoint ovulation, and it
-            persists because LMP is reliably known while the exact date of conception usually
-            is not. If your cycles are irregular or you conceived via IVF, your doctor will use
-            an early ultrasound to date the pregnancy instead.
+            This convention persists because the LMP date is usually known while the exact date of
+            conception usually is not. If your LMP is uncertain, your care provider may use an
+            ultrasound, ideally in the first trimester, to estimate the due date.
           </p>
           <div className="rounded-xl border border-slate-200 dark:border-slate-700 overflow-hidden">
             <div className="bg-slate-50 dark:bg-slate-800/60 px-4 py-2 text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wide">
@@ -218,12 +207,12 @@ export default function HowManyWeeksPregnant() {
             <div className="divide-y divide-slate-200 dark:divide-slate-700">
               {[
                 ['Your LMP date', 'Week 0 (pregnancy week 1 begins)'],
-                ['Ovulation / Conception', 'Around week 2–3'],
-                ['Positive pregnancy test', 'Around week 4–5'],
-                ['End of first trimester', 'Week 12–13'],
-                ['Anatomy scan', 'Week 18–20'],
-                ['End of second trimester', 'Week 26–27'],
-                ['Full term begins', 'Week 39'],
+                ['Ovulation / Conception', 'About 2 weeks after the LMP'],
+                ['End of first trimester', '13 weeks 6 days (ACOG)'],
+                ['Second trimester', '14 weeks 0 days to 27 weeks 6 days (ACOG)'],
+                ['NHS 20-week scan (England)', '18 weeks 0 days to 20 weeks 6 days'],
+                ['Third trimester begins', '28 weeks 0 days (ACOG)'],
+                ['Full term begins', '39 weeks 0 days'],
                 ['Due date', 'Week 40 (40 weeks from LMP)'],
               ].map(([event, timing]) => (
                 <div key={event} className="flex justify-between px-4 py-3 text-sm">
@@ -316,15 +305,11 @@ export default function HowManyWeeksPregnant() {
           <p className="text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
             People often ask &ldquo;how many months pregnant am I?&rdquo; — and the honest answer
             is that months are a messy unit for pregnancy. Calendar months range from 28 to 31
-            days, which means &ldquo;three months pregnant&rdquo; could mean anywhere from 12 to
-            14 weeks depending on how you count. A 40-week pregnancy spans approximately nine
-            calendar months and one week — which is why people sometimes say &ldquo;ten months.&rdquo;
+            days, so a month count is imprecise.
           </p>
           <p className="text-slate-600 dark:text-slate-400 leading-relaxed">
-            Weeks are precise: every prenatal appointment, test, and guideline is referenced to
-            a specific week. If your midwife says your anatomy scan is at 20 weeks, she means
-            exactly 20 weeks from your LMP — no ambiguity. This is why healthcare providers,
-            books, and apps universally use weeks rather than months.
+            Clinical guidance such as the ACOG and NHS pages cited below is written in weeks (and
+            days), for example 39 weeks 0 days, which is why this guide uses weeks.
           </p>
         </section>
 
