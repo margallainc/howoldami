@@ -203,6 +203,13 @@ export default function HowManyWeeksPregnant() {
             conception usually is not. If your LMP is uncertain, your care provider may use an
             ultrasound, ideally in the first trimester, to estimate the due date.
           </p>
+          <p className="text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+            Working backwards from a due date instead? The{' '}
+            <Link href="/conception-calculator" className="text-indigo-600 dark:text-indigo-400 font-medium hover:underline">
+              conception date calculator
+            </Link>{' '}
+            gives a rough estimate of when conception likely occurred, using the same conventions.
+          </p>
           <div className="rounded-xl border border-slate-200 dark:border-slate-700 overflow-hidden">
             <div className="bg-slate-50 dark:bg-slate-800/60 px-4 py-2 text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wide">
               Quick Reference
