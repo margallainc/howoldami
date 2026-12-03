@@ -27,7 +27,7 @@ const faqs = [
   },
   {
     q: 'Is Pluto included?',
-    a: 'Yes, listed as a dwarf planet. Since its reclassification in 2006 Pluto is not officially a planet, but its 248-Earth-year orbit makes it a fun extreme: almost nobody has lived a single Pluto year.',
+    a: 'Yes, listed as a dwarf planet. NASA describes Pluto as once the ninth planet, now reclassified as a dwarf planet in the Kuiper Belt. Its orbit takes about 248 Earth years (NASA fact sheet: 90,560 days), so no one has lived a single Pluto year.',
   },
   {
     q: 'What about days on other planets?',
@@ -82,6 +82,15 @@ export default function Page() {
             </details>
           ))}
         </div>
+      </section>
+
+      <section className="mt-16 max-w-2xl text-sm text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-xl mb-3">Sources</h2>
+        <p className="mb-3">Orbital periods are sidereal orbit periods in Earth days from the NASA Goddard Space Flight Center planetary fact sheets. Venus rotation period (243 Earth days) is from the same fact sheet.</p>
+        <ul className="list-disc pl-5 space-y-1">
+          <li><a className="underline" href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/" target="_blank" rel="noopener noreferrer">NASA NSSDC: Planetary Fact Sheet</a> (individual sheets for Mercury, Venus, Mars, Jupiter, Saturn, Uranus, Neptune and Pluto)</li>
+          <li><a className="underline" href="https://science.nasa.gov/dwarf-planets/pluto/" target="_blank" rel="noopener noreferrer">NASA Science: Pluto</a></li>
+        </ul>
       </section>
 
       <RelatedTools current="/planet-age-calculator" />
