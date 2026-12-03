@@ -83,6 +83,13 @@ export default function Page() {
         </div>
       </section>
 
+      <section className="mt-16 max-w-2xl text-sm text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-xl mb-3">Sources</h2>
+        <ul className="list-disc pl-5 space-y-1">
+          <li><a className="underline" href="https://www.timeanddate.com/date/leapyear.html" target="_blank" rel="noopener noreferrer">timeanddate.com: Leap years - rules, the tropical year (365.242189 days) and century exceptions</a></li>
+        </ul>
+      </section>
+
       <RelatedTools current="/leap-year-calculator" />
     </>
   );

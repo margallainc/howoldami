@@ -116,6 +116,16 @@ export default function Page() {
         </div>
       </section>
 
+      <section className="mt-16 max-w-2xl text-sm text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-xl mb-3">Sources</h2>
+        <p className="mb-3">Holidays are computed from the official rules: US federal holidays (5 U.S.C. 6103), Canada&apos;s federal statutory holidays, and England &amp; Wales bank holidays (GOV.UK, including one-off moves such as the 2022 Platinum Jubilee).</p>
+        <ul className="list-disc pl-5 space-y-1">
+          <li><a className="underline" href="https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/" target="_blank" rel="noopener noreferrer">US Office of Personnel Management: Federal holidays</a></li>
+          <li><a className="underline" href="https://www.canada.ca/en/revenue-agency/services/tax/public-holidays.html" target="_blank" rel="noopener noreferrer">Government of Canada: Public holidays</a></li>
+          <li><a className="underline" href="https://www.gov.uk/bank-holidays" target="_blank" rel="noopener noreferrer">GOV.UK: Bank holidays (England and Wales)</a></li>
+        </ul>
+      </section>
+
       <RelatedTools current="/business-days-calculator" />
     </>
   );

@@ -83,6 +83,14 @@ export default function Page() {
         </div>
       </section>
 
+      <section className="mt-16 max-w-2xl text-sm text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-xl mb-3">Sources</h2>
+        <p className="mb-3">Day numbers count days from January 1 (day 1). Leap-year behavior follows the Gregorian calendar rules.</p>
+        <ul className="list-disc pl-5 space-y-1">
+          <li><a className="underline" href="https://www.timeanddate.com/date/leapyear.html" target="_blank" rel="noopener noreferrer">timeanddate.com: Leap years and the Gregorian calendar rules</a></li>
+        </ul>
+      </section>
+
       <RelatedTools current="/day-of-year-calculator" />
     </>
   );

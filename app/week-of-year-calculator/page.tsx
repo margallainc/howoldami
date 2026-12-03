@@ -83,6 +83,14 @@ export default function Page() {
         </div>
       </section>
 
+      <section className="mt-16 max-w-2xl text-sm text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-xl mb-3">Sources</h2>
+        <p className="mb-3">Week numbers follow the ISO 8601 week date system: weeks run Monday to Sunday, and week 1 is the week containing the year&apos;s first Thursday (equivalently, January 4).</p>
+        <ul className="list-disc pl-5 space-y-1">
+          <li><a className="underline" href="https://www.iso.org/iso-8601-date-and-time-format.html" target="_blank" rel="noopener noreferrer">ISO: ISO 8601 date and time format</a></li>
+        </ul>
+      </section>
+
       <RelatedTools current="/week-of-year-calculator" />
     </>
   );
