@@ -69,6 +69,8 @@ export const POSTS: Record<string, PostMeta> = {
       { label: 'United Nations: World Population Prospects', url: 'https://population.un.org/wpp/' },
       { label: 'CDC NCHS: U.S. life expectancy fell again in 2021', url: 'https://www.cdc.gov/nchs/pressroom/releases/20221222.html' },
       { label: 'Fadnes et al. (2022), PLOS Medicine: Estimating impact of food choices on life expectancy', url: 'https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1003889' },
+      { label: 'WHO Global Health Observatory API, indicator WHOSIS_000001 (life expectancy at birth)', url: 'https://ghoapi.azureedge.net/api/WHOSIS_000001' },
+      { label: 'National Research Council and Institute of Medicine (2013): U.S. Health in International Perspective', url: 'https://www.ncbi.nlm.nih.gov/books/NBK115854/' },
     ],
     related: ['milestone-birthdays', 'heartbeats-in-a-lifetime', 'what-generation-am-i'],
     tool: { href: '/life-expectancy-calculator', label: 'Life Expectancy Calculator' },
