@@ -31,7 +31,7 @@ const faqs = [
   },
   {
     q: 'Is the birthstone list the same everywhere?',
-    a: 'No. Trade organizations keep slightly different lists. The American Gem Trade Association also lists bloodstone for March, and older traditional lists differ from the modern one. The list on this page is the modern Jewelers of America list used in the United States.',
+    a: 'No. Trade and traditional lists differ: bloodstone appears as a March stone on some lists, and older traditional lists differ from the modern one. The list on this page is the modern Jewelers of America list used in the United States.',
   },
 ];
 
@@ -90,6 +90,16 @@ export default function Page() {
             </details>
           ))}
         </div>
+      </section>
+
+      <section className="mt-16 max-w-2xl text-sm text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-xl mb-3">Sources</h2>
+        <p className="mb-3">The list shown is the official US modern birthstone list, created in 1912 by the American National Retail Jewelers Association (now Jewelers of America) and updated in 1952, 2002 and 2016. Gem facts are from the Gemological Institute of America.</p>
+        <ul className="list-disc pl-5 space-y-1">
+          <li><a className="underline" href="https://jewelers.org/education/birthstones" target="_blank" rel="noopener noreferrer">Jewelers of America: Birthstones (the official list)</a></li>
+          <li><a className="underline" href="https://nationaljeweler.com/articles/5244-ja-agta-add-spinel-as-august-birthstone" target="_blank" rel="noopener noreferrer">National Jeweler: JA, AGTA add spinel as August birthstone (2016, with the 1912/1952/2002 history)</a></li>
+          <li><a className="underline" href="https://www.gia.edu/birthstones" target="_blank" rel="noopener noreferrer">Gemological Institute of America: Birthstones for each month</a></li>
+        </ul>
       </section>
 
       <RelatedTools current="/birthstone-calculator" />
