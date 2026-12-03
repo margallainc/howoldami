@@ -5,6 +5,7 @@ import DarkModeToggle from './components/DarkModeToggle';
 import Link from 'next/link';
 import Script from 'next/script';
 import BreadcrumbSchema from './components/BreadcrumbSchema';
+import SiteAd from './components/SiteAd';
 import ConsentBanner from './components/ConsentBanner';
 import CookieSettingsButton from './components/CookieSettingsButton';
 
@@ -153,6 +154,7 @@ gtag('config', 'G-BY5MGZ569J');`}
         <main className="max-w-5xl mx-auto px-6 sm:px-8 py-12 sm:py-16">
           <BreadcrumbSchema />
           {children}
+          <SiteAd />
         </main>
 
         {/* ── Footer ── */}
