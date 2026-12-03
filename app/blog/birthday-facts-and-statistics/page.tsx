@@ -3,12 +3,12 @@ import dates from '../../sitemap-dates.json';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '18 Birthday Facts and Statistics',
+  title: '19 Birthday Facts and Statistics',
   description:
     "The most common birthday, the birthday problem, birth month and health research, and more, each with the source behind it.",
   alternates: { canonical: '/blog/birthday-facts-and-statistics' },
   openGraph: {
-    title: '18 Birthday Facts and Statistics',
+    title: '19 Birthday Facts and Statistics',
     description:
       "Birthday statistics with sources: the most common birthday, odds of a shared birthday, birth month and health research, and more.",
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
@@ -50,7 +50,7 @@ const facts = [
     num: '06',
     category: "Health",
     fact: "One large Swiss study found slightly more deaths on birthdays than expected.",
-    detail: "Researchers at the University of Zurich analysed more than two million deaths and reported a small excess of deaths on the person's birthday, partly linked to suicide, accidents and alcohol-related deaths. It is a statistical finding about groups, and other datasets may differ. Source: Ajdacic-Gross et al., 2012, International Journal of Biometeorology.",
+    detail: "Researchers at the University of Zurich analysed Swiss death records from 1969 to 2008 and found about 13.8% more deaths on a person's birthday than expected, mainly from cardiovascular and cerebrovascular diseases, suicides and accidents. It is a statistical finding about groups, and other datasets may differ. Source: Ajdacic-Gross et al., 2012, Annals of Epidemiology.",
   },
   {
     num: '07',
@@ -143,7 +143,7 @@ export default function BirthdayFactsAndStatistics() {
             '@type': 'Article',
             datePublished: '2026-03-15',
             dateModified: (dates as Record<string, string>)['/blog/birthday-facts-and-statistics'],
-            headline: '18 Birthday Facts and Statistics',
+            headline: '19 Birthday Facts and Statistics',
             description:
               'Birthday facts and statistics with sources: the birthday problem, birth month and disease research, the relative age effect, and more.',
             url: 'https://secondsalive.com/blog/birthday-facts-and-statistics',
@@ -169,7 +169,7 @@ export default function BirthdayFactsAndStatistics() {
           Birthdays
         </span>
         <h1 className="text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white mb-4 leading-tight">
-          18 Birthday Facts and Statistics, Checked Against Sources
+          19 Birthday Facts and Statistics, Checked Against Sources
         </h1>
         <p className="text-lg text-slate-500 dark:text-slate-400">8 min read</p>
       </div>
