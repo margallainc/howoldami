@@ -37,7 +37,7 @@ const CHRONOTYPES = [
     min: 0,
     max: 3,
     description:
-      "You're a natural early riser who dominates the morning hours. Your energy peaks before noon, making mornings your most productive time. Lions tend to wind down early and rarely burn the midnight oil.",
+      "You naturally wake early and feel most alert in the morning. You tend to wind down early in the evening.",
     bedtime: '9:00 PM',
     wakeTime: '5:30 AM',
   },
@@ -46,7 +46,7 @@ const CHRONOTYPES = [
     min: 4,
     max: 7,
     description:
-      'You follow the solar cycle, most active during daylight hours with energy peaking late morning. Bears represent about 55% of the population, making this the most common chronotype. Sleep comes easily and reliably.',
+      'You feel most alert during daylight hours, with energy peaking late morning.',
     bedtime: '10:30 PM',
     wakeTime: '7:00 AM',
   },
@@ -55,7 +55,7 @@ const CHRONOTYPES = [
     min: 8,
     max: 10,
     description:
-      "You're a night owl whose mind truly comes alive after dark. Wolves hit their cognitive peak in the late afternoon and struggle with early morning starts. Creative energy runs strongest well into the evening.",
+      "You naturally stay up late and feel most alert in the afternoon and evening. Early starts are hard for you.",
     bedtime: '12:30 AM',
     wakeTime: '8:00 AM',
   },
@@ -64,7 +64,7 @@ const CHRONOTYPES = [
     min: 11,
     max: 12,
     description:
-      "A light, easily disrupted sleeper with an active mind that resists shutting down. Dolphins are often high achievers with a tendency toward perfectionism — which is both a strength and the reason sleep doesn't come easily.",
+      "A light sleeper who is easily woken and finds it hard to switch off. If sleep rarely comes easily, a healthcare provider can help.",
     bedtime: '11:30 PM',
     wakeTime: '6:30 AM',
   },
@@ -239,8 +239,9 @@ export default function SleepCalculator() {
           What&apos;s your sleep type?
         </h2>
         <p className="text-[var(--muted)] text-sm leading-relaxed max-w-xl mb-12">
-          Answer four questions to find your chronotype — the biological sleep pattern you were
-          born with.
+          Four quick questions about when you naturally feel awake and sleepy. This is an informal
+          quiz, not a validated test, and the animal names are popular labels, not medical categories.
+          It only suggests a starting schedule.
         </p>
 
         <div className="space-y-10">
