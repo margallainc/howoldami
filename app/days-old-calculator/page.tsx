@@ -52,6 +52,22 @@ const faqSchema = {
     },
     {
       '@type': 'Question',
+      name: 'How many days are in 10 years?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'A decade has 3,652 days when it contains two leap days and 3,653 days when it contains three. For example, 1 January 2001 to 1 January 2011 is 3,652 days, and 1 January 2000 to 1 January 2010 is 3,653 days. Multiplying 10 by 365.25 gives 3,652.5, which is the average.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'How long is 1,000 days?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: '1,000 days is 2 years and about 9 months (1,000 ÷ 365.25 = 2.74 years), or 142 weeks and 6 days. Your 1,000th day of life falls a little before your third birthday.',
+      },
+    },
+    {
+      '@type': 'Question',
       name: 'Does the calculator account for leap years?',
       acceptedAnswer: {
         '@type': 'Answer',
