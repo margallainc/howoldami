@@ -139,7 +139,11 @@ export default function HeartbeatsInALifetime() {
           </div>
         </div>
         <p>
-          This calculation uses a resting heart rate throughout, which is a simplification: during exercise, stress, fever, or excitement your heart rate climbs, and during deep sleep it falls. The same arithmetic over a 78-year lifespan gives about 2.9 billion beats. Treat every figure here as an estimate, because your own total depends on your actual heart rate through life.
+          This calculation uses a resting heart rate throughout, which is a simplification: during exercise, stress, fever, or excitement your heart rate climbs, and during deep sleep it falls. The same arithmetic over a 78-year lifespan gives about 2.9 billion beats. Treat every figure here as an estimate, because your own total depends on your actual heart rate through life. If you want to wake up at the end of a sleep cycle rather than in the middle of one, the{' '}
+          <Link href="/sleep" className="text-indigo-600 dark:text-indigo-400 font-medium hover:underline">
+            sleep cycle calculator
+          </Link>{' '}
+          works out the best bedtime or wake-up time.
         </p>
 
         <h2 className="text-2xl font-bold text-slate-900 dark:text-white mt-10">
