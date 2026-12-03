@@ -27,7 +27,7 @@ export const TOOLS = [
   { href: '/date-calculator', label: 'Date Calculator', note: 'Add or subtract days, weeks, months or years from a date' },
   { href: '/day-of-year-calculator', label: 'Day of Year', note: 'The day number for today or any date' },
   { href: '/leap-year-calculator', label: 'Leap Year', note: 'Check any year and find the next leap year' },
-  { href: '/conception-calculator', label: 'Conception Date', note: 'Estimated conception date from a due date or birth date' },
+  { href: '/conception-calculator', label: 'Conception Date', note: 'A rough conception estimate from a due date' },
   { href: '/golden-birthday-calculator', label: 'Golden Birthday', note: 'The year your age matches your birth date' },
   { href: '/planet-age-calculator', label: 'Planet Age', note: 'Your age in the years of every planet' },
   { href: '/sleep', label: 'Sleep Cycle', note: 'Bedtime and wake-up times that fit whole sleep cycles' },
