@@ -233,6 +233,17 @@ export default function BirthdayFactsAndStatistics() {
           </Link>{' '}
           shows your age on every planet in the solar system.
         </p>
+        <p>
+          Fact #3 above noted that Christmas Day and New Year&apos;s Day are among the least common birthdays in the U.S. records. If you know someone born on either date, the{' '}
+          <Link href="/christmas-countdown" className="text-indigo-600 dark:text-indigo-400 font-medium hover:underline">
+            Christmas countdown
+          </Link>{' '}
+          and{' '}
+          <Link href="/new-year-countdown" className="text-indigo-600 dark:text-indigo-400 font-medium hover:underline">
+            New Year countdown
+          </Link>{' '}
+          track the days, hours and seconds live.
+        </p>
 
         <h2 className="text-2xl font-bold text-slate-900 dark:text-white mt-10">
           The Birthday Paradox Explained
