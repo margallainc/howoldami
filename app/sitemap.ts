@@ -1,6 +1,14 @@
 import type { MetadataRoute } from 'next';
+import dates from './sitemap-dates.json';
 
 const BASE = 'https://secondsalive.com';
+
+// Per-route last-modified dates, regenerated from git history by
+// scripts/gen-sitemap-dates.mjs on every build (prebuild hook).
+const lastmod = (path: string): { lastModified?: string } => {
+  const d = (dates as Record<string, string>)[path];
+  return d ? { lastModified: d } : {};
+};
 
 // Indexable pages only. /age-in-days redirects, so it is excluded.
 const calculators = [
@@ -58,10 +66,10 @@ const info = ['tools', 'embed', 'about', 'contact', 'privacy-policy', 'terms-of-
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
-    { url: BASE, changeFrequency: 'weekly', priority: 1 },
-    ...calculators.map((p) => ({ url: `${BASE}/${p}`, changeFrequency: 'monthly' as const, priority: 0.8 })),
-    { url: `${BASE}/blog`, changeFrequency: 'weekly' as const, priority: 0.7 },
-    ...blogPosts.map((p) => ({ url: `${BASE}/blog/${p}`, changeFrequency: 'monthly' as const, priority: 0.6 })),
-    ...info.map((p) => ({ url: `${BASE}/${p}`, changeFrequency: 'yearly' as const, priority: 0.3 })),
+    { url: BASE, ...lastmod('/'), changeFrequency: 'weekly', priority: 1 },
+    ...calculators.map((p) => ({ url: `${BASE}/${p}`, ...lastmod(`/${p}`), changeFrequency: 'monthly' as const, priority: 0.8 })),
+    { url: `${BASE}/blog`, ...lastmod('/blog'), changeFrequency: 'weekly' as const, priority: 0.7 },
+    ...blogPosts.map((p) => ({ url: `${BASE}/blog/${p}`, ...lastmod(`/blog/${p}`), changeFrequency: 'monthly' as const, priority: 0.6 })),
+    ...info.map((p) => ({ url: `${BASE}/${p}`, ...lastmod(`/${p}`), changeFrequency: 'yearly' as const, priority: 0.3 })),
   ];
 }
