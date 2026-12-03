@@ -99,6 +99,7 @@ export default function Home() {
         <p className="text-[var(--muted)] text-base sm:text-lg max-w-xl leading-relaxed">
           Enter your date of birth. Every second of your existence — counted, measured, and made visible.
         </p>
+        <p className="mt-4 text-sm text-[var(--muted)]">Counting down? <Link href="/christmas-countdown" className="underline hover:text-[var(--gold)]">Days until Christmas</Link> · <Link href="/new-year-countdown" className="underline hover:text-[var(--gold)]">Days until New Year</Link></p>
       </section>
 
       {/* ── Calculator ── */}

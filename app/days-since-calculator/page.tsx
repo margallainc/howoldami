@@ -64,7 +64,7 @@ export default function Page() {
       <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
         <h2 className="font-display text-[var(--text)] text-2xl">One date, two directions</h2>
         <p>
-          A days-since counter measures the stretch between a date and today. Pick something in the past, like the day you got married or started a job, and you get the days, weeks and the years-months-days span since then. Pick something ahead, like a trip or a deadline, and the same field becomes a countdown.
+          A days-since counter measures the stretch between a date and today. Pick something in the past, like the day you got married or started a job, and you get the days, weeks and the years-months-days span since then. Pick something ahead, like a trip or a deadline, and the same field becomes a countdown. For the two biggest countdowns of the season there are dedicated pages: the <Link href="/christmas-countdown" className="underline">Christmas countdown</Link> and the <Link href="/new-year-countdown" className="underline">New Year countdown</Link>.
         </p>
         <p>
           The count handles leap years on its own, so a span crossing February 29 stays exact. To count between two arbitrary dates instead of against today, use the <Link href="/days-between-dates" className="underline">days between dates calculator</Link>. To count down to a birthday, use the <Link href="/next-birthday-countdown" className="underline">birthday countdown</Link>.

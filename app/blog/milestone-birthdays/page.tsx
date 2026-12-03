@@ -242,6 +242,13 @@ export default function MilestoneBirthdays() {
         </p>
 
         <h2 className="text-2xl font-bold text-slate-900 dark:text-white mt-10">
+          The Golden Birthday
+        </h2>
+        <p>
+          One milestone is personal rather than round: your golden birthday, the year your age matches the day of the month you were born. Born on the 12th, it is your 12th birthday; born on the 31st, your 31st. The <Link href="/golden-birthday-calculator" className="underline">golden birthday calculator</Link> finds yours, with the weekday and a countdown.
+        </p>
+
+        <h2 className="text-2xl font-bold text-slate-900 dark:text-white mt-10">
           Frequently Asked Questions
         </h2>
 

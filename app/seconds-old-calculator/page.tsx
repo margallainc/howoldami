@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import RelatedTools from '../components/RelatedTools';
 import AgeCalculator from '../components/AgeCalculator';
 
@@ -121,6 +122,9 @@ export default function SecondsOldCalculator() {
         </p>
         <p>
           One billion seconds is 1,000,000,000 seconds. Written out, it is a number that looks astronomical. Yet it describes a perfectly ordinary human lifespan milestone. The number one trillion seconds, by contrast, equals approximately 31,700 years — predating the existence of writing by more than 26,000 years. A trillion seconds of human life has never been lived.
+        </p>
+        <p>
+          Seconds measure a life on Earth, where one year is one orbit of the Sun. Counted in the years of another planet, your age is different again: the <Link href="/planet-age-calculator" className="underline">planet age calculator</Link> shows it for Mercury through Neptune.
         </p>
 
         <h2 className="font-display text-[var(--text)] text-2xl pt-4">What Is a Second, Exactly?</h2>

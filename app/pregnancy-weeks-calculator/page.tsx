@@ -63,7 +63,7 @@ export default function Page() {
 
       <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
         <h2 className="font-display text-[var(--text)] text-2xl">How pregnancy weeks are counted</h2>
-        <p>Pregnancy is measured from the first day of the last menstrual period, even though conception happens about two weeks later. ACOG notes that these extra two weeks are counted at the start of a pregnancy when you are not yet pregnant. The due date is 40 weeks (280 days) from that day. Providers count in weeks because calendar months vary in length.</p>
+        <p>Pregnancy is measured from the first day of the last menstrual period, even though conception happens about two weeks later. ACOG notes that these extra two weeks are counted at the start of a pregnancy when you are not yet pregnant. The due date is 40 weeks (280 days) from that day. Providers count in weeks because calendar months vary in length. Working backward from a due date instead? The <Link href="/conception-calculator" className="underline">conception estimate</Link> applies the same 280-day convention in reverse.</p>
         <p>For what happens in each week and trimester, read the <Link href="/blog/how-many-weeks-pregnant-am-i" className="underline">pregnancy weeks, trimesters and milestones guide</Link>. For other date math, try the <Link href="/days-between-dates" className="underline">days between dates</Link> or <Link href="/" className="underline">exact age calculator</Link>.</p>
       </section>
 

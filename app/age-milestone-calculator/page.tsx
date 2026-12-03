@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import MilestoneTool from '../components/MilestoneTool';
 import RelatedTools from '../components/RelatedTools';
 
@@ -99,6 +100,7 @@ export default function AgeMilestonePage() {
         <h2 className="font-display text-[var(--text)] text-2xl">Which Milestones Are Worth Marking</h2>
         <p>Round numbers of days land in your late 20s (10,000), early 40s (15,000) and mid 50s (20,000). The billionth second falls about eight months after your 31st birthday. A thousand weeks is about 19 years, and 4,000 weeks is roughly 77 years, a figure often used when people talk about how short a lifetime is in weeks.</p>
         <p>These are arithmetic milestones, not predictions. They say nothing about how long you will live.</p>
+        <p>One milestone this list does not include is your golden birthday, the year your age matches the day of the month you were born. The <Link href="/golden-birthday-calculator" className="underline">golden birthday calculator</Link> finds it, with a countdown.</p>
       </section>
 
       <section className="mt-16 max-w-2xl">
