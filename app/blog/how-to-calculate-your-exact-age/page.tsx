@@ -74,7 +74,7 @@ export default function HowToCalculateExactAge() {
                 name: 'How many hours old am I?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'Multiply your total days alive by 24. A 30-year-old is approximately 262,800 hours old. Our hours old calculator provides this instantly with your exact birthdate.',
+                  text: 'Multiply your total days alive by 24. A 30-year-old is approximately 262,980 hours old. Our hours old calculator provides this instantly with your exact birthdate.',
                 },
               },
             ],
@@ -259,7 +259,7 @@ export default function HowToCalculateExactAge() {
           </li>
           <li className="flex gap-3">
             <span className="mt-1.5 w-2 h-2 rounded-full bg-indigo-400 flex-shrink-0"></span>
-            <div><strong className="text-slate-900 dark:text-white">Hours</strong> reveal the staggering volume of lived experience. A 40-year-old has had over 350,000 hours of consciousness to fill.</div>
+            <div><strong className="text-slate-900 dark:text-white">Hours</strong> reveal the staggering volume of lived experience. A 40-year-old has been alive for over 350,000 hours.</div>
           </li>
           <li className="flex gap-3">
             <span className="mt-1.5 w-2 h-2 rounded-full bg-indigo-400 flex-shrink-0"></span>
@@ -276,7 +276,7 @@ export default function HowToCalculateExactAge() {
             { q: 'How do I calculate my exact age?', a: 'Subtract your birth year from the current year, then adjust: if your birthday hasn\'t occurred this year yet, subtract 1. For days, count the actual calendar days between your birthdate and today (our calculator does this instantly).' },
             { q: 'How many days old am I?', a: 'Use our days old calculator for an exact answer. As a reference: a 25-year-old is approximately 9,131 days old; a 30-year-old approximately 10,957; a 40-year-old approximately 14,610.' },
             { q: 'How do leap years affect age calculation?', a: 'For day-based calculations, leap years are automatically included when you count actual calendar days. For year-based calculations, note that one year is not always exactly 365 days — it averages 365.25, which is why precise calculators use date subtraction rather than multiplying years by 365.' },
-            { q: 'How many hours old am I?', a: 'Multiply your days alive by 24. At 30 years old, you are approximately 262,968 hours old. Use our hours old calculator for your exact number.' },
+            { q: 'How many hours old am I?', a: 'Multiply your days alive by 24. At 30 years old, you are approximately 262,980 hours old. Use our hours old calculator for your exact number.' },
             { q: 'How many seconds old am I?', a: 'Multiply your hours by 3,600. You cross the billion-second mark at approximately 31 years, 8 months old (1,000,000,000 seconds = 11,574 days). Our age calculator shows your live second count.' },
             { q: 'What is the most accurate way to calculate age?', a: 'The most accurate method is to compute the difference in milliseconds between your exact birth timestamp and the current moment, then convert to whichever unit you want. This handles leap years, month variations, and daylight saving time automatically.' },
           ].map((faq) => (
