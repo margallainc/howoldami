@@ -226,6 +226,14 @@ export default function BirthdayFactsAndStatistics() {
           })}
         </div>
 
+        <p>
+          A birthday is really the anniversary of one full orbit around the Sun. On Mercury, where a year lasts about 88 Earth days, you would have celebrated more than four times as many of them. The{' '}
+          <Link href="/planet-age-calculator" className="text-indigo-600 dark:text-indigo-400 font-medium hover:underline">
+            planet age calculator
+          </Link>{' '}
+          shows your age on every planet in the solar system.
+        </p>
+
         <h2 className="text-2xl font-bold text-slate-900 dark:text-white mt-10">
           The Birthday Paradox Explained
         </h2>
