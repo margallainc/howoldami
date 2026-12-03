@@ -77,6 +77,21 @@ export default function NextBirthdayCountdown() {
         }}
       />
 
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'WebApplication',
+            name: 'Next Birthday Countdown',
+            url: 'https://secondsalive.com/next-birthday-countdown',
+            applicationCategory: 'UtilityApplication',
+            operatingSystem: 'Any',
+            offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+          }),
+        }}
+      />
+
       {/* Hero */}
       <section className="mb-16 sm:mb-20 pt-4 sm:pt-8">
         <p className="text-[var(--muted)] text-xs tracking-[0.35em] uppercase mb-8 sm:mb-10">

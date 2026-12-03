@@ -72,6 +72,21 @@ export default function WhatDayWasIBorn() {
         }}
       />
 
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'WebApplication',
+            name: 'What Day Was I Born Calculator',
+            url: 'https://secondsalive.com/what-day-was-i-born',
+            applicationCategory: 'UtilityApplication',
+            operatingSystem: 'Any',
+            offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+          }),
+        }}
+      />
+
       {/* Hero */}
       <section className="mb-16 sm:mb-20 pt-4 sm:pt-8">
         <p className="text-[var(--muted)] text-xs tracking-[0.35em] uppercase mb-8 sm:mb-10">
