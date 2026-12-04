@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import AgeCalculator from '../components/AgeCalculator';
+import Link from 'next/link';
 import RelatedTools from '../components/RelatedTools';
 
 export const metadata: Metadata = {
@@ -177,6 +178,11 @@ export default function LifeExpectancyCalculator() {
           ))}
         </div>
       </section>
+
+      <p className="mt-12 text-sm text-[var(--muted)] leading-relaxed max-w-2xl">
+        Want the full country rankings and the factors behind the differences? Read{' '}
+        <Link href="/blog/life-expectancy-by-country" className="underline">life expectancy by country</Link>, with sources.
+      </p>
 
       <RelatedTools current="/life-expectancy-calculator" />
     </>
