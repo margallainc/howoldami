@@ -3,13 +3,13 @@ import SleepCalculator from './SleepCalculator';
 
 
 export const metadata: Metadata = {
-  title: 'Sleep Cycle Calculator: Best Bedtime and Wake-Up Time',
+  title: 'Sleep Calculator: Bedtime and Wake-Up Times by Cycle',
   description:
-    'Find a bedtime or wake-up time that fits whole sleep cycles of about 90 minutes. Includes what NIH, CDC and AASM say about how much sleep adults need.',
+    'Sleep cycle calculator: enter a wake-up time or bedtime to get times that fit whole 90-minute cycles. Adjustable fall-asleep time. Sources: NIH, CDC, AASM.',
   alternates: { canonical: '/sleep' },
   robots: { index: true, follow: true },
   openGraph: {
-    title: 'Sleep Cycle Calculator: Best Bedtime and Wake-Up Time',
+    title: 'Sleep Calculator: Bedtime and Wake-Up Times by Cycle',
     description:
       'Find a bedtime or wake-up time that fits whole sleep cycles of about 90 minutes, with sources from NIH, CDC and AASM.',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
