@@ -81,7 +81,7 @@ const articles = [
   },
   {
     slug: 'birthday-facts-and-statistics',
-    title: '18 Birthday Facts and Statistics, Checked Against Sources',
+    title: '19 Birthday Facts and Statistics, Checked Against Sources',
     description:
       "The most common birthday, the birthday problem, birth month and health research, and more, each with its source.",
     category: 'Birthdays',

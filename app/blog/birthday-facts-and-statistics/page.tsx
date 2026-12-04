@@ -176,8 +176,22 @@ export default function BirthdayFactsAndStatistics() {
 
       <div className="prose prose-slate dark:prose-invert max-w-none space-y-6 text-slate-600 dark:text-slate-400">
 
-        <p className="text-lg leading-relaxed">
-          Birthdays are one of the most universal human experiences — every person on the planet has one, and virtually every culture marks them in some way. Behind the cake and candles, there is a surprisingly deep body of science, statistics, and psychology. Here are some of the most fascinating things researchers have found about the day we were born.
+        <div className="rounded-xl border border-slate-200 dark:border-slate-700 p-5 my-6 not-prose">
+          <h2 className="text-base font-semibold text-slate-900 dark:text-white mb-2">The short answers</h2>
+          <ul className="list-disc pl-5 space-y-1.5 text-sm text-slate-600 dark:text-slate-400">
+            <li><strong>Most common U.S. birthday:</strong> September 9th, in U.S. birth records for 1994 to 2014 (fact 1).</li>
+            <li><strong>Rarest birthday:</strong> February 29th, about 1 person in 1,461 (fact 2).</li>
+            <li><strong>Shared-birthday odds:</strong> 23 people give a better than 50% chance that two share a birthday (fact 4).</li>
+            <li><strong>Longest verified life:</strong> Jeanne Calment, 122 years and 164 days (fact 14).</li>
+            <li><strong>Births worldwide:</strong> roughly 350,000 to 380,000 a day (fact 12).</li>
+          </ul>
+        </div>
+
+        <p className="leading-relaxed">
+          Below are 19 birthday facts, grouped by topic, each with the source or study behind it. For deeper reads on three of the themes, see{' '}
+          <Link href="/blog/birth-month-personality" className="underline">birth month and personality research</Link>,{' '}
+          <Link href="/blog/zodiac-sign-by-birthday" className="underline">zodiac signs by birthday</Link> and{' '}
+          <Link href="/blog/milestone-birthdays" className="underline">milestone birthdays</Link>.
         </p>
 
         <div className="bg-rose-50 dark:bg-rose-900/20 border border-rose-200 dark:border-rose-800 rounded-xl p-5 my-8">
