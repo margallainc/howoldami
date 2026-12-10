@@ -98,6 +98,12 @@ export default function AgeDifferencePage() {
         <p>Exact differences come up in family trees and genealogy research, in comparing school year cohorts, and when a form asks for the age of a second person on a particular date. For legal ages and eligibility, use the official rules that apply to you. This tool shows the arithmetic and is not legal advice.</p>
       </section>
 
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">Gaps in Months: When Babies Are Involved</h2>
+        <p>For adults a gap is counted in years, but for infants the same gap in months can be enormous. Two babies born three months apart are at different developmental stages: one may be rolling over while the other is not yet holding up their head. Parents comparing milestones, and paediatricians checking them, work in months for the first two years for exactly this reason. The total-months figure in the result is the one to use.</p>
+        <p>The same logic applies to school entry. In systems with a single annual cut-off, children born eleven months apart can be classmates, while children born days apart either side of the cut-off land in different years. An exact gap tells you which situation you are in far better than ages in whole years.</p>
+      </section>
+
 
       <section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>
