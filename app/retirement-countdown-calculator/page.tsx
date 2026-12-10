@@ -92,6 +92,12 @@ export default function Page() {
         <p>Retiring earlier or later changes your income, not just the date, so use this as a countdown and speak to a qualified adviser for financial decisions. This site does not give financial advice.</p>
       </section>
 
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">Turning the Countdown Into a Plan</h2>
+        <p>The working-days figure is the one that surprises people. A 30-year-old planning to retire at 65 has about 9,100 working days left, and roughly 910 two-week pay periods. Framed that way, a pension contribution is a small, countable decision repeated a known number of times, which is easier to act on than an abstract percentage.</p>
+        <p>The countdown also answers the questions that come up near the date: how many paycheques are left before the last one, whether a project will finish before you do, and how many working days remain to hand things over. For the days from today to any other goal, the <a href="/days-since-calculator" className="underline">days until calculator</a> works the same way.</p>
+      </section>
+
       <section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>
         <div className="divide-y divide-[var(--border)]">
