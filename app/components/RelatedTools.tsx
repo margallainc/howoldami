@@ -43,7 +43,16 @@ export const TOOLS = [
 ];
 
 export default function RelatedTools({ current, limit = 6 }: { current: string; limit?: number }) {
-  const items = TOOLS.filter((t) => t.href !== current).slice(0, limit);
+  const others = TOOLS.filter((t) => t.href !== current);
+  // Deterministic rotation: each page shows the `limit` tools listed right
+  // after itself (wrapping), so every tool earns RelatedTools links from the
+  // pages before it instead of every page linking the same first six.
+  const idx = TOOLS.findIndex((t) => t.href === current);
+  const start = idx < 0 ? 0 : (idx + 1) % others.length;
+  const items = Array.from(
+    { length: Math.min(limit, others.length) },
+    (_, i) => others[(start + i) % others.length],
+  );
   return (
     <section className="mt-20" aria-labelledby="related-tools">
       <p id="related-tools" className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">
