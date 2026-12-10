@@ -71,6 +71,19 @@ export default function Page() {
         </p>
       </section>
 
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">When date arithmetic comes up</h2>
+        <p><strong>Deadlines stated as a duration.</strong> Contracts, return windows and legal notices are often written as "30 days from the date of purchase" or "90 days after signing". The exact end date depends on the months crossed, which is where mental arithmetic goes wrong. A 90-day window that starts in February is shorter in real terms than one that starts in August.</p>
+        <p><strong>Medication and treatment schedules.</strong> Prescriptions and physiotherapy plans are commonly set in weeks. If a course starts on a Wednesday and runs six weeks, the last dose is the Wednesday five weeks and six days later, not "sometime next month".</p>
+        <p><strong>Events measured in months.</strong> A six-month review, a three-month check-in, a one-year anniversary: these shift by whole calendar months, which clamp at month ends. Starting 31 August and adding six months lands on 28 or 29 February, because no 31 February exists.</p>
+      </section>
+
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">Days versus months: the two traps</h2>
+        <p>The first trap is assuming a month has a fixed length. "Add one month" from 31 January is ambiguous by hand but has one answer here: the last day of February. The calculator always clamps to a real date rather than rolling into the next month.</p>
+        <p>The second trap is counting inclusively. If something is due "in 7 days", today is day 0 and the deadline is 7 days later. Counting today as day 1 shortens every deadline by one. When a deadline carries a cost, check which convention the other side uses; the <Link href="/days-between-dates" className="underline">days between dates calculator</Link> shows both counts.</p>
+      </section>
+
       <section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>
         <div className="divide-y divide-[var(--border)]">
