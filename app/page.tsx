@@ -161,6 +161,21 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ── About this site ── */}
+      <section className="mt-24 sm:mt-28 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <p className="text-xs tracking-[0.3em] uppercase">About this site</p>
+        <h2 className="font-display text-[var(--text)] text-2xl">One question, answered properly</h2>
+        <p>
+          Seconds Alive exists to answer a deceptively simple question: how old am I, exactly? Not in rounded years, but in the units that actually pass: days, hours, minutes, seconds. The calculator above counts from midnight on your birth date to this moment, updating every second, and handles the awkward parts of the calendar for you, leap years, uneven month lengths and all.
+        </p>
+        <p>
+          Everything runs in your browser. Your birth date is never sent to a server, stored, or shared, which is why the site works offline once loaded and why there is nothing to delete later. The life expectancy figures use published WHO data; the astronomy uses NASA orbit periods; the calculators show their working in plain language under each tool, with sources listed where numbers come from outside your own dates.
+        </p>
+        <p>
+          Around the main calculator sit more than thirty focused tools: counting down to birthdays and holidays, converting between age units, working out zodiac signs, generations and milestones like your billionth second. The <Link href="/blog" className="underline hover:text-[var(--gold)]">blog</Link> goes deeper on the science and history behind the numbers, from birth-month research to how leap years keep the calendar honest.
+        </p>
+      </section>
+
       {/* ── FAQ ── */}
       <section className="mt-24 sm:mt-28">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-8">
