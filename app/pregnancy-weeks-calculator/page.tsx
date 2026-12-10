@@ -4,12 +4,12 @@ import PregnancyTool from '../components/PregnancyTool';
 import RelatedTools from '../components/RelatedTools';
 
 export const metadata: Metadata = {
-  title: 'How Many Weeks Pregnant Am I? Pregnancy Calculator',
+  title: 'Pregnancy Calculator: How Many Weeks Pregnant Am I + Due Date',
   description:
-    'Enter the first day of your last period to see how many weeks pregnant you are, your trimester, estimated due date and time to go. Free, instant, no sign-up.',
+    'Work out how many weeks pregnant you are from the first day of your last period. See your trimester, estimated due date and time to go. Free, instant, no sign-up.',
   alternates: { canonical: '/pregnancy-weeks-calculator' },
   openGraph: {
-    title: 'How Many Weeks Pregnant Am I? Pregnancy Calculator',
+    title: 'Pregnancy Calculator: How Many Weeks Pregnant Am I + Due Date',
     description: 'Weeks pregnant, trimester and estimated due date from your last period date.',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
   },
