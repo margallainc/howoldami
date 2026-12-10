@@ -87,6 +87,12 @@ export default function Page() {
         <p>These are the commonly published tropical zodiac ranges. For personality notes, ruling planets and compatible signs for each one, read the <Link href="/blog/zodiac-sign-by-birthday" className="underline">zodiac sign by birthday guide</Link>. To see how long you have been alive, try the <Link href="/" className="underline">exact age calculator</Link> or count the days to your <Link href="/next-birthday-countdown" className="underline">next birthday</Link>.</p>
       </section>
 
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">Why your sign is not where the constellation is</h2>
+        <p>The dates above come from the tropical zodiac, which fixed each sign to the seasons about two thousand years ago: Aries begins at the March equinox, Cancer at the June solstice. Since then the Earth&apos;s axis has precessed, so the Sun on 1 April is no longer in the constellation Aries; it is in Pisces. Astronomers and sidereal astrologers use the shifted positions, Western horoscopes use the seasonal ones, and the two systems now differ by almost a full sign.</p>
+        <p>The constellations also fail to fit the tidy twelve-slice picture. The Sun spends about 45 days in Virgo but only 7 in Scorpius, and it passes through a thirteenth constellation, Ophiuchus, for about 18 days each year. The equal 30-degree signs are a calendar convention, which is why cusp birthdays are unambiguous here: the ranges above decide the sign either way.</p>
+      </section>
+
       <section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>
         <div className="divide-y divide-[var(--border)]">
