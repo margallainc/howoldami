@@ -68,11 +68,22 @@ export default function Page() {
       <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
         <h2 className="font-display text-[var(--text)] text-2xl">Counting down to January 1</h2>
         <p>
-          The big number counts whole calendar days from today to New Year\u2019s Day, so it matches the answer you would get from crossing days off a calendar. Under it, the clock counts the hours, minutes and seconds left until midnight, when the day count ticks down by one.
+          The number is the count of midnights left in the year: on 30 December it reads 2, one for the 30th and one for the 31st. Under it, the clock counts the hours, minutes and seconds left until midnight, when the day count ticks down by one.
         </p>
         <p>
           To count down to any other date, like a trip, a deadline or a holiday, use the <Link href="/days-since-calculator" className="underline">days until calculator</Link>. For the weekday of any date, past or future, try the <Link href="/what-day-was-i-born" className="underline">day of the week calculator</Link>.
         </p>
+      </section>
+
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">Using the days that are left</h2>
+        <p>The last stretch of the year has its own deadlines. Tax-year items in many countries close on 31 December: charitable donations, retirement contributions where the deadline is year-end, and flexible spending accounts that expire. Anything dated "by end of year" lands on this countdown whether it feels urgent or not.</p>
+        <p>It is also when people draft resolutions. The research on behaviour change is unglamorous: specific, small commitments outlast sweeping ones. "Walk twenty minutes after lunch" survives February far more often than "get fit". The countdown is a good trigger for picking the one change, not the ten.</p>
+      </section>
+
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">Why January 1 starts the year</h2>
+        <p>The Romans moved the start of the year to 1 January in 153 BC, so newly elected consuls took office then; January is named for Janus, the two-faced god who looks back and forward at once. Medieval Europe drifted to other start dates, including 25 March, and England only returned to 1 January in 1752 when it adopted the Gregorian calendar. The Gregorian new year is the one this countdown tracks; other calendars keep their own, from Lunar New Year in January or February to Nowruz at the spring equinox.</p>
       </section>
 
       <section className="mt-16 max-w-2xl">
