@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   description:
     'Add a free age milestone calculator to your website or blog with one line of code. Visitors enter a birth date and see when they reach 10,000 days, 1 billion seconds and more.',
   alternates: { canonical: '/embed' },
+  robots: { index: false },
 };
 
 const SNIPPET = `<iframe src="https://secondsalive.com/embed/milestone.html" title="Age milestone calculator" width="100%" height="620" style="border:1px solid #ddd;max-width:480px" loading="lazy"></iframe>
