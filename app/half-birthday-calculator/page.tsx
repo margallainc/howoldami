@@ -67,6 +67,35 @@ export default function Page() {
         <p>For the real birthday, see the <Link href="/next-birthday-countdown" className="underline">next birthday countdown</Link>, and for your age in months the <Link href="/months-old-calculator" className="underline">age in months calculator</Link>.</p>
       </section>
 
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">Why people celebrate half birthdays</h2>
+        <p><strong>Summer birthdays at school.</strong> Children born in June, July or August rarely get a classroom celebration because school is out. Many schools and clubs mark the half birthday instead, so a July child gets a December day with their class.</p>
+        <p><strong>A milestone for babies.</strong> Six months is a real developmental checkpoint: many babies sit without support, start solids and sleep longer stretches around it. The half birthday is a natural date for the six-month photos and the paediatric checkup that often lands nearby.</p>
+        <p><strong>A smaller, easier party.</strong> A half birthday carries none of the pressure of the real one. People use it as an excuse for a low-key dinner or a half-themed joke: half a cake, half a candle, a present half wrapped.</p>
+        <p><strong>A mid-year check-in.</strong> Six months after a birthday is a good moment to look at the goals set on the day itself, with half the year still left to act on them.</p>
+      </section>
+
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">Half birthday dates by birth date</h2>
+        <p>For birthdays on the 1st to the 28th, the half birthday is the same day six months later. Later dates shift when the target month is shorter:</p>
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="text-left text-[var(--muted)] border-b border-[var(--border)]">
+              <th className="py-2 pr-4 font-normal">Born on</th>
+              <th className="py-2 font-normal">Half birthday</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">15 March</td><td className="py-2 text-[var(--text)]">15 September</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">31 August</td><td className="py-2 text-[var(--text)]">28 or 29 February (last day of the month)</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">31 October</td><td className="py-2 text-[var(--text)]">30 April</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">31 December</td><td className="py-2 text-[var(--text)]">30 June</td></tr>
+            <tr><td className="py-2 pr-4 text-[var(--text)]">29 February</td><td className="py-2 text-[var(--text)]">29 August</td></tr>
+          </tbody>
+        </table>
+        <p>Notice that a 29 February birthday has an ordinary half birthday: 29 August exists every year. It is the August-born who borrow the short month.</p>
+      </section>
+
       <section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>
         <div className="divide-y divide-[var(--border)]">
