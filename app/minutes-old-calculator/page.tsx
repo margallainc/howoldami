@@ -135,6 +135,12 @@ export default function MinutesOldCalculator() {
         <p>To see your own milestone dates, such as 10,000 days or your billionth second, use the <a href="/age-milestone-calculator" className="underline">age milestone calculator</a>. For the same count in other units, there are calculators for <a href="/seconds-old-calculator" className="underline">seconds</a>, <a href="/hours-old-calculator" className="underline">hours</a> and <a href="/days-old-calculator" className="underline">days</a>.</p>
       </section>
 
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">Where minutes are the natural unit</h2>
+        <p>Minutes are how daily life is actually budgeted. A commute is 40 minutes, a meeting 30, a workout 45. Health guidance is written in minutes too: the commonly cited target is 150 minutes of moderate activity per week, a figure that divides neatly into five 30-minute sessions. Seeing your age in minutes makes the unit feel personal: a million minutes is about 1.9 years, so most adults have lived tens of millions of them.</p>
+        <p>The live tick is the point of the page. Watching the count climb one by one shows time passing at the exact rate you experience it, which no yearly figure can do. It takes just under 694 days to reach a million minutes, so a two-year-old is already past it.</p>
+      </section>
+
       <section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>
         <div className="divide-y divide-[var(--border)]">
