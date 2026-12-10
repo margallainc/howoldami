@@ -83,6 +83,13 @@ export default function Page() {
         <p>Forms often ask for your age on a set date: the first day of a school year, a race, a program cut-off or a closing date. Planning questions work the same way, such as how old you will be in a given year or at a future event. For legal ages and eligibility, follow the rules of the organisation that sets the cut-off. This tool shows the arithmetic and is not legal advice.</p>
       </section>
 
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">Everyday Uses</h2>
+        <p><strong>School and sport cut-offs.</strong> Youth leagues and school entry usually group children by age on a fixed date, often 1 September or 31 December. Two children a week apart can land in different year groups, so parents check the exact age on the cut-off before registering.</p>
+        <p><strong>Insurance and finance.</strong> Premiums and eligibility often depend on age at the policy start date or at the end of a term, not age today. Running the date through the calculator before you sign avoids surprises in either direction.</p>
+        <p><strong>Looking backwards.</strong> The same arithmetic answers questions about the past: how old a grandparent was when they emigrated, how old you were when a favourite team won, or what age a historical figure reached. Any date on or after the birth date works.</p>
+      </section>
+
       <section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>
         <div className="divide-y divide-[var(--border)]">
