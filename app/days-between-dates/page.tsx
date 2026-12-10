@@ -98,6 +98,13 @@ export default function DaysBetweenDatesPage() {
         <p>The calculator uses calendar dates in UTC, so a daylight saving change can never add or remove a day. Years from 1800 to 2200 are supported, and leap years follow the Gregorian rule: divisible by 4, except century years not divisible by 400.</p>
       </section>
 
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">Where This Count Gets Used</h2>
+        <p><strong>Rentals and stays.</strong> Hotels and car rentals count nights inclusively at both ends of the stay. A booking from the 10th to the 14th is four nights, which is the inclusive count. Getting the convention wrong by one is the most common booking mistake.</p>
+        <p><strong>Interest, fees and grace periods.</strong> Banks and contracts usually count actual calendar days, and the convention (include the start, include the end, or neither) is written into the fine print. When a payment penalty is at stake, match the count to the contract wording, not to habit.</p>
+        <p><strong>Project spans.</strong> A task that "runs 3 to 5 May" spans three calendar days of effort. Reporting it as two (the exclusive count) understates the work and shifts every later deadline. Teams that agree on one convention avoid the recurring off-by-one argument.</p>
+      </section>
+
 
       <section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>
