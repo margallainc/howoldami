@@ -71,6 +71,34 @@ export default function Page() {
         </p>
       </section>
 
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">Golden birthday ages by birth date</h2>
+        <p>Your golden birthday age is simply the day of the month you were born. A few examples:</p>
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="text-left text-[var(--muted)] border-b border-[var(--border)]">
+              <th className="py-2 pr-4 font-normal">Born on the</th>
+              <th className="py-2 pr-4 font-normal">Golden birthday</th>
+              <th className="py-2 font-normal">Stage of life</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">1st</td><td className="py-2 pr-4 text-[var(--text)]">Age 1</td><td className="py-2 text-[var(--text)]">First birthday</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">7th</td><td className="py-2 pr-4 text-[var(--text)]">Age 7</td><td className="py-2 text-[var(--text)]">Primary school</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">16th</td><td className="py-2 pr-4 text-[var(--text)]">Age 16</td><td className="py-2 text-[var(--text)]">Sweet sixteen</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">21st</td><td className="py-2 pr-4 text-[var(--text)]">Age 21</td><td className="py-2 text-[var(--text)]">Doubles with a milestone birthday in the US</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">25th</td><td className="py-2 pr-4 text-[var(--text)]">Age 25</td><td className="py-2 text-[var(--text)]">Mid-twenties</td></tr>
+            <tr><td className="py-2 pr-4 text-[var(--text)]">31st</td><td className="py-2 pr-4 text-[var(--text)]">Age 31</td><td className="py-2 text-[var(--text)]">The longest possible wait</td></tr>
+          </tbody>
+        </table>
+        <p>Nobody waits past 31, because no month has more than 31 days. That upper limit is part of the charm: every golden birthday happens in the first third of life.</p>
+      </section>
+
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">If yours has already passed</h2>
+        <p>Most people born early in the month only learn the term as adults, long after the day itself. The usual fixes: celebrate the golden birthday of a child, niece or nephew instead, or mark the reverse version some families use, the birthday when your age matches the last two digits of your birth year. Someone born in 1995 gets that one at 95, so the day-of-month version remains the realistic one.</p>
+      </section>
+
       <section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>
         <div className="divide-y divide-[var(--border)]">
