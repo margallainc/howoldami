@@ -71,6 +71,12 @@ export default function Page() {
         </p>
       </section>
 
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">Who uses week numbers</h2>
+        <p>Week numbers are working infrastructure. Manufacturers plan production and delivery by week (&quot;ships week 14&quot;), because a week is precise enough for logistics and robust to weekends and holidays. Schools and universities number teaching weeks. Finance and payroll teams reconcile in weekly periods, and many European diaries print the week number beside every week of the year.</p>
+        <p>The edge cases are the reason a calculator exists. 1 January 2027 is a Friday, so it belongs to ISO week 53 of 2026, not week 1 of 2027. The US convention (weeks starting Sunday, week 1 contains January 1) and the ISO convention disagree by a week around New Year, which is why software that mixes them occasionally books meetings into the wrong week. This page follows ISO 8601 throughout.</p>
+      </section>
+
       <section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>
         <div className="divide-y divide-[var(--border)]">
