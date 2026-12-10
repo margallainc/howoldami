@@ -71,6 +71,19 @@ export default function Page() {
         </p>
       </section>
 
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">Where the 280-day rule comes from</h2>
+        <p>The convention is known as Naegele&apos;s rule, used in obstetrics since the early 1800s: take the first day of the last period, add one year, subtract three months and add seven days. It assumes a 28-day cycle with ovulation on day 14, so conception lands about 266 days before the due date. The rule survives because it needs nothing more than a date most people can recall.</p>
+        <p>Real pregnancies rarely follow the textbook. Only a small share of babies arrive on their exact due date; most arrive within a window of about two weeks on either side. Clinicians treat the due date as the centre of a range, and an early ultrasound, which measures the embryo directly, is the check that tightens the range.</p>
+      </section>
+
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">What moves the estimate</h2>
+        <p><strong>Cycle length.</strong> The rule assumes 28 days. A 35-day cycle ovulates about a week later, shifting the likely conception date and the due date by the same amount. Many calculators, including clinical ones, adjust for a stated cycle length.</p>
+        <p><strong>Irregular cycles and uncertain dates.</strong> If the last period date is a guess, every date derived from it is a guess too. That is the most common reason a first-trimester ultrasound moves a due date.</p>
+        <p><strong>Conception itself is a window.</strong> An egg is fertile for roughly a day, but sperm survive several days, so the practical conception window runs about five to six days. Any tool that names a single date is picking the centre of that window.</p>
+      </section>
+
       <section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>
         <div className="divide-y divide-[var(--border)]">
