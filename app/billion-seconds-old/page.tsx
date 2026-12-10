@@ -127,6 +127,33 @@ export default function Page() {
         <BirthYearTable />
       </section>
 
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">Putting a Billion Seconds in Perspective</h2>
+        <p>A billion is hard to picture. Counting out loud at one number per second, with no breaks for sleep, reaching a billion would take just under 32 years. A billion seconds ago from today, the world was about 31 years and 8 months younger: for most adults that is the difference between their current life and their childhood or their parents&apos; early years.</p>
+        <p>The same arithmetic explains why a billion-second birthday sneaks up on people. It arrives only about eight months after the 31st birthday, which itself rarely gets a party. People who track it usually find out after the fact, so a growing number of birthday calendars now include it alongside the real birthday.</p>
+      </section>
+
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">The Milestones on the Way to a Billion</h2>
+        <p>A billion seconds is the headline number, but the round figures before it arrive surprisingly early. Each is ten times the last:</p>
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="text-left text-[var(--muted)] border-b border-[var(--border)]">
+              <th className="py-2 pr-4 font-normal">Milestone</th>
+              <th className="py-2 font-normal">Age when you reach it</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">1 million seconds</td><td className="py-2 text-[var(--text)]">11 days, 13 hours</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">10 million seconds</td><td className="py-2 text-[var(--text)]">About 3 months and 25 days</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">100 million seconds</td><td className="py-2 text-[var(--text)]">About 3 years and 2 months</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">500 million seconds</td><td className="py-2 text-[var(--text)]">About 15 years and 10 months</td></tr>
+            <tr><td className="py-2 pr-4 text-[var(--text)]">1 billion seconds</td><td className="py-2 text-[var(--text)]">About 31 years and 8 months</td></tr>
+          </tbody>
+        </table>
+        <p>After a billion, the next round number is two billion seconds at roughly 63 years and 5 months. Very few people reach three billion seconds: it takes about 95 years.</p>
+      </section>
+
       <section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>
         <div className="divide-y divide-[var(--border)]">
