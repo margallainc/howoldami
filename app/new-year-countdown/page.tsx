@@ -77,8 +77,8 @@ export default function Page() {
 
       <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
         <h2 className="font-display text-[var(--text)] text-2xl">Using the days that are left</h2>
-        <p>The last stretch of the year has its own deadlines. Tax-year items in many countries close on 31 December: charitable donations, retirement contributions where the deadline is year-end, and flexible spending accounts that expire. Anything dated "by end of year" lands on this countdown whether it feels urgent or not.</p>
-        <p>It is also when people draft resolutions. The research on behaviour change is unglamorous: specific, small commitments outlast sweeping ones. "Walk twenty minutes after lunch" survives February far more often than "get fit". The countdown is a good trigger for picking the one change, not the ten.</p>
+        <p>The last stretch of the year has its own deadlines. Tax-year items in many countries close on 31 December: charitable donations, retirement contributions where the deadline is year-end, and flexible spending accounts that expire. Anything dated &quot;by end of year&quot; lands on this countdown whether it feels urgent or not.</p>
+        <p>It is also when people draft resolutions. The research on behaviour change is unglamorous: specific, small commitments outlast sweeping ones. &quot;Walk twenty minutes after lunch&quot; survives February far more often than &quot;get fit&quot;. The countdown is a good trigger for picking the one change, not the ten.</p>
       </section>
 
       <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">

@@ -102,7 +102,7 @@ export default function DaysBetweenDatesPage() {
         <h2 className="font-display text-[var(--text)] text-2xl">Where This Count Gets Used</h2>
         <p><strong>Rentals and stays.</strong> Hotels and car rentals count nights inclusively at both ends of the stay. A booking from the 10th to the 14th is four nights, which is the inclusive count. Getting the convention wrong by one is the most common booking mistake.</p>
         <p><strong>Interest, fees and grace periods.</strong> Banks and contracts usually count actual calendar days, and the convention (include the start, include the end, or neither) is written into the fine print. When a payment penalty is at stake, match the count to the contract wording, not to habit.</p>
-        <p><strong>Project spans.</strong> A task that "runs 3 to 5 May" spans three calendar days of effort. Reporting it as two (the exclusive count) understates the work and shifts every later deadline. Teams that agree on one convention avoid the recurring off-by-one argument.</p>
+        <p><strong>Project spans.</strong> A task that &quot;runs 3 to 5 May&quot; spans three calendar days of effort. Reporting it as two (the exclusive count) understates the work and shifts every later deadline. Teams that agree on one convention avoid the recurring off-by-one argument.</p>
       </section>
 
 

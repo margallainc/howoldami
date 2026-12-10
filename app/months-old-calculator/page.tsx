@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     q: 'Can I find the age in months on a past or future date?',
-    a: 'Yes. Change the "Age as of" date to any date between 1800 and 2200. This is useful for forms that ask for age in months on a specific date.',
+    a: 'Yes. Change the &quot;Age as of&quot; date to any date between 1800 and 2200. This is useful for forms that ask for age in months on a specific date.',
   },
 ];
 
@@ -81,9 +81,9 @@ export default function Page() {
 
       <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
         <h2 className="font-display text-[var(--text)] text-2xl">When months are the right unit</h2>
-        <p><strong>Babies and toddlers.</strong> Development is tracked in months for the first two years: feeding guidelines, sleep expectations and paediatric checkups are all keyed to age in months. A 14-month-old and a 22-month-old are both "one year old", which is why parents and doctors keep counting months until about 24.</p>
+        <p><strong>Babies and toddlers.</strong> Development is tracked in months for the first two years: feeding guidelines, sleep expectations and paediatric checkups are all keyed to age in months. A 14-month-old and a 22-month-old are both &quot;one year old&quot;, which is why parents and doctors keep counting months until about 24.</p>
         <p><strong>Contracts and subscriptions.</strong> Rental agreements, phone plans and free trials run in calendar months. A twelve-month contract that starts on 14 March ends at the twelve-month mark, and the extra-days figure here shows how far into the current month you are.</p>
-        <p><strong>Pregnancy.</strong> Clinics count weeks, but everyday conversation counts months, which is how the "nine months" figure persists. The two never line up cleanly because months vary in length, one reason the medical convention settled on weeks.</p>
+        <p><strong>Pregnancy.</strong> Clinics count weeks, but everyday conversation counts months, which is how the &quot;nine months&quot; figure persists. The two never line up cleanly because months vary in length, one reason the medical convention settled on weeks.</p>
       </section>
 
       <section className="mt-16 max-w-2xl">

@@ -96,7 +96,7 @@ export default function Page() {
 
       <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
         <h2 className="font-display text-[var(--text)] text-2xl">Why anyone counts days this way</h2>
-        <p>The format is genuinely practical. Manufacturers stamp food and medicine with a Julian-style day number because "day 214" has no month-day ambiguity and no localisation problem. Astronomers use a continuous day count so that time differences are simple subtraction, with no months or leap years to reconcile. And the "share of year gone" figure turns the date into a progress bar: day 91 of 365 means a quarter of the year is spent, which is a brisker way to feel time passing than any calendar grid.</p>
+        <p>The format is genuinely practical. Manufacturers stamp food and medicine with a Julian-style day number because &quot;day 214&quot; has no month-day ambiguity and no localisation problem. Astronomers use a continuous day count so that time differences are simple subtraction, with no months or leap years to reconcile. And the &quot;share of year gone&quot; figure turns the date into a progress bar: day 91 of 365 means a quarter of the year is spent, which is a brisker way to feel time passing than any calendar grid.</p>
       </section>
 
       <section className="mt-16 max-w-2xl">
