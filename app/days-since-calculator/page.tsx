@@ -71,6 +71,14 @@ export default function Page() {
         </p>
       </section>
 
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">What people count from</h2>
+        <p><strong>Streaks and habits.</strong> Days since quitting smoking, days since starting a daily walk, days without soda: a running count is one of the simplest motivators there is. The number only goes up, which is exactly the point.</p>
+        <p><strong>Anniversaries in disguise.</strong> "Days since we met" or "days since we moved in" often surface a round number worth marking: 1,000 days is about two years and nine months, and it passes unnoticed unless someone counts.</p>
+        <p><strong>Practical expiries.</strong> Days since the water filter was changed, since the smoke alarm battery went in, since the last dentist visit. Maintenance advice is usually given in months or years, but the actual question is always "how long has it been?"</p>
+        <p><strong>Counting forward.</strong> The same field works as a countdown for anything with a date: a flight, a concert, a submission deadline. A number in days is easier to act on than a month name, because weekends and holidays are already inside it.</p>
+      </section>
+
       <section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>
         <div className="divide-y divide-[var(--border)]">
