@@ -72,6 +72,36 @@ export default function Page() {
         </p>
       </section>
 
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">How long a year lasts on each planet</h2>
+        <p>The spread is enormous. Mercury laps the Sun four times for every one of ours, while Neptune has completed only one orbit since its discovery in 1846.</p>
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="text-left text-[var(--muted)] border-b border-[var(--border)]">
+              <th className="py-2 pr-4 font-normal">Planet</th>
+              <th className="py-2 pr-4 font-normal">One year</th>
+              <th className="py-2 font-normal">Your age at 30 Earth years</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">Mercury</td><td className="py-2 pr-4 text-[var(--text)]">88 Earth days</td><td className="py-2 text-[var(--text)]">about 124</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">Venus</td><td className="py-2 pr-4 text-[var(--text)]">225 Earth days</td><td className="py-2 text-[var(--text)]">about 49</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">Mars</td><td className="py-2 pr-4 text-[var(--text)]">687 Earth days</td><td className="py-2 text-[var(--text)]">about 16</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">Jupiter</td><td className="py-2 pr-4 text-[var(--text)]">11.9 Earth years</td><td className="py-2 text-[var(--text)]">about 2 and a half</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">Saturn</td><td className="py-2 pr-4 text-[var(--text)]">29.4 Earth years</td><td className="py-2 text-[var(--text)]">about 1</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">Uranus</td><td className="py-2 pr-4 text-[var(--text)]">84 Earth years</td><td className="py-2 text-[var(--text)]">not yet 1</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">Neptune</td><td className="py-2 pr-4 text-[var(--text)]">164.8 Earth years</td><td className="py-2 text-[var(--text)]">not yet 1</td></tr>
+            <tr><td className="py-2 pr-4 text-[var(--text)]">Pluto (dwarf planet)</td><td className="py-2 pr-4 text-[var(--text)]">248 Earth years</td><td className="py-2 text-[var(--text)]">not yet 1</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">Why the ages are so different</h2>
+        <p>A year measures a lap around the Sun, and the farther a planet orbits, the longer the lap and the slower it travels. That is the whole effect: nobody on Mercury is actually ageing faster, the calendar just turns over four times as often. A 30-year-old on Earth has seen about 124 Mercurian birthdays and not yet one Uranian one.</p>
+        <p>Days are a separate quirk. Venus rotates so slowly that its day lasts 243 Earth days, longer than its 225-day year: on Venus the Sun rises less than once per year. The calculator counts years only, using the sidereal orbit periods published by NASA.</p>
+      </section>
+
       <section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>
         <div className="divide-y divide-[var(--border)]">
