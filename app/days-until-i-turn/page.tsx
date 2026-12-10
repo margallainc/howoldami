@@ -83,6 +83,34 @@ export default function Page() {
         <p>People commonly count down to 16, 18, 21, 30, 40, 50, 65 and 70, whether for a driving licence, voting, a legal drinking age, a big birthday or retirement planning. The ages at which rights or benefits start differ by country and sometimes by state or province, so confirm the rule that applies to you. This tool counts calendar days and is not legal advice.</p>
       </section>
 
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">Ways People Use This Countdown</h2>
+        <p><strong>Planning a party.</strong> Big birthdays need lead time. Popular venues and photographers are often booked three to six months out, and guests need notice to arrange travel. Knowing the exact date and weekday of the birthday is the first step: a 40th that falls on a Saturday calls for a different plan than one that falls on a Tuesday.</p>
+        <p><strong>Paperwork that starts on a birthday.</strong> Many applications only open once you reach a certain age: a first driving licence, a pension, senior discounts, or an insurance product priced by age band. Counting the days tells you when you can apply, and some forms ask for your age on the day you sign.</p>
+        <p><strong>Savings and gift goals.</strong> A countdown turns a vague intention into a deadline. If you want to save a set amount by a birthday, divide it by the number of weeks left and you have a weekly target that fits the time you actually have.</p>
+      </section>
+
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">Common Target Ages and What They Mark</h2>
+        <p>The ages people count down to most, and what they usually mark. The exact rules differ by country and sometimes by state or province, so treat this as context, not legal advice.</p>
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="text-left text-[var(--muted)] border-b border-[var(--border)]">
+              <th className="py-2 pr-4 font-normal">Age</th>
+              <th className="py-2 font-normal">What it often marks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">16</td><td className="py-2 text-[var(--text)]">First driving licence in many US states and Canadian provinces</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">18</td><td className="py-2 text-[var(--text)]">Legal adulthood in most countries: voting, contracts, living independently</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">21</td><td className="py-2 text-[var(--text)]">Drinking age in the United States; full car rental eligibility in many places</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">30, 40, 50</td><td className="py-2 text-[var(--text)]">The classic milestone birthdays people plan parties around</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">65</td><td className="py-2 text-[var(--text)]">Traditional retirement age; Medicare in the US, pension rules elsewhere</td></tr>
+            <tr><td className="py-2 pr-4 text-[var(--text)]">100</td><td className="py-2 text-[var(--text)]">The centenary: a telegram from the King in the UK, a card from the President in the US</td></tr>
+          </tbody>
+        </table>
+      </section>
+
       <section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>
         <div className="divide-y divide-[var(--border)]">
