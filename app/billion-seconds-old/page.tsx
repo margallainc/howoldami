@@ -130,7 +130,7 @@ export default function Page() {
       <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
         <h2 className="font-display text-[var(--text)] text-2xl">Putting a Billion Seconds in Perspective</h2>
         <p>A billion is hard to picture. Counting out loud at one number per second, with no breaks for sleep, reaching a billion would take just under 32 years. A billion seconds ago from today, the world was about 31 years and 8 months younger: for most adults that is the difference between their current life and their childhood or their parents&apos; early years.</p>
-        <p>The same arithmetic explains why a billion-second birthday sneaks up on people. It arrives only about eight months after the 31st birthday, which itself rarely gets a party. People who track it usually find out after the fact, so a growing number of birthday calendars now include it alongside the real birthday.</p>
+        <p>The same arithmetic explains why a billion-second birthday sneaks up on people. It arrives only about eight months after the 31st birthday, which itself rarely gets a party, so most people who reach it find out after the fact. The <a href="/age-milestone-calculator" className="underline">age milestone calculator</a> lists the exact date for your own birth date, along with 18 other milestones that pass just as quietly.</p>
       </section>
 
       <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
