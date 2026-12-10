@@ -68,11 +68,24 @@ export default function Page() {
       <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
         <h2 className="font-display text-[var(--text)] text-2xl">Counting down to December 25</h2>
         <p>
-          The big number counts whole calendar days from today to Christmas Day, so it matches the answer you would get from crossing days off a calendar. Under it, the clock counts the hours, minutes and seconds left until midnight, when the day count ticks down by one.
+          The big number is the count of midnights between today and Christmas morning: if today is 20 December, the answer is 5. Under it, the clock counts the hours, minutes and seconds left until midnight, when the day count ticks down by one.
         </p>
         <p>
           People use the countdown to pace gift shopping, shipping orders, travel plans and school breaks. Dates like shipping cut-offs change every year and by carrier, so check those separately. To count down to any other date, like a trip or a birthday, use the <Link href="/days-since-calculator" className="underline">days until calculator</Link>, or the <Link href="/next-birthday-countdown" className="underline">birthday countdown</Link> for your next birthday.
         </p>
+      </section>
+
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">Planning backwards from the 25th</h2>
+        <p>The countdown is most useful as a planning clock. Working backwards from 25 December, the dates that usually matter:</p>
+        <p><strong>Early December.</strong> Cards and international parcels go first; overseas post often needs two to four weeks. Online orders for personalised gifts close around now, since they need production time on top of shipping.</p>
+        <p><strong>Mid December.</strong> The last reliable window for standard domestic post. Carriers publish exact cut-offs each year, and they fall earlier than most people expect: ground shipping for the 25th typically closes around the 18th to 20th, express a day or two later.</p>
+        <p><strong>The final week.</strong> Travel peaks. Airports are busiest on the Friday and Saturday before Christmas when the 25th falls early in the week, and on the days right after it when it falls late. Booking around those days, not on them, is where the saving is.</p>
+      </section>
+
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">Why December 25</h2>
+        <p>The date is traditional rather than recorded: the Bible gives no birth date, and 25 December was settled in Rome by the fourth century. It sits close to the winter solstice in the northern hemisphere, and many older solstice festivals folded into it. Not everyone shares the date: most Orthodox churches celebrate Christmas on 7 January, following the older Julian calendar, and Armenian tradition uses 6 January.</p>
       </section>
 
       <section className="mt-16 max-w-2xl">
