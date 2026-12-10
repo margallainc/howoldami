@@ -71,6 +71,35 @@ export default function Page() {
         </p>
       </section>
 
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">Why the rule exists</h2>
+        <p>A year is not a whole number of days. One orbit of the Sun takes about 365.2422 days, so a calendar with only 365-day years drifts almost a quarter of a day per year. Left alone, the seasons would slide through the calendar by roughly a full month every 128 years, and midsummer would eventually land in December.</p>
+        <p>Adding a day every four years fixes most of the drift but overshoots slightly: 365.25 is a touch longer than 365.2422. Dropping the leap day in three century years out of every four (1700, 1800, 1900 were skipped, 2000 was kept) brings the average year to 365.2425 days, close enough that the calendar stays aligned with the seasons for thousands of years.</p>
+      </section>
+
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">Leap years around now</h2>
+        <p>Every leap year from 1996 to 2048. The century year 2100 is the next one to break the every-four-years pattern: it is divisible by 4 but not by 400, so it will be a common year.</p>
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="text-left text-[var(--muted)] border-b border-[var(--border)]">
+              <th className="py-2 pr-4 font-normal">Decade</th>
+              <th className="py-2 font-normal">Leap years</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">1990s</td><td className="py-2 text-[var(--text)]">1992, 1996</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">2000s</td><td className="py-2 text-[var(--text)]">2000, 2004, 2008</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">2010s</td><td className="py-2 text-[var(--text)]">2012, 2016</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">2020s</td><td className="py-2 text-[var(--text)]">2020, 2024, 2028</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">2030s</td><td className="py-2 text-[var(--text)]">2032, 2036</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">2040s</td><td className="py-2 text-[var(--text)]">2040, 2044, 2048</td></tr>
+            <tr><td className="py-2 pr-4 text-[var(--text)]">Long gap</td><td className="py-2 text-[var(--text)]">2096 to 2104: eight years without a leap day, because 2100 is skipped</td></tr>
+          </tbody>
+        </table>
+        <p>About 1 in 1,461 people is born on 29 February. In non-leap years most celebrate on 28 February or 1 March, and legal systems pick one of the two for official purposes.</p>
+      </section>
+
       <section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>
         <div className="divide-y divide-[var(--border)]">
