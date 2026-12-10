@@ -71,6 +71,34 @@ export default function Page() {
         </p>
       </section>
 
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">Day numbers worth knowing</h2>
+        <p>A handful of dates have day numbers people look up again and again. In a leap year, everything from March onward shifts up by one.</p>
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="text-left text-[var(--muted)] border-b border-[var(--border)]">
+              <th className="py-2 pr-4 font-normal">Date</th>
+              <th className="py-2 pr-4 font-normal">Day (common year)</th>
+              <th className="py-2 font-normal">Day (leap year)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">1 January</td><td className="py-2 pr-4 text-[var(--text)]">1</td><td className="py-2 text-[var(--text)]">1</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">14 February</td><td className="py-2 pr-4 text-[var(--text)]">45</td><td className="py-2 text-[var(--text)]">45</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">1 March</td><td className="py-2 pr-4 text-[var(--text)]">60</td><td className="py-2 text-[var(--text)]">61</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">1 July (mid-year)</td><td className="py-2 pr-4 text-[var(--text)]">182</td><td className="py-2 text-[var(--text)]">183</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">1 October</td><td className="py-2 pr-4 text-[var(--text)]">274</td><td className="py-2 text-[var(--text)]">275</td></tr>
+            <tr className="border-b border-[var(--border)]"><td className="py-2 pr-4 text-[var(--text)]">25 December</td><td className="py-2 pr-4 text-[var(--text)]">359</td><td className="py-2 text-[var(--text)]">360</td></tr>
+            <tr><td className="py-2 pr-4 text-[var(--text)]">31 December</td><td className="py-2 pr-4 text-[var(--text)]">365</td><td className="py-2 text-[var(--text)]">366</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">Why anyone counts days this way</h2>
+        <p>The format is genuinely practical. Manufacturers stamp food and medicine with a Julian-style day number because "day 214" has no month-day ambiguity and no localisation problem. Astronomers use a continuous day count so that time differences are simple subtraction, with no months or leap years to reconcile. And the "share of year gone" figure turns the date into a progress bar: day 91 of 365 means a quarter of the year is spent, which is a brisker way to feel time passing than any calendar grid.</p>
+      </section>
+
       <section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>
         <div className="divide-y divide-[var(--border)]">
