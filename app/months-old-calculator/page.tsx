@@ -79,6 +79,13 @@ export default function Page() {
         <p>For your age in other units, try the <a href="/days-old-calculator" className="underline">days</a>, <a href="/weeks-old-calculator" className="underline">weeks</a> or <a href="/minutes-old-calculator" className="underline">minutes</a> calculators. To get your exact age on a specific date in years, months and days, use the <a href="/age-on-date-calculator" className="underline">age on a date calculator</a>.</p>
       </section>
 
+      <section className="mt-16 max-w-2xl space-y-5 text-[var(--muted)] leading-relaxed">
+        <h2 className="font-display text-[var(--text)] text-2xl">When months are the right unit</h2>
+        <p><strong>Babies and toddlers.</strong> Development is tracked in months for the first two years: feeding guidelines, sleep expectations and paediatric checkups are all keyed to age in months. A 14-month-old and a 22-month-old are both "one year old", which is why parents and doctors keep counting months until about 24.</p>
+        <p><strong>Contracts and subscriptions.</strong> Rental agreements, phone plans and free trials run in calendar months. A twelve-month contract that starts on 14 March ends at the twelve-month mark, and the extra-days figure here shows how far into the current month you are.</p>
+        <p><strong>Pregnancy.</strong> Clinics count weeks, but everyday conversation counts months, which is how the "nine months" figure persists. The two never line up cleanly because months vary in length, one reason the medical convention settled on weeks.</p>
+      </section>
+
       <section className="mt-16 max-w-2xl">
         <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">Questions</p>
         <div className="divide-y divide-[var(--border)]">
