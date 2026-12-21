@@ -111,6 +111,12 @@ export default function Page() {
         <p className="text-[var(--muted)] text-base sm:text-lg max-w-2xl leading-relaxed">
           One billion seconds is 11,574 days, 1 hour, 46 minutes and 40 seconds, or about 31 years and 8 months. This page shows the date for every birth year and who reaches a big milestone today.
         </p>
+        <p className="mt-4 max-w-2xl text-base leading-relaxed text-[var(--text)]">
+          <a href="/age-milestone-calculator" className="font-medium underline underline-offset-4 hover:text-[var(--gold)]">
+            Find your billionth-second date
+          </a>{' '}
+          with your birth date. The calculator counts from midnight on the day you were born.
+        </p>
       </section>
 
       <TodayMilestones />
