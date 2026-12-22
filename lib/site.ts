@@ -12,11 +12,10 @@ export const SITE = {
     'Townframe is a Calgary-based web agency that helps people make their lives easy. We build simple, useful tools like these calculators, and we keep them accurate, free to use, and easy to understand.',
   // Public AdSense publisher id (already present in the page head and ads.txt).
   adsensePublisherId: 'ca-pub-3426561171885671',
-  // Ad unit slot ids. Create ad units in AdSense, then set these as build env vars in
+  // Slot IDs for a future ad release can be configured in
   // Cloudflare (NEXT_PUBLIC_ADSENSE_SLOT_RESULTS / _INCONTENT). Empty = no ad rendered.
-  // Master switch. Ads render only when NEXT_PUBLIC_ADS_ENABLED=true, even if slot ids are set.
-  // Keep it unset until AdSense approves the site.
-  adsEnabled: process.env.NEXT_PUBLIC_ADS_ENABLED === 'true',
+  // Keep manual slots off until a separate release adds consent-aware ad loading.
+  adsEnabled: false,
   adSlots: {
     results: process.env.NEXT_PUBLIC_ADSENSE_SLOT_RESULTS ?? '',
     inContent: process.env.NEXT_PUBLIC_ADSENSE_SLOT_INCONTENT ?? '',
