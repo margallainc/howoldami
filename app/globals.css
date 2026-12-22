@@ -111,6 +111,24 @@ input[type="number"] {
   border-color: var(--gold);
 }
 
+/* The two core age tools must remain usable behind the optional cookie banner. */
+.core-date-entry .date-field {
+  min-height: 44px;
+  border: 1px solid var(--text);
+  border-radius: 3px;
+  scroll-margin-block: 1rem 11rem;
+}
+
+.core-date-entry .date-field::placeholder {
+  color: var(--text);
+  opacity: 1;
+}
+
+.core-date-entry .date-field:focus {
+  outline: 2px solid var(--text);
+  outline-offset: 3px;
+}
+
 /* ─────────────────────────────────────────────────
    Selection
 ───────────────────────────────────────────────── */

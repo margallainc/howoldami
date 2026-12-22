@@ -86,12 +86,12 @@ export default function Home() {
       />
 
       {/* ── Hero ── */}
-      <section className="mb-16 sm:mb-20 pt-4 sm:pt-8">
-        <p className="text-[var(--muted)] text-xs tracking-[0.35em] uppercase mb-8 sm:mb-10">
+      <section className="-mt-8 sm:mt-0 mb-4 sm:mb-20 sm:pt-8">
+        <p className="text-[var(--muted)] text-xs tracking-[0.35em] uppercase mb-4 sm:mb-10">
           Age calculator
         </p>
         <h1
-          className="font-display text-[var(--text)] leading-[1.05] mb-6"
+          className="font-display text-[var(--text)] leading-[1.05] mb-3 sm:mb-6"
           style={{ fontSize: 'clamp(2.5rem, 7vw, 5.5rem)' }}
         >
           How much time<br className="hidden sm:block" /> have you lived?
@@ -99,11 +99,11 @@ export default function Home() {
         <p className="text-[var(--muted)] text-base sm:text-lg max-w-xl leading-relaxed">
           Enter your date of birth. Every second of your existence — counted, measured, and made visible.
         </p>
-        <p className="mt-4 text-sm text-[var(--muted)]">Counting down? <Link href="/christmas-countdown" className="underline hover:text-[var(--gold)]">Days until Christmas</Link> · <Link href="/new-year-countdown" className="underline hover:text-[var(--gold)]">Days until New Year</Link></p>
+        <p className="mt-3 sm:mt-4 text-sm text-[var(--muted)]">Counting down? <Link href="/christmas-countdown" className="underline hover:text-[var(--gold)]">Days until Christmas</Link> · <Link href="/new-year-countdown" className="underline hover:text-[var(--gold)]">Days until New Year</Link></p>
       </section>
 
       {/* ── Calculator ── */}
-      <AgeCalculator />
+      <AgeCalculator corePresentation />
 
       {/* ── More Calculators ── */}
       <section className="mt-24 sm:mt-28">
@@ -193,7 +193,7 @@ export default function Home() {
             },
             {
               q: 'How accurate is this calculator?',
-              a: 'Accurate to the second. It uses the millisecond difference between midnight on your birth date and the current moment, handling leap years and varying month lengths automatically.',
+              a: 'It updates every second, counting from midnight on your birth date in your device’s time zone. Without your birth time, the result is an estimate.',
             },
             {
               q: 'Is my birthdate stored anywhere?',

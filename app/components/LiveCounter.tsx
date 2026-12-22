@@ -5,13 +5,14 @@ import { calculateExactAge, calculateLifeStats, formatNumber, type AgeBreakdown 
 
 interface LiveCounterProps {
   birthDate: Date;
+  estimateNote?: string;
 }
 
 function pad(n: number): string {
   return n.toString().padStart(2, '0');
 }
 
-export default function LiveCounter({ birthDate }: LiveCounterProps) {
+export default function LiveCounter({ birthDate, estimateNote }: LiveCounterProps) {
   const [age, setAge] = useState<AgeBreakdown>(() =>
     calculateExactAge(birthDate, new Date())
   );
@@ -34,7 +35,7 @@ export default function LiveCounter({ birthDate }: LiveCounterProps) {
   return (
     <div className="animate-fade-up">
       {/* Label */}
-      <p className="text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6 sm:mb-8">
+      <p className={`${estimateNote ? 'text-[var(--text)]' : 'text-[var(--muted)]'} text-xs tracking-[0.3em] uppercase mb-6 sm:mb-8`}>
         You have been alive for
       </p>
 
@@ -46,9 +47,12 @@ export default function LiveCounter({ birthDate }: LiveCounterProps) {
         >
           {formatNumber(totalSeconds)}
         </span>
-        <span className="text-[var(--muted)] text-sm sm:text-base tracking-widest uppercase mt-1 block">
+        <span className={`${estimateNote ? 'text-[var(--text)]' : 'text-[var(--muted)]'} text-sm sm:text-base tracking-widest uppercase mt-1 block`}>
           seconds
         </span>
+        {estimateNote && (
+          <p className="mt-3 max-w-xl text-sm text-[var(--text)]">{estimateNote}</p>
+        )}
       </div>
 
       {/* Thin rule */}

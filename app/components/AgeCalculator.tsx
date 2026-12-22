@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useCallback, useRef, useEffect } from 'react';
+import { useState, useCallback, useRef, useEffect, useId } from 'react';
 import {
   getDayOfWeekBorn,
   getNextBirthday,
@@ -18,9 +18,12 @@ import ShareCard from './ShareCard';
 interface AgeCalculatorProps {
   highlightStat?: keyof LifeStats;
   focusCountry?: boolean;
+  corePresentation?: boolean;
 }
 
-export default function AgeCalculator({ highlightStat, focusCountry }: AgeCalculatorProps) {
+export default function AgeCalculator({ highlightStat, focusCountry, corePresentation }: AgeCalculatorProps) {
+  const fieldId = useId();
+  const fieldLabelClass = `block ${corePresentation ? 'text-[var(--text)]' : 'text-[var(--dim)]'} text-xs tracking-widest uppercase mt-2 text-center`;
   const [birthDate, setBirthDate] = useState<Date | null>(null);
   const [error, setError] = useState<string | null>(null);
 
@@ -86,10 +89,14 @@ export default function AgeCalculator({ highlightStat, focusCountry }: AgeCalcul
     <div className="space-y-16 sm:space-y-20">
 
       {/* ── Date Input ── */}
-      <div>
-        <label className="block text-[var(--muted)] text-xs tracking-[0.3em] uppercase mb-6">
+      <div
+        className={corePresentation ? 'core-date-entry' : undefined}
+        role={corePresentation ? 'group' : undefined}
+        aria-labelledby={corePresentation ? `${fieldId}-date` : undefined}
+      >
+        <p id={corePresentation ? `${fieldId}-date` : undefined} className={`block text-xs tracking-[0.3em] uppercase ${corePresentation ? 'text-[var(--text)] mb-3 sm:mb-6' : 'text-[var(--muted)] mb-6'}`}>
           Date of birth
-        </label>
+        </p>
         <div className="flex items-end gap-4 sm:gap-6">
           {/* Day */}
           <div className="flex-1 max-w-[80px]">
@@ -98,12 +105,13 @@ export default function AgeCalculator({ highlightStat, focusCountry }: AgeCalcul
               inputMode="numeric"
               pattern="[0-9]*"
               placeholder="DD"
+              aria-labelledby={corePresentation ? `${fieldId}-day` : undefined}
               value={day}
               onChange={(e) => handleDayChange(e.target.value)}
               maxLength={2}
               className="date-field"
             />
-            <span className="block text-[var(--dim)] text-xs tracking-widest uppercase mt-2 text-center">Day</span>
+            <span id={corePresentation ? `${fieldId}-day` : undefined} className={fieldLabelClass}>Day</span>
           </div>
 
           <span className="text-[var(--dim)] text-2xl mb-5 flex-shrink-0">/</span>
@@ -116,12 +124,13 @@ export default function AgeCalculator({ highlightStat, focusCountry }: AgeCalcul
               inputMode="numeric"
               pattern="[0-9]*"
               placeholder="MM"
+              aria-labelledby={corePresentation ? `${fieldId}-month` : undefined}
               value={month}
               onChange={(e) => handleMonthChange(e.target.value)}
               maxLength={2}
               className="date-field"
             />
-            <span className="block text-[var(--dim)] text-xs tracking-widest uppercase mt-2 text-center">Month</span>
+            <span id={corePresentation ? `${fieldId}-month` : undefined} className={fieldLabelClass}>Month</span>
           </div>
 
           <span className="text-[var(--dim)] text-2xl mb-5 flex-shrink-0">/</span>
@@ -134,12 +143,13 @@ export default function AgeCalculator({ highlightStat, focusCountry }: AgeCalcul
               inputMode="numeric"
               pattern="[0-9]*"
               placeholder="YYYY"
+              aria-labelledby={corePresentation ? `${fieldId}-year` : undefined}
               value={year}
               onChange={(e) => handleYearChange(e.target.value)}
               maxLength={4}
               className="date-field"
             />
-            <span className="block text-[var(--dim)] text-xs tracking-widest uppercase mt-2 text-center">Year</span>
+            <span id={corePresentation ? `${fieldId}-year` : undefined} className={fieldLabelClass}>Year</span>
           </div>
         </div>
 
@@ -162,7 +172,10 @@ export default function AgeCalculator({ highlightStat, focusCountry }: AgeCalcul
         <>
           {/* Live Counter */}
           <section>
-            <LiveCounter birthDate={birthDate} />
+            <LiveCounter
+              birthDate={birthDate}
+              estimateNote={corePresentation ? "The counter uses midnight on your birth date in your device's time zone. It doesn't use your actual birth time." : undefined}
+            />
           </section>
 
           {/* Fun facts — born on / next birthday / total weeks */}

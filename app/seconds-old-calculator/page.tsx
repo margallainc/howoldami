@@ -75,20 +75,23 @@ export default function SecondsOldCalculator() {
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
       })}} />
 
-      <section className="mb-12 sm:mb-16 pt-4">
-        <p className="text-[var(--muted)] text-xs tracking-[0.35em] uppercase mb-6">Seconds old calculator</p>
+      <section className="-mt-6 sm:mt-0 mb-6 sm:mb-12 sm:pt-4">
+        <p className="text-[var(--muted)] text-xs tracking-[0.35em] uppercase mb-3 sm:mb-6">Seconds old calculator</p>
         <h1 className="font-display text-[var(--text)] leading-[1.05] mb-5" style={{ fontSize: 'clamp(2.2rem, 6vw, 4.5rem)' }}>
           How Many Seconds Old Am I?
         </h1>
-        <p className="text-[var(--muted)] text-base sm:text-lg max-w-2xl leading-relaxed mb-4">
-          Of all the ways to measure your age, seconds is the most dramatic. The number is so large it almost stops meaning anything — and then it starts meaning everything. A 30-year-old has lived nearly one billion seconds. A 65-year-old is approaching two billion. These are numbers that belong to astronomy, yet they describe the length of a human life.
-        </p>
         <p className="text-[var(--muted)] text-base max-w-2xl leading-relaxed">
-          Enter your birthdate below. Watch the number count upward, one second at a time — which is also, roughly, one heartbeat at a time.
+          Enter your birth date to watch the seconds count up.
         </p>
       </section>
 
-      <AgeCalculator highlightStat="totalSeconds" />
+      <AgeCalculator highlightStat="totalSeconds" corePresentation />
+
+      <section className="mt-12 sm:mt-16">
+        <p className="text-[var(--muted)] text-base sm:text-lg max-w-2xl leading-relaxed mb-4">
+          Of all the ways to measure your age, seconds is the most dramatic. The number is so large it almost stops meaning anything — and then it starts meaning everything. A 30-year-old has lived nearly one billion seconds. A 65-year-old is approaching two billion. These are numbers that belong to astronomy, yet they describe the length of a human life.
+        </p>
+      </section>
 
 
       <section className="mt-20">
@@ -145,7 +148,7 @@ export default function SecondsOldCalculator() {
             <tbody><tr className="border-b border-[var(--border)]"><td className="px-4 py-3 text-[var(--text)]">1,000,000 seconds</td><td className="px-4 py-3 text-[var(--muted)]">11 days, 13 hours, 46 minutes</td></tr><tr className="border-b border-[var(--border)]"><td className="px-4 py-3 text-[var(--text)]">100,000,000 seconds</td><td className="px-4 py-3 text-[var(--muted)]">about 3.17 years (1,157 days)</td></tr><tr className="border-b border-[var(--border)]"><td className="px-4 py-3 text-[var(--text)]">1,000,000,000 seconds</td><td className="px-4 py-3 text-[var(--muted)]">about 31.69 years (11,574 days)</td></tr><tr className="border-b border-[var(--border)]"><td className="px-4 py-3 text-[var(--text)]">2,000,000,000 seconds</td><td className="px-4 py-3 text-[var(--muted)]">about 63.4 years</td></tr><tr className="border-b border-[var(--border)]"><td className="px-4 py-3 text-[var(--text)]">Born 14 Mar 1995, on 1 Jan 2026</td><td className="px-4 py-3 text-[var(--muted)]">972,086,400 seconds (11,251 days × 86,400)</td></tr></tbody>
           </table>
         </div>
-        <p>To find your own billionth second, divide 1,000,000,000 by 86,400 to get 11,574.07 days, then add that many days to your birth date. The calculator does the same sum with the exact time of day if you enter one.</p>
+        <p>To find your own billionth second, divide 1,000,000,000 by 86,400 to get 11,574.07 days, then add that many days to your birth date. The calculator assumes you were born at midnight in your device’s time zone.</p>
         <p>One caveat on precision: official UTC time has occasionally added a leap second to keep clocks aligned with Earth&apos;s rotation (27 so far, the most recent at the end of 2016). That adds under half a minute to a lifetime, so it does not affect these counts in any visible way.</p>
       </section>
 
