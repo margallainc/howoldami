@@ -155,7 +155,7 @@ gtag('config', 'G-BY5MGZ569J');`}
         {/* ── Footer ── */}
         <footer className="border-t border-[var(--border)] mt-24">
           <div className="max-w-5xl mx-auto px-6 sm:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[var(--muted)] text-xs tracking-wide">
-            <span>© {new Date().getFullYear()} Seconds Alive. Your birthdate is calculated in your browser and never sent to us. Analytics and ad cookies are off unless you accept; see Privacy.</span>
+            <span>© {new Date().getFullYear()} Seconds Alive. The calculator uses the birth date you enter in your browser. See Privacy for how Google Analytics works and how to change your cookie choice.</span>
             <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
               <Link href="/tools" className="hover:text-[var(--text)] transition-colors">All tools</Link>
               <Link href="/blog" className="hover:text-[var(--text)] transition-colors">Blog</Link>

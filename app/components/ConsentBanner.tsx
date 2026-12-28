@@ -26,9 +26,8 @@ function apply(choice: Choice) {
 }
 
 /**
- * Small bar at the bottom of the page. Analytics and ad cookies stay off (Google consent mode,
- * set to denied in the page head) until the visitor accepts. The choice is kept in localStorage.
- * The footer "Cookie settings" button reopens it.
+ * Google Analytics sends limited measurements in denied mode. The choice is kept in
+ * localStorage and can be changed with the footer's Cookie settings button.
  */
 export default function ConsentBanner() {
   const [open, setOpen] = useState(false);
@@ -59,7 +58,7 @@ export default function ConsentBanner() {
     >
       <div className="max-w-5xl mx-auto px-4 sm:px-8 py-3 flex flex-col sm:flex-row sm:items-center gap-3 text-xs text-[var(--muted)]">
         <p className="flex-1 leading-relaxed">
-          We use cookies for anonymous traffic stats (Google Analytics) and ads. They stay off unless you accept.{' '}
+          Google Analytics receives limited usage data without analytics cookies. Accept to allow analytics cookies.{' '}
           <Link href="/privacy-policy" className="underline hover:text-[var(--text)]">Privacy</Link>
         </p>
         <div className="flex gap-2 shrink-0">
