@@ -2,6 +2,33 @@ import AgeCalculator from './components/AgeCalculator';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 
+const homeFaqs = [
+  {
+    q: 'How do I calculate my exact age?',
+    a: 'Enter your date of birth in the three fields above. The calculator instantly computes your age in years, months, days, hours, minutes, and seconds — updating every second.',
+  },
+  {
+    q: 'How many days old am I?',
+    a: 'Your total days alive are listed in the stats table after you enter your birthdate. A 30-year-old is roughly 10,957 days old; a 25-year-old approximately 9,131 days old.',
+  },
+  {
+    q: 'How accurate is this calculator?',
+    a: 'It updates every second, counting from midnight on your birth date in your device’s time zone. Without your birth time, the result is an estimate.',
+  },
+  {
+    q: 'Is my birthdate stored anywhere?',
+    a: 'No. All calculations run entirely in your browser. Your birthdate never leaves your device and is never sent to any server.',
+  },
+  {
+    q: 'How is the heartbeat count estimated?',
+    a: 'Using an average resting heart rate of 70 beats per minute — the commonly cited average for healthy adults. Treat it as a fascinating estimate rather than a medical figure.',
+  },
+  {
+    q: 'What does the life expectancy progress show?',
+    a: 'It shows what percentage of the average life expectancy for your selected country you have already lived. Choose your country from the dropdown. Data from WHO life expectancy statistics.',
+  },
+];
+
 export const metadata: Metadata = {
   alternates: { canonical: '/' },
 };
@@ -31,56 +58,11 @@ export default function Home() {
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'FAQPage',
-            mainEntity: [
-              {
-                '@type': 'Question',
-                name: 'How do I calculate my exact age?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'Enter your birthdate in the calculator above. It will instantly show your exact age in years, months, days, hours, minutes, and seconds — updating live. No math required.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'How many days old am I?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'Use the calculator above and your total days alive will be displayed in the stats grid. A 30-year-old is approximately 10,957 days old; a 25-year-old approximately 9,131 days old.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'How accurate is the age calculator?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'The calculator is accurate to the second. It uses the millisecond difference between your birthdate (at midnight) and the current moment, properly handling leap years and varying month lengths.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'How many heartbeats have I had since birth?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'The calculator estimates your total heartbeats using an average resting rate of 70 beats per minute. A 30-year-old has had approximately 1.1 billion heartbeats.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'Is my birthdate stored or saved?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'No. All calculations happen entirely in your browser. Your birthdate never leaves your device and is never sent to any server.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'What is the life expectancy progress bar?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'The life progress bar shows what percentage of the average life expectancy for your country you have lived. Select your country from the dropdown to see it. It uses WHO life expectancy data for 30+ countries.',
-                },
-              },
-            ],
+            mainEntity: homeFaqs.map((faq) => ({
+              '@type': 'Question',
+              name: faq.q,
+              acceptedAnswer: { '@type': 'Answer', text: faq.a },
+            })),
           }),
         }}
       />
@@ -169,7 +151,7 @@ export default function Home() {
           Seconds Alive exists to answer a deceptively simple question: how old am I, exactly? Not in rounded years, but in the units that actually pass: days, hours, minutes, seconds. The calculator above counts from midnight on your birth date to this moment, updating every second, and handles the awkward parts of the calendar for you, leap years, uneven month lengths and all.
         </p>
         <p>
-          Everything runs in your browser. Your birth date is never sent to a server, stored, or shared, which is why the site works offline once loaded and why there is nothing to delete later. The life expectancy figures use published WHO data; the astronomy uses NASA orbit periods; the calculators show their working in plain language under each tool, with sources listed where numbers come from outside your own dates.
+          Everything runs in your browser. Your birth date is never sent to a server, stored, or shared, so there is no birth-date record to delete later. Once this page has loaded, the calculator keeps working if your connection drops; opening another page still needs a connection. The life expectancy figures use published WHO data; the astronomy uses NASA orbit periods; the calculators show their working in plain language under each tool, with sources listed where numbers come from outside your own dates.
         </p>
         <p>
           Around the main calculator sit more than thirty focused tools: counting down to birthdays and holidays, converting between age units, working out zodiac signs, generations and milestones like your billionth second. The <Link href="/blog" className="underline hover:text-[var(--gold)]">blog</Link> goes deeper on the science and history behind the numbers, from birth-month research to how leap years keep the calendar honest.
@@ -182,32 +164,7 @@ export default function Home() {
           Questions
         </p>
         <div className="divide-y divide-[var(--border)]">
-          {[
-            {
-              q: 'How do I calculate my exact age?',
-              a: 'Enter your date of birth in the three fields above. The calculator instantly computes your age in years, months, days, hours, minutes, and seconds — updating every second.',
-            },
-            {
-              q: 'How many days old am I?',
-              a: 'Your total days alive are listed in the stats table after you enter your birthdate. A 30-year-old is roughly 10,957 days old; a 25-year-old approximately 9,131 days old.',
-            },
-            {
-              q: 'How accurate is this calculator?',
-              a: 'It updates every second, counting from midnight on your birth date in your device’s time zone. Without your birth time, the result is an estimate.',
-            },
-            {
-              q: 'Is my birthdate stored anywhere?',
-              a: 'No. All calculations run entirely in your browser. Your birthdate never leaves your device and is never sent to any server.',
-            },
-            {
-              q: 'How is the heartbeat count estimated?',
-              a: 'Using an average resting heart rate of 70 beats per minute — the commonly cited average for healthy adults. Treat it as a fascinating estimate rather than a medical figure.',
-            },
-            {
-              q: 'What does the life expectancy progress show?',
-              a: 'It shows what percentage of the average life expectancy for your selected country you have already lived. Choose your country from the dropdown. Data from WHO life expectancy statistics.',
-            },
-          ].map((faq) => (
+          {homeFaqs.map((faq) => (
             <details key={faq.q} className="group py-1">
               <summary className="flex items-center justify-between py-4 cursor-pointer text-[var(--text)] text-sm font-medium hover:text-[var(--gold)] transition-colors duration-200 list-none">
                 {faq.q}
