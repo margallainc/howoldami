@@ -9,6 +9,7 @@ import {
   calculateLifeStats,
 } from '@/lib/calculations';
 import { yearEvents } from '@/lib/data';
+import { isRealCalendarDate } from '@/lib/dates';
 import type { LifeStats } from '@/lib/calculations';
 import LiveCounter from './LiveCounter';
 import StatsGrid from './StatsGrid';
@@ -38,10 +39,20 @@ export default function AgeCalculator({ highlightStat, focusCountry, corePresent
   // Assemble date when all three fields have values
   useEffect(() => {
     if (day && month && year && year.length === 4) {
-      const dd = day.padStart(2, '0');
-      const mm = month.padStart(2, '0');
-      const dateStr = `${year}-${mm}-${dd}`;
-      const date = new Date(dateStr + 'T00:00:00');
+      const d = Number(day);
+      const m = Number(month);
+      const y = Number(year);
+      if (!isRealCalendarDate(y, m, d)) {
+        setError("That date doesn't exist. Check the day and month.");
+        setBirthDate(null);
+        return;
+      }
+      if (y < 1900) {
+        setError('Please enter a date after 1900.');
+        setBirthDate(null);
+        return;
+      }
+      const date = new Date(y, m - 1, d);
       const validation = isValidBirthDate(date);
       if (!validation.valid) {
         setError(validation.error || 'Invalid date');
