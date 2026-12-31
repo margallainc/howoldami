@@ -63,7 +63,7 @@ const blogPosts = [
   'what-generation-am-i',
   'zodiac-sign-by-birthday',
 ];
-const info = ['tools', 'embed', 'about', 'contact', 'privacy-policy', 'terms-of-service'];
+const info = ['tools', 'about', 'contact', 'privacy-policy', 'terms-of-service'];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
